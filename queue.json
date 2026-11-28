@@ -2206,7 +2206,7 @@
    "created": "2026-11-24T02:27:33-03:00",
    "slot": "2026-11-27T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "0c6217cd-28e1-4c4a-a791-2f4199ff0f65",
     "publishAt": "2026-11-27T20:00:00-03:00",
     "url": "https://www.youtube.com/watch?v=zQHvvVIQGR0",
@@ -2256,7 +2256,7 @@
    ],
    "hashtags": "#pesas #niños #crecimiento #huesos #mitosdelgimnasio #cienciadelentrenamiento",
    "created": "2026-11-24T02:28:40-03:00",
-   "slot": null,
+   "slot": "2026-11-28T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
