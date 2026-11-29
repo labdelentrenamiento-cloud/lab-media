@@ -1,8 +1,6 @@
 {
  "_info": "Cola de publicación de Lab del Entrenamiento. Orden por slot: YouTube (hora H) -> Instagram (H+1) -> TikTok (H+2). Estados por red: pending | scheduled | published | failed. Solo se publican videos con file_ready true (el MP4 existe en videos/).",
  "slots": [
-  "12:00",
-  "16:00",
   "20:00"
  ],
  "tiktok_settings": {
