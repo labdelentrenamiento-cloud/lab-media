@@ -2318,7 +2318,14 @@
     "url": "https://www.youtube.com/watch?v=Ag1iZE2hqzM"
    },
    "instagram": {
-    "status": "pending"
+    "status": "published",
+    "via": "vidIQ",
+    "url": "https://www.instagram.com/labdelentrenamiento/reel/DgWERv3P-7o/",
+    "mediaId": "18442349470196154",
+    "containerId": "18045456029688469",
+    "uploadId": "ccf7d474-3a9f-44a8-8a42-c29f7187a0ac",
+    "ai_label": true,
+    "published_at": "2026-11-29T21:01:00-03:00"
    },
    "tiktok": {
     "status": "scheduled",
