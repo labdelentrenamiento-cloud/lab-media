@@ -1,0 +1,13 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Empiezas a tomar creatina y la balanza sube. ¿Es grasa?", "show": "Empiezas a tomar creatina y la balanza sube. ¿Es grasa?", "gap": 0.36},
+  {"shot": "meta", "say": "Un metaanálisis de ciento cuarenta y tres ensayos lo midió: en promedio, el peso subió casi un kilo.", "show": "Un metaanálisis de 143 ensayos lo midió: en promedio, el peso subió casi un kilo.", "gap": 0.36},
+  {"shot": "bet", "say": "¿Crees que ese kilo es grasa? Comenta sí o no antes de ver el final.", "show": "¿Crees que ese kilo es grasa? Comenta SÍ o NO antes de ver el final.", "gap": 0.36},
+  {"shot": "answer", "say": "La respuesta es no: casi todo fue masa libre de grasa, y el porcentaje de grasa bajó un poco.", "show": "La respuesta es no: casi todo fue masa libre de grasa, y el porcentaje de grasa bajó un poco.", "gap": 0.36},
+  {"shot": "water", "say": "Los primeros días, la creatina arrastra agua hacia dentro del músculo: por eso la balanza sube.", "show": "Los primeros días, la creatina arrastra agua hacia dentro del músculo: por eso la balanza sube.", "gap": 0.36},
+  {"shot": "weights", "say": "Y con pesas, otro metaanálisis de sesenta y tres estudios vio más masa magra que solo entrenando.", "show": "Y con pesas, otro metaanálisis de 63 estudios vio más masa magra que solo entrenando.", "gap": 0.36},
+  {"shot": "warn", "say": "Ojo: si compites por categoría de peso, ese kilo sí cuenta.", "show": "Ojo: si compites por categoría de peso, ese kilo sí cuenta.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
