@@ -1,0 +1,13 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "¿Pesas en la mañana o en la tarde: cuál te da más músculo?", "show": "¿Pesas en la mañana o en la tarde: cuál te da más músculo?", "gap": 0.36},
+  {"shot": "rhythm", "say": "Tu cuerpo no rinde igual todo el día: la fuerza suele ser mayor en la tarde.", "show": "Tu cuerpo no rinde igual todo el día: la fuerza suele ser mayor en la tarde.", "gap": 0.36},
+  {"shot": "bet", "say": "¿Crees que entrenar de tarde da más músculo? Comenta sí o no antes de ver el final.", "show": "¿Crees que entrenar de tarde da más músculo? Comenta SÍ o NO antes de ver el final.", "gap": 0.36},
+  {"shot": "answer", "say": "Un metaanálisis de once estudios lo midió: el músculo creció igual a cualquier hora.", "show": "Un metaanálisis de 11 estudios lo midió: el músculo creció igual a cualquier hora.", "gap": 0.36},
+  {"shot": "rct", "say": "Y un ensayo aleatorizado de dos mil veintiséis tampoco vio diferencias en músculo ni en fuerza.", "show": "Y un ensayo aleatorizado de 2026 tampoco vio diferencias en músculo ni en fuerza.", "gap": 0.36},
+  {"shot": "twist", "say": "El giro: si entrenas temprano, tu fuerza de la mañana sube hasta parecerse a la de la tarde.", "show": "El giro: si entrenas temprano, tu fuerza de la mañana sube hasta parecerse a la de la tarde.", "gap": 0.36},
+  {"shot": "rule", "say": "Si compites a una hora fija, entrena a esa hora; si no, elige la que puedas repetir.", "show": "Si compites a una hora fija, entrena a esa hora; si no, elige la que puedas repetir.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
