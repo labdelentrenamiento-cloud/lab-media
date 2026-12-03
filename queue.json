@@ -2468,7 +2468,7 @@
    "created": "2026-11-26T02:26:34-03:00",
    "slot": "2026-12-02T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "5b62bfd3-92f8-466b-89f1-a20c32361973",
     "publishAt": "2026-12-02T20:00:00-03:00",
     "via": "vidIQ",
@@ -2488,13 +2488,14 @@
     "note": "Chequeo de duplicados con estadísticas no disponible (vidIQ sin créditos); sin rastro previo en queue.json/git."
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "d11f63f4-94ed-4291-b1aa-02d84c92a946",
     "publishAt": "2026-12-02T22:00:00-03:00",
     "ai_label": true,
     "via": "vidIQ",
     "vidiq_post": "4a31c339-48ac-4737-8cc0-c6ed3ef7222a",
-    "uploadId": "6e079e80-32d3-4626-b3b0-50d5ebb1b9bc"
+    "uploadId": "6e079e80-32d3-4626-b3b0-50d5ebb1b9bc",
+    "url": "https://www.tiktok.com/@labdelentrenamiento/video/7714876586503277844"
    },
    "synced_to_pc": false,
    "file_ready": true,
@@ -2519,13 +2520,24 @@
    "created": "2026-11-26T02:27:18-03:00",
    "slot": "2026-12-03T20:00:00-03:00",
    "youtube": {
-    "status": "pending"
+    "status": "scheduled",
+    "publicationId": "346ef7b9-9042-4e53-9e20-11d406c3ae77",
+    "publishAt": "2026-12-03T20:00:00-03:00",
+    "via": "vidIQ",
+    "vidiq_post": "30a6f9a7-766f-4ea9-b821-51e324662ce5",
+    "uploadId": "0b68aa23-5415-4caa-b91b-539a5b25a1fc"
    },
    "instagram": {
     "status": "pending"
    },
    "tiktok": {
-    "status": "pending"
+    "status": "scheduled",
+    "publicationId": "3b3a277e-fe4e-45c0-bd71-55fe1e503624",
+    "publishAt": "2026-12-03T22:00:00-03:00",
+    "ai_label": true,
+    "via": "vidIQ",
+    "vidiq_post": "30a6f9a7-766f-4ea9-b821-51e324662ce5",
+    "uploadId": "0b68aa23-5415-4caa-b91b-539a5b25a1fc"
    },
    "synced_to_pc": false,
    "file_ready": true,
