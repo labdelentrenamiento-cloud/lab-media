@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Tu pierna derecha sola, más tu pierna izquierda sola… ¿suman lo mismo que las dos juntas?",
+   "show": "Tu pierna derecha sola, más tu pierna izquierda sola… ¿suman lo mismo que las dos juntas?",
+   "gap": 0.36
+  },
+  {
+   "shot": "bet",
+   "say": "Apuesta antes del final: comenta sí o no.",
+   "show": "Apuesta antes del final: comenta SÍ o NO.",
+   "gap": 0.36
+  },
+  {
+   "shot": "answer",
+   "say": "En mucha gente, juntas rinden menos que la suma: es el déficit bilateral.",
+   "show": "En mucha gente, juntas rinden menos que la suma: es el déficit bilateral.",
+   "gap": 0.36
+  },
+  {
+   "shot": "press",
+   "say": "En prensa de piernas, diez de catorce personas lo mostraron: juntas, cerca del ochenta y uno por ciento.",
+   "show": "En prensa de piernas, 10 de 14 personas lo mostraron: juntas, cerca del 81 %.",
+   "gap": 0.36
+  },
+  {
+   "shot": "review",
+   "say": "Una revisión de dos mil veintiséis lo vio en cincuenta de sesenta y tres estudios con movimiento.",
+   "show": "Una revisión de 2026 lo vio en 50 de 63 estudios con movimiento.",
+   "gap": 0.36
+  },
+  {
+   "shot": "brain",
+   "say": "Lo más citado: tu cerebro frena un poco cada lado cuando ambos empujan a la vez.",
+   "show": "Lo más citado: tu cerebro frena un poco cada lado cuando ambos empujan a la vez.",
+   "gap": 0.36
+  },
+  {
+   "shot": "train",
+   "say": "Y se entrena: en diez de once estudios, entrenar con dos piernas lo achicó; con una, lo agrandó.",
+   "show": "Y se entrena: en 10 de 11 estudios, entrenar con dos piernas lo achicó; con una, lo agrandó.",
+   "gap": 0.36
+  },
+  {
+   "shot": "lifters",
+   "say": "Y en levantadores de pesas pasó lo contrario: juntas sumaban más.",
+   "show": "Y en levantadores de pesas pasó lo contrario: juntas sumaban más.",
+   "gap": 0.36
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.36
+  }
+ ]
+}

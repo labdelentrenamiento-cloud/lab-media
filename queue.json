@@ -2637,6 +2637,41 @@
    "share_cta": true,
    "series": "decisiones de gimnasio: horario (paleta índigo + ámbar amanecer + violeta atardecer)",
    "evidenceNote": "2026-12-02: verificado al producir (PubMed dic 2026): Šašovová et al. 2026 (Eur J Transl Myol, doi:10.4081/ejtm.2026.14719, 26 mujeres de 65–85 años) vio algo más de fuerza entrenando de tarde, en un estudio pequeño y de población distinta; Peskett et al. 2025 (Physiol Rep, BFR) y Vieira et al. 2026 sin diferencias por horario. Coherente con el guion (en promedio, el músculo crece igual)."
+  },
+  {
+   "id": "v057",
+   "file": "videos/v057_Deficit_bilateral_LAB.mp4",
+   "title": "Tu pierna derecha + la izquierda… ¿suman lo mismo que las dos juntas? #shorts",
+   "caption": "Tu pierna derecha sola + tu pierna izquierda sola… ¿suman lo mismo que las dos juntas? 🦵🦵 Apuesta antes de ver el final: comenta SÍ o NO 👇\n\nEn mucha gente, las dos juntas rinden menos que la suma: se llama déficit bilateral. En una prensa de piernas, 10 de 14 adultos lo mostraron, y juntas dieron cerca del 81 % de la suma (Whitcomb et al., 2021). Una revisión de 2026 (Uysal et al., JSCR) lo encontró en 50 de 63 estudios con movimiento (y en 45 de 80 con contracciones estáticas). La explicación más citada: los dos lados del cerebro se frenan un poco entre sí cuando ambos trabajan a la vez. El giro: se entrena. En 10 de 11 estudios, entrenar con las dos piernas lo achicó y entrenar con una lo agrandó; y en un estudio clásico, los levantadores de pesas mostraron lo contrario: juntas sumaban más. Para ganar músculo, un metaanálisis no vio diferencias entre ejercicios a una o dos piernas; la fuerza mejora más en lo que practicas.\n\n¿Qué haces más en tu rutina: ejercicios a una pierna o a dos? 👇\n\n📤 Envíaselo a alguien que lo necesite y 🔖 guárdalo para tu próximo entrenamiento",
+   "sources": [
+    "Uysal, Bereket Yücel, Stone y Carroll (2026), Journal of Strength and Conditioning Research 40(7):843-873 – Revisión narrativa del déficit bilateral: presente en 50 de 63 estudios con contracciones dinámicas y en 45 de 80 isométricos; la inhibición entre hemisferios se considera la causa neural principal; en 10 de 11 estudios de entrenamiento, entrenar bilateral redujo el déficit y entrenar unilateral lo aumentó – doi:10.1519/JSC.0000000000005490",
+    "Whitcomb, Ortiz, Toner y Kuruganti (2021), BMC Sports Science, Medicine and Rehabilitation – Prensa de piernas isométrica en 14 adultos: 10 mostraron déficit bilateral (fuerza bilateral ≈81,4 % de la suma unilateral) – doi:10.1186/s13102-021-00321-0",
+    "Howard y Enoka (1991), Journal of Applied Physiology – Personas no entrenadas mostraron déficit bilateral, ciclistas no, y levantadores de pesas mostraron facilitación bilateral – doi:10.1152/jappl.1991.70.1.306",
+    "Škarabot, Cronin, Strojnik y Avela (2016), European Journal of Applied Physiology – Revisión: el déficit bilateral es variable, más constante en contracciones dinámicas, y es plástico (puede convertirse en facilitación) – doi:10.1007/s00421-016-3458-z",
+    "Kassiano et al. (2025), Sports Medicine – Metaanálisis (9 estudios): hipertrofia similar con entrenamiento unilateral o bilateral; la fuerza sigue el principio de especificidad – doi:10.1007/s40279-024-02169-z"
+   ],
+   "hashtags": "#fuerza #piernas #gimnasio #cerebro #cienciadelentrenamiento #fitness",
+   "created": "2026-12-03T02:23:07-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "¿UNA PIERNA *+* LA OTRA|= LAS *DOS JUNTAS*?|HAZ TU APUESTA",
+   "cover_png": "portadas/v057_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "series": "tu cuerpo te sorprende: lados del cuerpo (paleta verde azulado + coral izquierda + celeste derecha + ámbar suma)",
+   "evidenceNote": "2026-12-03: verificado al producir (PubMed): revisión Uysal et al. 2026 (JSCR), Škarabot et al. 2016, Whitcomb et al. 2021, Howard y Enoka 1991 y Kassiano et al. 2025. El déficit es variable entre personas y tareas: el guion dice 'en mucha gente' y marca los gráficos como esquema."
   }
  ],
  "tiktok_paused_until": "2026-11-21",
