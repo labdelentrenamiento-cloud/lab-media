@@ -2520,7 +2520,7 @@
    "created": "2026-11-26T02:27:18-03:00",
    "slot": "2026-12-03T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "346ef7b9-9042-4e53-9e20-11d406c3ae77",
     "publishAt": "2026-12-03T20:00:00-03:00",
     "via": "vidIQ",
@@ -2570,7 +2570,7 @@
    ],
    "hashtags": "#cerebro #memoria #ejercicio #estudiar #neurociencia #cienciadelentrenamiento",
    "created": "2026-11-26T02:29:08-03:00",
-   "slot": null,
+   "slot": "2026-12-04T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
