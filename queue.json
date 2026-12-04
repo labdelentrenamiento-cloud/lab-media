@@ -2693,6 +2693,41 @@
    "share_cta": true,
    "series": "tu cuerpo te sorprende: lados del cuerpo (paleta verde azulado + coral izquierda + celeste derecha + ámbar suma)",
    "evidenceNote": "2026-12-03: verificado al producir (PubMed): revisión Uysal et al. 2026 (JSCR), Škarabot et al. 2016, Whitcomb et al. 2021, Howard y Enoka 1991 y Kassiano et al. 2025. El déficit es variable entre personas y tareas: el guion dice 'en mucha gente' y marca los gráficos como esquema."
+  },
+  {
+   "id": "v058",
+   "file": "videos/v058_Memoria_muscular_LAB.mp4",
+   "title": "Dejaste el gym por meses… ¿tu músculo se acuerda cuando vuelves? #shorts",
+   "caption": "Dejaste el gym por meses… ¿tu músculo se acuerda cuando vuelves? 🧠💪 Apuesta antes de ver el final: ¿lo recuperas más rápido que alguien que parte de cero? Comenta SÍ o NO 👇\n\nEn un ensayo aleatorizado en Finlandia (Halonen et al., 2024), adultos sin experiencia entrenaron 10 semanas, pararon 10 y volvieron otras 10. En la pausa perdieron parte de la fuerza y del grosor muscular ganados, pero en sus primeras 5 semanas de vuelta subieron más rápido que quienes recién empezaban, y al final quedaron igual que el grupo que hizo las mismas 20 semanas de entrenamiento sin pausa. ¿Por qué? Una pista: en otro estudio (Cumming et al., 2024), los núcleos que las fibras ganaron al entrenar seguían ahí tras 16 semanas sin entrenar. Ojo: si eso acelera la vuelta aún se discute (en Psilander et al., 2019, la pierna ya entrenada no respondió mejor). Lo claro: una pausa no te deja en cero y volver vale la pena.\n\n¿Cuál ha sido tu pausa más larga sin entrenar? 👇\n\n📤 Envíaselo a alguien que lo necesite y 🔖 guárdalo para tu próximo entrenamiento",
+   "sources": [
+    "Halonen, Gabriel, Kelahaara, Ahtiainen y Hulmi (2024), Scandinavian Journal of Medicine & Science in Sports 34(10):e14739 – Ensayo aleatorizado (55 adultos sin experiencia): 10 semanas de entrenamiento, 10 de pausa y 10 de reentrenamiento vs. 20 semanas continuas; en la pausa bajaron fuerza y grosor muscular; en las primeras 5 semanas de vuelta las ganancias fueron mayores que en las primeras 5 de quienes empezaban; resultado final similar – doi:10.1111/sms.14739",
+    "Cumming et al. (2024), The Journal of Physiology 602(17):4171-4193 – 12 personas, 10 semanas de entrenamiento de un brazo y 16 de pausa: los mionúcleos ganados se mantuvieron (33 % más en fibras tipo 2 que el brazo control); beneficio en el reentrenamiento aún incierto – doi:10.1113/JP285675",
+    "Psilander et al. (2019), Journal of Applied Physiology 126(6):1636-1645 – Tras 10 semanas de entrenamiento y 20 de pausa, la pierna ya entrenada no respondió mejor al reentrenamiento que la no entrenada – doi:10.1152/japplphysiol.00917.2018",
+    "Hulmi et al. (2025), The Journal of Physiology 603(9):2655-2673 – Memoria proteómica: varias proteínas aumentadas por el entrenamiento siguieron elevadas tras 10 semanas sin entrenar – doi:10.1113/JP288104",
+    "Universidad de Jyväskylä (2024), comunicado: las pausas en el entrenamiento de fuerza no perjudican el desarrollo a largo plazo – https://jyu.fi/en/news/breaks-in-resistance-training-do-not-impair-long-term-development-in-strength-and-muscle-size"
+   ],
+   "hashtags": "#memoriamuscular #musculo #gimnasio #fuerza #cienciadelentrenamiento #fitness",
+   "created": "2026-12-04T02:22:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "DEJASTE EL GYM…|¿TU *MÚSCULO* SE|*ACUERDA* AL VOLVER?",
+   "cover_png": "portadas/v058_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "series": "tu cuerpo te sorprende: memoria muscular (paleta violeta noche + magenta + ámbar vuelta + verde entrena + celeste sin pausa)",
+   "evidenceNote": "2026-12-04: verificado al producir (PubMed y web): Halonen et al. 2024 (ensayo aleatorizado; comunicado de la U. de Jyväskylä), Cumming et al. 2024, Psilander et al. 2019 y Hulmi et al. 2025. Las curvas y barras se marcan como esquema; el guion dice que el papel de los núcleos aún se discute."
   }
  ],
  "tiktok_paused_until": "2026-11-21",

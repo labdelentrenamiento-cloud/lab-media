@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Dejaste el gimnasio por meses y perdiste músculo. ¿Tu cuerpo lo recuerda al volver?",
+   "show": "Dejaste el gimnasio por meses y perdiste músculo. ¿Tu cuerpo lo recuerda al volver?",
+   "gap": 0.36
+  },
+  {
+   "shot": "bet",
+   "say": "Apuesta: ¿lo recuperas más rápido que alguien que parte de cero? Comenta sí o no.",
+   "show": "Apuesta: ¿lo recuperas más rápido que alguien que parte de cero? Comenta SÍ o NO.",
+   "gap": 0.36
+  },
+  {
+   "shot": "study",
+   "say": "En Finlandia, adultos entrenaron diez semanas, pararon diez y volvieron diez más.",
+   "show": "En Finlandia, adultos entrenaron 10 semanas, pararon 10 y volvieron 10 más.",
+   "gap": 0.36
+  },
+  {
+   "shot": "loss",
+   "say": "En la pausa perdieron parte de la fuerza y del músculo ganados.",
+   "show": "En la pausa perdieron parte de la fuerza y del músculo ganados.",
+   "gap": 0.36
+  },
+  {
+   "shot": "fast",
+   "say": "Pero al volver, en cinco semanas ganaron más rápido que quienes recién empezaban.",
+   "show": "Pero al volver, en 5 semanas ganaron más rápido que quienes recién empezaban.",
+   "gap": 0.36
+  },
+  {
+   "shot": "same",
+   "say": "Y terminaron igual que quienes entrenaron sin pausa.",
+   "show": "Y terminaron igual que quienes entrenaron sin pausa.",
+   "gap": 0.36
+  },
+  {
+   "shot": "nuclei",
+   "say": "Una pista: en otro estudio, los núcleos nuevos de las fibras siguieron ahí dieciséis semanas sin entrenar.",
+   "show": "Una pista: en otro estudio, los núcleos nuevos de las fibras siguieron ahí 16 semanas sin entrenar.",
+   "gap": 0.36
+  },
+  {
+   "shot": "nuance",
+   "say": "Si eso acelera la vuelta aún se discute. Lo claro: volver vale la pena.",
+   "show": "Si eso acelera la vuelta aún se discute. Lo claro: volver vale la pena.",
+   "gap": 0.36
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.36
+  }
+ ]
+}
