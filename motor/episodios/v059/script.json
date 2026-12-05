@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Haces una sentadilla pesada y justo después saltas. ¿Saltas más alto o más bajo?", "show": "Haces una sentadilla pesada y justo después saltas. ¿Saltas más alto o más bajo?", "gap": 0.36},
+  {"shot": "bet", "say": "Apuesta antes del final: comenta más o menos.", "show": "Apuesta antes del final: comenta MÁS o MENOS.", "gap": 0.36},
+  {"shot": "now", "say": "Justo después, en promedio saltas un poco menos: el músculo sigue cansado.", "show": "Justo después, en promedio saltas un poco menos: el músculo sigue cansado.", "gap": 0.36},
+  {"shot": "wait", "say": "Pero si esperas de cuatro a siete minutos, el salto mejora un poco.", "show": "Pero si esperas de 4 a 7 minutos, el salto mejora un poco.", "gap": 0.36},
+  {"shot": "why", "say": "El cansancio se va antes que la activación. Por eso hay que esperar.", "show": "El cansancio se va antes que la activación. Por eso hay que esperar.", "gap": 0.36},
+  {"shot": "meta", "say": "En sesenta y dos estudios con más de mil personas, el efecto fue pequeño.", "show": "En 62 estudios con más de 1.000 personas, el efecto fue pequeño.", "gap": 0.36},
+  {"shot": "who", "say": "Y fue mayor en quienes llevaban más años entrenando.", "show": "Y fue mayor en quienes llevaban más años entrenando.", "gap": 0.36},
+  {"shot": "twist", "say": "Ojo: si tu calentamiento ya incluye esfuerzos intensos, la ventaja extra casi desaparece.", "show": "Ojo: si tu calentamiento ya incluye esfuerzos intensos, la ventaja extra casi desaparece.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}

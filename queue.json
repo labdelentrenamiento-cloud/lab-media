@@ -2749,6 +2749,41 @@
    "share_cta": true,
    "series": "tu cuerpo te sorprende: memoria muscular (paleta violeta noche + magenta + ámbar vuelta + verde entrena + celeste sin pausa)",
    "evidenceNote": "2026-12-04: verificado al producir (PubMed y web): Halonen et al. 2024 (ensayo aleatorizado; comunicado de la U. de Jyväskylä), Cumming et al. 2024, Psilander et al. 2019 y Hulmi et al. 2025. Las curvas y barras se marcan como esquema; el guion dice que el papel de los núcleos aún se discute."
+  },
+  {
+   "id": "v059",
+   "file": "videos/v059_Potenciacion_salto_LAB.mp4",
+   "title": "Haces una sentadilla pesada y luego saltas… ¿saltas más o menos? #shorts",
+   "caption": "Haces una sentadilla pesada y justo después saltas… ¿saltas más alto o más bajo? 🏋️‍♀️⬆️ Apuesta antes de ver el final: comenta MÁS o MENOS 👇\n\nJusto después, en promedio saltas un poco menos: el músculo sigue cansado (en 19 ensayos, el salto empeoró si se medía entre 0 y 1 minuto). Pero si esperas de 4 a 7 minutos, mejora un poco. Se llama potenciación posactivación: el esfuerzo pesado deja al músculo cansado y \"activado\" a la vez, y el cansancio se va antes. Ojo con las expectativas: en un metaanálisis de 62 estudios con 1.039 personas (Xu, Blazevich, Boullosa et al., 2025) el efecto fue pequeño, mayor en quienes llevaban más años entrenando, y casi desapareció cuando el calentamiento ya incluía esfuerzos intensos. Sirve más como detalle fino para atletas que como truco mágico.\n\n¿Tú calientas con series pesadas antes de saltar o correr? 👇\n\n📤 Envíaselo a alguien que lo necesite y 🔖 guárdalo para tu próximo entrenamiento",
+   "sources": [
+    "Xu, Blazevich, Boullosa et al. (2025), Sports Medicine 55(4):977-1008 – Metaanálisis de 62 estudios (1.039 personas): efecto pequeño (0,30 vs. control), mayor en más entrenados, casi nulo (0,01) si el calentamiento ya era intenso – doi:10.1007/s40279-024-02170-6",
+    "Chen, Su y Yang (2023), Frontiers in Physiology 14:1202789 – 19 ensayos: a 0-1 min el salto empeoró (−0,33); a 4-7 min mejoró (0,31) – doi:10.3389/fphys.2023.1202789",
+    "Wilson et al. (2013), J Strength Cond Res 27(3):854-859 – 32 estudios: efecto 0,14 en no entrenados, 0,29 en entrenados, 0,81 en atletas – doi:10.1519/JSC.0b013e31825c2bdb",
+    "Seitz y Haff (2016), Sports Medicine 46(2):231-240 – 47 estudios: efecto pequeño en salto, mayor en personas más fuertes – doi:10.1007/s40279-015-0415-7",
+    "Tillin y Bishop (2009), Sports Medicine 39(2):147-166 – Equilibrio entre potenciación y fatiga – doi:10.2165/00007256-200939020-00004"
+   ],
+   "hashtags": "#salto #potencia #rendimiento #sentadilla #cienciadelentrenamiento #fuerza",
+   "created": "2026-12-05T02:22:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "SENTADILLA PESADA|Y LUEGO SALTAS…|¿*MÁS* O *MENOS*?",
+   "cover_png": "portadas/v059_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "series": "tu cuerpo te sorprende: potenciación (paleta vino noche + naranja + lima potencia + rojo fatiga + ámbar activación)",
+   "evidenceNote": "2026-12-05: verificado al producir (PubMed y web): Xu et al. 2025 (Sports Med, 62 estudios), Chen et al. 2023, Wilson et al. 2013, Seitz y Haff 2016, Tillin y Bishop 2009. Alturas y curvas marcadas como esquema; el guion dice que el efecto es pequeño y casi desaparece con un calentamiento intenso."
   }
  ],
  "tiktok_paused_until": "2026-11-21",
