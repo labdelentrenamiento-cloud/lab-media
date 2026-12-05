@@ -2573,7 +2573,7 @@
    "created": "2026-11-26T02:29:08-03:00",
    "slot": "2026-12-04T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "664bae02-fcab-48a8-af75-20f53bc5dc2c",
     "publishAt": "2026-12-04T20:00:00-03:00",
     "via": "vidIQ",
@@ -2625,7 +2625,7 @@
    ],
    "hashtags": "#creatina #suplementos #gimnasio #musculo #cienciadelentrenamiento #fitness",
    "created": "2026-12-01T02:23:02-03:00",
-   "slot": null,
+   "slot": "2026-12-05T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
