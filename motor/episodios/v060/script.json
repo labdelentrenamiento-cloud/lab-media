@@ -1,0 +1,13 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Te enjuagas la boca con bebida deportiva y la escupes. ¿Rindes más?", "show": "Te enjuagas la boca con bebida deportiva y la escupes. ¿Rindes más?", "gap": 0.36},
+  {"shot": "bet", "say": "Apuesta antes del final: comenta sí o no.", "show": "Apuesta antes del final: comenta SÍ o NO.", "gap": 0.36},
+  {"shot": "study", "say": "Ciclistas entrenados que solo se enjuagaron con glucosa terminaron una contrarreloj de una hora más de un minuto antes que con placebo.", "show": "Ciclistas entrenados que solo se enjuagaron con glucosa terminaron una contrarreloj de una hora más de un minuto antes que con placebo.", "gap": 0.36},
+  {"shot": "brain", "say": "Sin tragar nada: el azúcar en la boca encendió zonas del cerebro de recompensa y movimiento. El endulzante, no.", "show": "Sin tragar nada: el azúcar en la boca encendió zonas del cerebro de recompensa y movimiento. El endulzante, no.", "gap": 0.36},
+  {"shot": "meta", "say": "Un metaanálisis de noventa ensayos, de dos mil veintiséis, lo confirmó, pero el efecto es pequeño.", "show": "Un metaanálisis de 90 ensayos, de 2026, lo confirmó, pero el efecto es pequeño.", "gap": 0.36},
+  {"shot": "weights", "say": "En pesas, eso sí, la fuerza máxima casi no cambió.", "show": "En pesas, eso sí, la fuerza máxima casi no cambió.", "gap": 0.36},
+  {"shot": "long", "say": "Si entrenas más de una hora, lo recomendado es tragar carbohidratos, no solo enjuagar.", "show": "Si entrenas más de una hora, lo recomendado es tragar carbohidratos, no solo enjuagar.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}

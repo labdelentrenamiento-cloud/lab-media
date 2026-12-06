@@ -2805,6 +2805,42 @@
    "share_cta": true,
    "series": "tu cuerpo te sorprende: potenciación (paleta vino noche + naranja + lima potencia + rojo fatiga + ámbar activación)",
    "evidenceNote": "2026-12-05: verificado al producir (PubMed y web): Xu et al. 2025 (Sports Med, 62 estudios), Chen et al. 2023, Wilson et al. 2013, Seitz y Haff 2016, Tillin y Bishop 2009. Alturas y curvas marcadas como esquema; el guion dice que el efecto es pequeño y casi desaparece con un calentamiento intenso."
+  },
+  {
+   "id": "v060",
+   "file": "videos/v060_Enjuague_carbohidratos_LAB.mp4",
+   "title": "Te enjuagas con bebida deportiva y la escupes… ¿rindes más? #shorts",
+   "caption": "Te enjuagas la boca con bebida deportiva y la escupes, sin tragar nada… ¿rindes más? 🚴‍♀️💦 Apuesta antes de ver el final: comenta SÍ o NO 👇\n\nEn un estudio clásico, 8 ciclistas entrenados terminaron una contrarreloj de cerca de 1 hora unos 1,2 minutos antes (≈2 %) enjuagándose con una solución de glucosa al 6,4 % (parecida a una bebida deportiva) que con un placebo dulce. En resonancia, la glucosa en la boca activó zonas del cerebro ligadas a la recompensa y al control del movimiento; el endulzante (sacarina) no. Un metaanálisis de 90 ensayos (2026) confirmó una mejora pequeña en tiempo, distancia y velocidad. Ojo: en pesas la fuerza máxima casi no cambió (13 ensayos), y si entrenas más de una hora lo recomendado es comer o beber carbohidratos, no solo enjuagar.\n\n¿Tú tomas algo durante tus entrenamientos largos? 👇\n\n📤 Envíaselo a alguien que lo necesite y 🔖 guárdalo para tu próximo entrenamiento",
+   "sources": [
+    "Chambers, Bridge y Jones (2009), The Journal of Physiology 587(8):1779-1794 – 8 ciclistas entrenados: contrarreloj en 60,4 min con enjuague de glucosa al 6,4 % vs. 61,6 min con placebo de sacarina (maltodextrina: 62,6 vs. 64,6 min); en resonancia funcional la glucosa activó zonas de recompensa (cíngulo anterior, estriado) que no respondieron a la sacarina – doi:10.1113/jphysiol.2008.164285",
+    "Zalagkitis, Kraniotaki, Simitzis, Dallas et al. (2026), Nutrients 18(18) – Revisión sistemática y metaanálisis de 90 ensayos controlados: mejoras pequeñas en distancia (g = 0,17), tiempo (g = −0,15), velocidad (g = 0,17) y carga de trabajo (g = 0,25); sin efecto en resistencia muscular, potencia máxima ni VO2máx – doi:10.3390/nu18183099",
+    "Rodrigues Oliveira-Silva et al. (2023), Critical Reviews in Food Science and Nutrition 63(27):8796-8807 – 13 ensayos: sin efecto en la fuerza máxima (+0,25 kg, no significativo); +1,24 repeticiones en resistencia muscular – doi:10.1080/10408398.2022.2057417",
+    "Deng et al. (2025), Journal of the International Society of Sports Nutrition 22(1):2579027 – Metaanálisis de tres niveles (33 estudios de ejercicio): efecto pequeño también después de comer (g = 0,18), mayor en ejercicio aeróbico – doi:10.1080/15502783.2025.2579027",
+    "Brietzke et al. (2019), Sports Medicine 49(1) – 13 estudios en ciclismo: mejoró la potencia media (0,25), no el tiempo total – doi:10.1007/s40279-018-1029-7",
+    "Jeukendrup (2014), Sports Medicine 44(Suppl 1):S25-S33 – Recomendaciones de carbohidratos según la duración: enjuague o pequeñas cantidades en esfuerzos de 45–75 min; ingerir carbohidratos en esfuerzos más largos – doi:10.1007/s40279-014-0148-z"
+   ],
+   "hashtags": "#rendimiento #ciclismo #cerebro #carbohidratos #cienciadelentrenamiento #resistencia",
+   "created": "2026-12-06T02:25:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "TE ENJUAGAS Y *ESCUPES*|LA BEBIDA DEPORTIVA…|¿RINDES *MÁS*?",
+   "cover_png": "portadas/v060_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "series": "tu cuerpo te sorprende: boca-cerebro (paleta azul tinta + rosa azúcar + menta + ámbar + celeste placebo)",
+   "evidenceNote": "2026-12-06: verificado al producir (PubMed y web): Chambers et al. 2009, Zalagkitis et al. 2026 (90 ensayos), Rodrigues Oliveira-Silva et al. 2023, Deng et al. 2025, Brietzke et al. 2019, Jeukendrup 2014. Zonas del cerebro y barras de pesas marcadas como esquema; el guion dice que el efecto es pequeño y no sirve para la fuerza máxima."
   }
  ],
  "tiktok_paused_until": "2026-11-21",
