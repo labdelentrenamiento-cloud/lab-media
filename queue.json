@@ -2692,7 +2692,15 @@
     "url": "https://www.youtube.com/watch?v=1h1aqvHdfD0"
    },
    "instagram": {
-    "status": "pending"
+    "status": "published",
+    "via": "vidIQ",
+    "url": "https://www.instagram.com/labdelentrenamiento/reel/DgoF27dPepA/",
+    "mediaId": "18015316040772004",
+    "containerId": "18046829114688469",
+    "uploadId": "a810fa8e-8cd5-4e36-83aa-d712b3ff108d",
+    "ai_label": true,
+    "published_at": "2026-12-06T21:00:45-03:00",
+    "note": "Chequeo de duplicados con estadísticas no disponible (vidIQ sin créditos); sin rastro previo en queue.json/git."
    },
    "tiktok": {
     "status": "scheduled",
