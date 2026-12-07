@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Te enyesan un brazo por un mes. ¿Puedes salvar su fuerza entrenando el otro?", "show": "Te enyesan un brazo por un mes. ¿Puedes salvar su fuerza entrenando el otro?", "gap": 0.36},
+  {"shot": "bet", "say": "Comenta sí o no antes de ver el resultado.", "show": "Comenta SÍ o NO antes de ver el resultado.", "gap": 0.36},
+  {"shot": "study", "say": "En Canadá enyesaron el antebrazo de dieciséis personas durante cuatro semanas.", "show": "En Canadá enyesaron el antebrazo de 16 personas durante cuatro semanas.", "gap": 0.36},
+  {"shot": "groups", "say": "La mitad entrenó la muñeca del brazo libre tres veces por semana. La otra mitad, nada.", "show": "La mitad entrenó la muñeca del brazo libre tres veces por semana. La otra mitad, nada.", "gap": 0.36},
+  {"shot": "result", "say": "Sin entrenar, el brazo enyesado perdió casi un veintidós por ciento de fuerza. Entrenando el otro, apenas un dos.", "show": "Sin entrenar, el brazo enyesado perdió casi un 22 % de fuerza. Entrenando el otro, apenas un 2 %.", "gap": 0.36},
+  {"shot": "size", "say": "Y conservó su tamaño, pero solo en el mismo músculo que entrenaron del otro lado.", "show": "Y conservó su tamaño, pero solo en el mismo músculo que entrenaron del otro lado.", "gap": 0.36},
+  {"shot": "meta", "say": "Un metaanálisis de dos mil veintiséis confirmó que frena la pérdida de fuerza. El tamaño, solo un poco.", "show": "Un metaanálisis de 2026 confirmó que frena la pérdida de fuerza. El tamaño, solo un poco.", "gap": 0.36},
+  {"shot": "kine", "say": "Si estás inmovilizado, pregúntale a tu kinesiólogo antes de probarlo.", "show": "Si estás inmovilizado, pregúntale a tu kinesiólogo antes de probarlo.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}

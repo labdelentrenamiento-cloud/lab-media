@@ -2862,6 +2862,41 @@
    "share_cta": true,
    "series": "tu cuerpo te sorprende: boca-cerebro (paleta azul tinta + rosa azúcar + menta + ámbar + celeste placebo)",
    "evidenceNote": "2026-12-06: verificado al producir (PubMed y web): Chambers et al. 2009, Zalagkitis et al. 2026 (90 ensayos), Rodrigues Oliveira-Silva et al. 2023, Deng et al. 2025, Brietzke et al. 2019, Jeukendrup 2014. Zonas del cerebro y barras de pesas marcadas como esquema; el guion dice que el efecto es pequeño y no sirve para la fuerza máxima."
+  },
+  {
+   "id": "v061",
+   "file": "videos/v061_Brazo_enyesado_parte2_LAB.mp4",
+   "title": "Te enyesan un brazo un mes… ¿entrenar el otro lo salva? #shorts",
+   "caption": "El otro brazo, parte 2 🦾 Te enyesan el antebrazo por 4 semanas… ¿entrenar el brazo sano salva su fuerza? Apuesta antes del final: comenta SÍ o NO 👇\n\nEn un ensayo en Canadá, 16 personas llevaron yeso en el antebrazo 4 semanas. La mitad entrenó la muñeca del brazo libre (ejercicio excéntrico, 3 veces por semana) y la otra mitad no hizo nada. Sin entrenar, los flexores de la muñeca enyesada perdieron un 21,6 % de fuerza; entrenando el otro brazo, solo un 2,4 %. El músculo enyesado además conservó su tamaño, pero solo el mismo músculo que se entrenó del otro lado (los flexores), no los extensores. Un metaanálisis de 2026 (8 estudios, 189 personas, con investigadores de la Universidad de La Frontera, Chile) confirmó que la educación cruzada frena la pérdida de fuerza (efecto moderado) y conserva poco el tamaño del músculo. Ojo: son pocos estudios, en personas sanas, y no reemplaza la rehabilitación: si estás inmovilizado, consúltalo con tu kinesiólogo.\n\n¿Alguna vez te enyesaron o inmovilizaron un brazo o una pierna? Cuéntanos cuánto tiempo 👇\n\n📤 Envíaselo a alguien que lo necesite y 🔖 guárdalo para tu próximo entrenamiento",
+   "sources": [
+    "Andrushko, Lanovaz, Björkman, Kontulainen y Farthing (2018), Journal of Applied Physiology 124(4):866-876 – Ensayo aleatorizado: 16 personas con yeso en el antebrazo no dominante 4 semanas; entrenar en excéntrico los flexores de la muñeca libre (3 veces/semana) dejó la pérdida de fuerza del brazo enyesado en −2,4 % vs. −21,6 % sin entrenar; área muscular +1,3 % vs. −2,3 %; efecto solo en el músculo homólogo entrenado – doi:10.1152/japplphysiol.00971.2017",
+    "Rodríguez-Coloma, Scott, Bascour-Sandoval, Castillo-Vejar, Carr y Andrushko (2026), Journal of Applied Physiology 140(6):1813-1834 – Metaanálisis de 8 estudios (189 personas) con inmovilización del brazo: la educación cruzada frenó la pérdida de fuerza (g = 0,53) y conservó poco el tamaño muscular (g = 0,19) – doi:10.1152/japplphysiol.00081.2026",
+    "Farthing, Krentz y Magnus (2009), Journal of Applied Physiology 106(3):830-836 – 3 semanas con yeso: el brazo enyesado de quienes entrenaron el brazo libre no perdió fuerza; el del grupo sin entrenar sí – doi:10.1152/japplphysiol.91331.2008",
+    "Valdés, Chalchat, Rehbein, Núñez, García-Vicencio, Martin, Ramirez-Campillo y Peñailillo (2026), Sports Medicine 56(11):2783-2821 – Metaanálisis de 24 estudios: efecto de educación cruzada grande en modelos de inmovilización en personas sanas (certeza alta) – doi:10.1007/s40279-026-02476-7",
+    "Hernando-Garijo et al. (2026), Physiotherapy Theory and Practice – 31 ensayos del tren superior: mejora pequeña de fuerza contralateral sin cambios detectables en el grosor muscular (mecanismo principalmente neural) – doi:10.1080/09593985.2026.2689440"
+   ],
+   "hashtags": "#fuerza #rehabilitacion #kinesiologia #sistemanervioso #cienciadelentrenamiento #lesiones",
+   "created": "2026-12-07T02:23:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "BRAZO *ENYESADO*|¿ENTRENAR EL OTRO|LO *SALVA*?",
+   "cover_png": "portadas/v061_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "series": "el otro brazo, parte 2 (continuación de v037): paleta verde azulado noche + menta + coral + yeso + ámbar",
+   "evidenceNote": "2026-12-07: verificado al producir (PubMed: Andrushko 2018, Farthing 2009, Rodríguez-Coloma 2026, Valdés 2026, Hernando-Garijo 2026; web). Cifras del ensayo = flexores de muñeca, promedio de contracciones. En pantalla: corte transversal marcado como ESQUEMA."
   }
  ],
  "tiktok_paused_until": "2026-11-21",
