@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Hay pesos que no puedes subir, pero sí puedes bajar. ¿Por qué?",
+   "show": "Hay pesos que no puedes subir, pero sí puedes bajar. ¿Por qué?",
+   "gap": 0.36
+  },
+  {
+   "shot": "bet",
+   "say": "Apuesta antes del final: ¿cuánto más fuerte eres bajando? ¿Diez, cuarenta o cien por ciento?",
+   "show": "Apuesta antes del final: ¿cuánto más fuerte eres bajando? ¿10, 40 o 100 %?",
+   "gap": 0.36
+  },
+  {
+   "shot": "answer",
+   "say": "En trescientos treinta y cinco estudios con más de doce mil personas: cerca de un cuarenta por ciento.",
+   "show": "En 335 estudios con más de 12.000 personas: cerca de un 40 %.",
+   "gap": 0.36
+  },
+  {
+   "shot": "age",
+   "say": "Y en adultos mayores la diferencia crece: cerca de un sesenta por ciento.",
+   "show": "Y en adultos mayores la diferencia crece: cerca de un 60 %.",
+   "gap": 0.36
+  },
+  {
+   "shot": "titin",
+   "say": "Una explicación: al estirarse con carga, una proteína gigante, la titina, se tensa como un resorte y suma fuerza.",
+   "show": "Una explicación: al estirarse con carga, una proteína gigante, la titina, se tensa como un resorte y suma fuerza.",
+   "gap": 0.36
+  },
+  {
+   "shot": "oxygen",
+   "say": "Y gasta menos: frenando unos pedales que giraban solos, usaron un sesenta y cinco por ciento menos de oxígeno.",
+   "show": "Y gasta menos: frenando unos pedales que giraban solos, usaron un 65 % menos de oxígeno.",
+   "gap": 0.36
+  },
+  {
+   "shot": "caveat",
+   "say": "Ojo: casi todo se midió en máquinas de laboratorio, y la cifra cambia según el ejercicio.",
+   "show": "Ojo: casi todo se midió en máquinas de laboratorio, y la cifra cambia según el ejercicio.",
+   "gap": 0.36
+  },
+  {
+   "shot": "tip",
+   "say": "Así que no dejes caer el peso: controlar la bajada también es entrenar.",
+   "show": "Así que no dejes caer el peso: controlar la bajada también es entrenar.",
+   "gap": 0.36
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.36
+  }
+ ]
+}

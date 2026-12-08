@@ -2918,6 +2918,41 @@
    "share_cta": true,
    "series": "el otro brazo, parte 2 (continuación de v037): paleta verde azulado noche + menta + coral + yeso + ámbar",
    "evidenceNote": "2026-12-07: verificado al producir (PubMed: Andrushko 2018, Farthing 2009, Rodríguez-Coloma 2026, Valdés 2026, Hernando-Garijo 2026; web). Cifras del ensayo = flexores de muñeca, promedio de contracciones. En pantalla: corte transversal marcado como ESQUEMA."
+  },
+  {
+   "id": "v062",
+   "file": "videos/v062_Fuerza_al_bajar_LAB.mp4",
+   "title": "¿Por qué puedes bajar un peso que no puedes subir? #shorts",
+   "caption": "Hay pesos que no puedes subir… pero sí puedes bajar 🏋️‍♀️⬇️ Apuesta antes de ver el final: ¿cuánto más fuerte eres bajando? Comenta 10, 40 o 100 % 👇\n\nJuntando 335 estudios con 12.546 personas (Nuzzo et al., 2023), la fuerza al bajar un peso (excéntrica) fue en promedio 1,41 veces la fuerza al subirlo (concéntrica): cerca de un 40 % más. En adultos mayores la diferencia fue todavía mayor (×1,62, frente a ×1,39 en adultos jóvenes). Una explicación: la titina, una proteína gigante del músculo, se tensa al estirarse con carga y suma fuerza, como un resorte. Y además gasta menos: en un estudio con 11 hombres (Peñailillo, Blazevich y Nosaka, 2017; el primer autor, de la Universidad Finis Terrae en Santiago), frenar unos pedales que giraban solos usó un 65 % menos de oxígeno que pedalear con el mismo trabajo, con menos activación muscular. Ojo: el 98 % de las mediciones se hizo en máquinas isocinéticas de laboratorio, y la cifra cambia mucho según el ejercicio (de ×1,32 a ×2,61) y la velocidad. En el gimnasio, lo práctico: no dejes caer el peso, controla la bajada.\n\n¿Tú controlas la bajada o dejas caer el peso? 👇\n\n📤 Envíaselo a alguien que lo necesite y 🔖 guárdalo para tu próximo entrenamiento",
+   "sources": [
+    "Nuzzo, Pinto, Nosaka y Steele (2023), Sports Medicine 53(6):1125-1136 – Metaanálisis bayesiano: 1.516 razones excéntrica:concéntrica de 12.546 personas en 335 estudios; razón global 1,41 (IC 1,38-1,44); hombres 1,38, mujeres 1,47; adultos mayores 1,62 vs. jóvenes 1,39; según ejercicio 1,32 a 2,61; ~98 % medido en dinamómetros isocinéticos; la razón aumenta con la velocidad – doi:10.1007/s40279-023-01851-y",
+    "Hessel, Lindstedt y Nishikawa (2017), Frontiers in Physiology 8:70 – Revisión: la rigidez de la titina aumenta con la producción de fuerza, lo que ayudaría a explicar la mayor fuerza y el menor costo energético de las contracciones excéntricas – doi:10.3389/fphys.2017.00070",
+    "Peñailillo, Blazevich y Nosaka (2017), Journal of Applied Physiology 123(4):884-893 – 11 hombres no entrenados, bicicleta excéntrica vs. concéntrica al mismo trabajo (65 % de la potencia máxima): consumo de oxígeno −65 % y frecuencia cardiaca −35 %, con menor activación muscular (EMG) – doi:10.1152/japplphysiol.00536.2016",
+    "Duchateau y Enoka (2016), Journal of Experimental Biology 219(2):197-204 – Revisión: el sistema nervioso controla distinto las contracciones excéntricas (menor frecuencia de descarga, inhibición espinal) – doi:10.1242/jeb.123158",
+    "Elmer et al. (2013), European Journal of Applied Physiology 113(10):2541-2552 – Bicicleta de brazos excéntrica: consumo de oxígeno, gasto cardiaco y frecuencia cardiaca 25-50 % menores que la concéntrica al mismo trabajo – doi:10.1007/s00421-013-2687-7"
+   ],
+   "hashtags": "#fuerza #musculo #gimnasio #excentrico #cienciadelentrenamiento #fitness",
+   "created": "2026-12-08T02:22:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "NO PUEDES *SUBIRLO*|PERO SÍ *BAJARLO*|¿POR QUÉ?",
+   "cover_png": "portadas/v062_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "series": "tu cuerpo te sorprende / récords del cuerpo: fuerza al bajar (paleta chocolate noche + turquesa + coral subir + lima bajar + magenta titina + ámbar)",
+   "evidenceNote": "2026-12-08: verificado al producir (PubMed: Nuzzo et al. 2023, Hessel et al. 2017, Peñailillo et al. 2017, Duchateau y Enoka 2016, Elmer et al. 2013; web). En pantalla: 'cerca de un 40 %' (razón 1,41), adultos mayores 1,62; sarcómero y dinamómetro marcados como ESQUEMA; aviso de que el 98 % se midió en máquinas isocinéticas y que la cifra varía según el ejercicio. Revisión de evidencia de v057–v061: verificados entre el 3 y el 7 dic, sin evidencia nueva que los contradiga."
   }
  ],
  "tiktok_paused_until": "2026-11-21",
