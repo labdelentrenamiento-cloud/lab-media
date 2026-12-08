@@ -2739,7 +2739,7 @@
    "created": "2026-12-03T02:23:07-03:00",
    "slot": "2026-12-07T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "979732a5-196d-4aec-9ecd-cbda42615bb8",
     "publishAt": "2026-12-07T20:00:00-03:00",
     "via": "vidIQ",
@@ -2792,7 +2792,7 @@
    ],
    "hashtags": "#memoriamuscular #musculo #gimnasio #fuerza #cienciadelentrenamiento #fitness",
    "created": "2026-12-04T02:22:00-03:00",
-   "slot": null,
+   "slot": "2026-12-08T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
