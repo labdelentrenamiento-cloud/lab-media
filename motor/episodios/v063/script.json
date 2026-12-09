@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Un ejercicio nuevo te deja adolorido por días. La segunda vez, mucho menos. ¿Por qué?",
+   "show": "Un ejercicio nuevo te deja adolorido por días. La segunda vez, mucho menos. ¿Por qué?",
+   "gap": 0.36
+  },
+  {
+   "shot": "bet",
+   "say": "Apuesta antes del final: ¿cuánto dura esa protección? ¿Una semana, un mes o seis meses?",
+   "show": "Apuesta antes del final: ¿cuánto dura esa protección? ¿1 semana, 1 mes o 6 meses?",
+   "gap": 0.36
+  },
+  {
+   "shot": "name",
+   "say": "Se llama efecto de la sesión repetida: después de una sola sesión, el músculo se daña menos.",
+   "show": "Se llama efecto de la sesión repetida: después de una sola sesión, el músculo se daña menos.",
+   "gap": 0.36
+  },
+  {
+   "shot": "meta",
+   "say": "En veinte estudios, la segunda vez hubo menos dolor y se perdió menos fuerza.",
+   "show": "En 20 estudios, la segunda vez hubo menos dolor y se perdió menos fuerza.",
+   "gap": 0.36
+  },
+  {
+   "shot": "answer",
+   "say": "¿Y cuánto dura? En un estudio con el brazo, al menos seis meses. Al año, ya no estaba.",
+   "show": "¿Y cuánto dura? En un estudio con el brazo, al menos 6 meses. Al año, ya no estaba.",
+   "gap": 0.36
+  },
+  {
+   "shot": "light",
+   "say": "Y no hace falta sufrir: con un peso del veinte por ciento de tu fuerza ya hubo algo de protección.",
+   "show": "Y no hace falta sufrir: con un peso del 20 % de tu fuerza ya hubo algo de protección.",
+   "gap": 0.36
+  },
+  {
+   "shot": "why",
+   "say": "¿Cómo lo hace? Aún se investiga: nervios, tejido e inflamación.",
+   "show": "¿Cómo lo hace? Aún se investiga: nervios, tejido e inflamación.",
+   "gap": 0.36
+  },
+  {
+   "shot": "tip",
+   "say": "Así que, si empiezas una rutina nueva, ve suave las primeras sesiones.",
+   "show": "Así que, si empiezas una rutina nueva, ve suave las primeras sesiones.",
+   "gap": 0.36
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.36
+  }
+ ]
+}
