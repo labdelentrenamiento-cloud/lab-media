@@ -2851,7 +2851,7 @@
    "created": "2026-12-05T02:22:00-03:00",
    "slot": "2026-12-09T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "3396a0c6-619c-48ad-82d2-d2eee49583f4",
     "publishAt": "2026-12-09T20:00:00-03:00",
     "via": "vidIQ",
@@ -2871,13 +2871,14 @@
     "note": "Chequeo de duplicados con vidiq_instagram_my_post_analytics (el último reel era v058); sin duplicado."
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "4f03cb7b-2685-4142-bdbb-c56036c86f46",
     "publishAt": "2026-12-09T22:00:00-03:00",
     "ai_label": true,
     "via": "vidIQ",
     "vidiq_post": "68bc7c64-a547-40ef-b62d-829b85a588d1",
-    "uploadId": "0dbf5a2f-8e74-42a1-96ea-818e80891eca"
+    "uploadId": "0dbf5a2f-8e74-42a1-96ea-818e80891eca",
+    "url": "https://www.tiktok.com/@labdelentrenamiento/video/7717474524870069524"
    },
    "synced_to_pc": false,
    "file_ready": true,
@@ -2905,7 +2906,7 @@
    ],
    "hashtags": "#rendimiento #ciclismo #cerebro #carbohidratos #cienciadelentrenamiento #resistencia",
    "created": "2026-12-06T02:25:00-03:00",
-   "slot": null,
+   "slot": "2026-12-10T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
