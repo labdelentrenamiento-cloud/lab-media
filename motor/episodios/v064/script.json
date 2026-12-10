@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Te da un calambre en plena serie, y todos te dicen: es falta de agua o de potasio.", "show": "Te da un calambre en plena serie, y todos te dicen: es falta de agua o de potasio.", "gap": 0.36},
+  {"shot": "bet", "say": "Apuesta antes del final: ¿qué predice mejor un calambre? ¿Poca agua, poca sal, o haberlos tenido antes?", "show": "Apuesta antes del final: ¿qué predice mejor un calambre? ¿Poca agua, poca sal, o haberlos tenido antes?", "gap": 0.36},
+  {"shot": "ironman", "say": "En doscientos diez triatletas de Ironman, los que tuvieron calambres no tenían menos sodio ni perdieron más peso.", "show": "En 210 triatletas de Ironman, los que tuvieron calambres no tenían menos sodio ni perdieron más peso.", "gap": 0.36},
+  {"shot": "fast", "say": "Les dio más a los que iban más rápido. El cansancio del músculo parece pesar más.", "show": "Les dio más a los que iban más rápido. El cansancio del músculo parece pesar más.", "gap": 0.36},
+  {"shot": "reflex", "say": "La hipótesis principal: el músculo fatigado recibe más señales de contraerse y menos de frenar.", "show": "La hipótesis principal: el músculo fatigado recibe más señales de contraerse y menos de frenar.", "gap": 0.36},
+  {"shot": "answer", "say": "¿Y la apuesta? En nueve estudios con más de once mil personas, lo más claro fue haberlos tenido antes.", "show": "¿Y la apuesta? En 9 estudios con más de 11.000 personas, lo más claro fue haberlos tenido antes.", "gap": 0.36},
+  {"shot": "banana", "say": "¿Y el plátano? El potasio en tu sangre sube poco y tarde. No corta un calambre.", "show": "¿Y el plátano? El potasio en tu sangre sube poco y tarde. No corta un calambre.", "gap": 0.36},
+  {"shot": "tip", "say": "Lo que sí sirve en el momento: estirar suave ese músculo hasta que se suelte.", "show": "Lo que sí sirve en el momento: estirar suave ese músculo hasta que se suelte.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
