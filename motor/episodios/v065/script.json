@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Última repetición, y tus brazos empiezan a temblar solos. ¿Por qué pasa?", "show": "Última repetición, y tus brazos empiezan a temblar solos. ¿Por qué pasa?", "gap": 0.36},
+  {"shot": "bet", "say": "Apuesta antes del final: si cansas un solo brazo, ¿el otro también tiembla más? Comenta sí o no.", "show": "Apuesta antes del final: si cansas un solo brazo, ¿el otro también tiembla más? Comenta SÍ o NO.", "gap": 0.36},
+  {"shot": "always", "say": "Aunque no lo notes, tu cuerpo siempre tiembla un poquito, unas diez veces por segundo.", "show": "Aunque no lo notes, tu cuerpo siempre tiembla un poquito, unas 10 veces por segundo.", "gap": 0.36},
+  {"shot": "pulses", "say": "Es que tu músculo no tira parejo: tira a pulsos, con muchas unidades motoras que se encienden y se apagan.", "show": "Es que tu músculo no tira parejo: tira a pulsos, con muchas unidades motoras que se encienden y se apagan.", "gap": 0.36},
+  {"shot": "fatigue", "say": "Cuando se cansa, tu cerebro manda más señal, y esos pulsos se vuelven menos parejos.", "show": "Cuando se cansa, tu cerebro manda más señal, y esos pulsos se vuelven menos parejos.", "gap": 0.36},
+  {"shot": "review", "say": "Una revisión de veintiocho estudios lo midió: en casi siete de cada diez, el temblor aumentó tras un esfuerzo fatigante.", "show": "Una revisión de 28 estudios lo confirma: en casi 7 de cada 10, el temblor aumentó tras un esfuerzo fatigante.", "gap": 0.36},
+  {"shot": "answer", "say": "¿Y la apuesta? Sí. Cansaron un solo brazo, y el dedo del otro también tembló más.", "show": "¿Y la apuesta? Sí. Cansaron un solo brazo, y el dedo del otro también tembló más.", "gap": 0.36},
+  {"shot": "tip", "say": "Temblar al final de una serie dura es normal. Si tiemblas sin esfuerzo, o no se te pasa, consulta a un profesional.", "show": "Temblar al final de una serie dura es normal. Si tiemblas sin esfuerzo, o no se te pasa, consulta a un profesional.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
