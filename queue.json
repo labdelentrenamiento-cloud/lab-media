@@ -2973,7 +2973,15 @@
     "url": "https://www.youtube.com/watch?v=AoB0NShHmcs"
    },
    "instagram": {
-    "status": "pending"
+    "status": "published",
+    "via": "vidIQ",
+    "url": "https://www.instagram.com/labdelentrenamiento/reel/Dg09w0uh7JI/",
+    "mediaId": "18042672869850813",
+    "containerId": "18047824178688469",
+    "uploadId": "a851b83c-1d55-4433-9bf1-d206a4cb0c6a",
+    "ai_label": true,
+    "published_at": "2026-12-11T21:00:38-03:00",
+    "note": "Chequeo de duplicados con vidiq_instagram_my_post_analytics no disponible (error de vidIQ); sin rastro previo en queue.json/git. Fuentes abreviadas en el caption (autores, revista y DOI) para caber en 2200 caracteres."
    },
    "tiktok": {
     "status": "scheduled",
