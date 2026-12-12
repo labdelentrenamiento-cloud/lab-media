@@ -3020,13 +3020,24 @@
    "created": "2026-12-08T02:22:00-03:00",
    "slot": "2026-12-12T20:00:00-03:00",
    "youtube": {
-    "status": "pending"
+    "status": "scheduled",
+    "publicationId": "f27fdde1-943c-4602-ac19-e864441351c2",
+    "publishAt": "2026-12-12T20:00:00-03:00",
+    "via": "vidIQ",
+    "vidiq_post": "47c5a667-da03-4838-89ef-d335c999b52d",
+    "uploadId": "f5516193-b322-4fa9-bf6d-a3b9b44a9a52"
    },
    "instagram": {
     "status": "pending"
    },
    "tiktok": {
-    "status": "pending"
+    "status": "scheduled",
+    "publicationId": "777face3-6ba0-466c-b609-2de719d3f3e1",
+    "publishAt": "2026-12-12T22:00:00-03:00",
+    "ai_label": true,
+    "via": "vidIQ",
+    "vidiq_post": "47c5a667-da03-4838-89ef-d335c999b52d",
+    "uploadId": "f5516193-b322-4fa9-bf6d-a3b9b44a9a52"
    },
    "synced_to_pc": false,
    "file_ready": true,
