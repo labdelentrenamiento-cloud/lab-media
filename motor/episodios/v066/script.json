@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Lo que te dices por dentro al entrenar cambia cuánto rindes. Y está medido.",
+   "show": "Lo que te dices por dentro al entrenar cambia cuánto rindes. Y está medido.",
+   "gap": 0.36
+  },
+  {
+   "shot": "bet",
+   "say": "Apuesta: ¿rindes más si te hablas de tú, o de yo? Comenta tú o yo.",
+   "show": "Apuesta: ¿rindes más si te hablas de TÚ, o de YO? Comenta TÚ o YO.",
+   "gap": 0.36
+  },
+  {
+   "shot": "trial",
+   "say": "Veinticuatro personas practicaron frases de ánimo dos semanas, y aguantaron un dieciocho por ciento más pedaleando.",
+   "show": "24 personas practicaron frases de ánimo 2 semanas, y aguantaron un 18 % más pedaleando.",
+   "gap": 0.36
+  },
+  {
+   "shot": "rpe",
+   "say": "Y el esfuerzo se les hizo más liviano.",
+   "show": "Y el esfuerzo se les hizo más liviano.",
+   "gap": 0.36
+  },
+  {
+   "shot": "meta",
+   "say": "Treinta y tres ensayos lo confirman, aunque con evidencia de certeza baja.",
+   "show": "33 ensayos lo confirman, aunque con evidencia de certeza baja.",
+   "gap": 0.36
+  },
+  {
+   "shot": "content",
+   "say": "Lo que más ayudó: instrucciones concretas, como codos pegados, más que el puro ánimo.",
+   "show": "Lo que más ayudó: instrucciones concretas, como «codos pegados», más que el puro ánimo.",
+   "gap": 0.36
+  },
+  {
+   "shot": "answer",
+   "say": "¿Y la apuesta? Con tú, dieciséis ciclistas fueron más rápidos. Pero sumando todos los ensayos, el pronombre no marcó una diferencia clara.",
+   "show": "¿Y la apuesta? Con TÚ, 16 ciclistas fueron más rápidos. Pero sumando todos los ensayos, el pronombre no marcó una diferencia clara.",
+   "gap": 0.36
+  },
+  {
+   "shot": "tip",
+   "say": "Elige una frase corta y concreta, y repítela en tu próxima serie difícil.",
+   "show": "Elige una frase corta y concreta, y repítela en tu próxima serie difícil.",
+   "gap": 0.36
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.36
+  }
+ ]
+}
