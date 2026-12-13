@@ -3020,7 +3020,7 @@
    "created": "2026-12-08T02:22:00-03:00",
    "slot": "2026-12-12T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "f27fdde1-943c-4602-ac19-e864441351c2",
     "publishAt": "2026-12-12T20:00:00-03:00",
     "via": "vidIQ",
@@ -3040,13 +3040,14 @@
     "note": "Chequeo de duplicados con vidiq_instagram_my_post_analytics (owner_insights no disponible; el último reel era v061); sin duplicado. Fuentes abreviadas en el caption (autores, revista y DOI) para caber en 2200 caracteres."
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "777face3-6ba0-466c-b609-2de719d3f3e1",
     "publishAt": "2026-12-12T22:00:00-03:00",
     "ai_label": true,
     "via": "vidIQ",
     "vidiq_post": "47c5a667-da03-4838-89ef-d335c999b52d",
-    "uploadId": "f5516193-b322-4fa9-bf6d-a3b9b44a9a52"
+    "uploadId": "f5516193-b322-4fa9-bf6d-a3b9b44a9a52",
+    "url": "https://www.tiktok.com/@labdelentrenamiento/video/7718587835246300436"
    },
    "synced_to_pc": false,
    "file_ready": true,
