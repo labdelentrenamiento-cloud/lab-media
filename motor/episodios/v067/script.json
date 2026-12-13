@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "¿Gritar mientras levantas te hace más fuerte, o es puro show?", "show": "¿Gritar mientras levantas te hace más fuerte, o es puro show?", "gap": 0.36},
+  {"shot": "bet", "say": "Apuesta antes del final: ¿el grito suma fuerza? Comenta sí o no.", "show": "Apuesta antes del final: ¿el grito suma fuerza? Comenta SÍ o NO.", "gap": 0.36},
+  {"shot": "ikai", "say": "Ya en mil novecientos sesenta y uno, un grito subió la fuerza del brazo cerca de un doce por ciento.", "show": "Ya en 1961, un grito subió la fuerza del brazo cerca de un 12 %.", "gap": 0.36},
+  {"shot": "grip", "say": "En Japón, diecinueve jóvenes apretaron con todo, y gritando apretaron cerca de un quince por ciento más.", "show": "En Japón, 19 jóvenes apretaron con todo, y gritando apretaron cerca de un 15 % más.", "gap": 0.36},
+  {"shot": "brain", "say": "Con el grito, su cerebro frenó menos al músculo, y sus pupilas se dilataron, una señal de alerta.", "show": "Con el grito, su cerebro frenó menos al músculo, y sus pupilas se dilataron, una señal de alerta.", "gap": 0.36},
+  {"shot": "martial", "say": "En veinticuatro artistas marciales, gruñir dio entre cinco y diez por ciento más potencia en golpes y patadas.", "show": "En 24 artistas marciales, gruñir dio entre 5 y 10 % más potencia en golpes y patadas.", "gap": 0.36},
+  {"shot": "answer", "say": "¿Y la apuesta? Sí, muchas veces suma, pero no siempre: en un peso muerto y en un lanzamiento no hubo diferencia.", "show": "¿Y la apuesta? SÍ, muchas veces suma, pero no siempre: en un peso muerto y en un lanzamiento no hubo diferencia.", "gap": 0.36},
+  {"shot": "tip", "say": "Pruébalo en tu intento más pesado, con un grito corto, y avisa a quien entrena al lado.", "show": "Pruébalo en tu intento más pesado, con un grito corto, y avisa a quien entrena al lado.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
