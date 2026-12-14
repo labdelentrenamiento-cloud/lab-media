@@ -3263,6 +3263,41 @@
    "share_cta": true,
    "series": "tu cerebro te esconde fuerza: el grito (paleta noche violeta + naranja grito + cian cerebro + ámbar)",
    "evidenceNote": "2026-12-13: verificado al producir (PubMed texto completo: Takarada y Nozaki 2021 y 2022; Sawyer et al. 2025 PDF; abstracts: Morales et al. 1999, Welch y Tschampl 2012, O'Connell et al. 2014; Ikai y Steinhaus 1961 vía citas en Takarada 2021 y Sinnett 2018; vidIQ outliers: 'por qué los boxeadores hacen ruido' y 'tu cerebro te esconde fuerza' virales). En pantalla: ≈+12 % (1961, flexión de codo, marcado ESQUEMA con base 100), ≈+15 % con 260→304 N, 'menos inhibición en la corteza motora · pupila +12 %' marcado ESQUEMA, golpe +9–10 % y patada +5–10 %, y los nulos (peso muerto isométrico, lanzamiento). No hay metaanálisis sobre grito y fuerza: se dice 'muchas veces suma, pero no siempre'. Revisión de evidencia de v063–v066 (PubMed, entradas 10–13 dic 2026): solo Xiao et al. 2026 (ya usado en v066); nada contradice los guiones."
+  },
+  {
+   "id": "v068",
+   "file": "videos/v068_Bandas_LAB.mp4",
+   "title": "¿Bandas elásticas o pesas: cuál te hace más fuerte? #shorts",
+   "caption": "¿Entrenas en casa con bandas y sientes que «no cuenta»? 🟣 Esto pasó cuando las compararon con las pesas.\n\nJuntando 8 estudios, las bandas y las máquinas o mancuernas dieron mejoras de fuerza parecidas en piernas y brazos, sin un ganador claro (Lopes et al., 2019). En 30 estudiantes con experiencia, flexiones con banda y press de banca (6RM, 5 semanas) subieron la fuerza de forma similar: entre 14 y 22 % en ambos grupos (Calatayud et al., 2015). En personas mayores (102 ensayos, 4.754 personas) todas las formas de entrenar fuerza funcionaron: las máquinas quedaron un poco arriba, pero las bandas también tuvieron un efecto grande (Wiedenmann et al., 2025). La trampa: la banda casi no tira al inicio del movimiento y se endurece al final; en la sentadilla, los cuádriceps se activaron bastante menos con banda que con barra (Iversen et al., 2017). Si entrenas con bandas: llega cerca del fallo y, cuando te sobren repeticiones, usa una banda más dura o acórtala.\n\n¿Tú entrenas más con 🟣 bandas o con 🏋️ pesas? 👇\n\n📤 Envíaselo a alguien que lo necesite y 🔖 guárdalo para tu próximo entrenamiento",
+   "sources": [
+    "Lopes et al. (2019), SAGE Open Medicine 7:2050312119831116 (corrección 2020) – Revisión sistemática y metaanálisis de 8 estudios: entrenar con resistencia elástica vs. convencional (máquinas y mancuernas) no mostró superioridad en fuerza de miembro inferior (SMD −0,11; IC95 % −0,40 a 0,19) ni superior (SMD 0,09; IC95 % −0,18 a 0,35) – doi:10.1177/2050312119831116",
+    "Calatayud et al. (2015), Journal of Strength and Conditioning Research 29(1):246-253 – Ensayo aleatorizado, 30 universitarios con experiencia avanzada en pesas, 5 semanas a 6RM: press de banca y flexiones con banda elástica (con activación EMG comparable) mejoraron 1RM y 6RM de forma similar (cambios de 13,65 a 22,21 %); el control no cambió – doi:10.1519/JSC.0000000000000589",
+    "Wiedenmann, Held y Morat (2025), Gerontology 71(7):576-588 – Metaanálisis en red, 102 ensayos, 4.754 personas mayores (63–87 años): efecto en fuerza vs. no entrenar: máquinas SMD 1,34; peso libre 1,15; bandas elásticas 0,93; mixto 0,88; peso corporal 0,71 – doi:10.1159/000546346",
+    "Iversen et al. (2017), European Journal of Sport Science 17(8):973-982 – 29 hombres y mujeres, diseño cruzado: con bandas elásticas la activación de los músculos principales fue menor que con barra o poleas; en la sentadilla, la activación del cuádriceps fue sustancialmente menor; las diferencias aparecían sobre todo cuando la banda estaba floja y casi desaparecían cuando estaba estirada – doi:10.1080/17461391.2017.1337229",
+    "Schott et al. (2026), Experimental Gerontology 221:113182 – 48 personas mayores, 12 semanas: bandas elásticas y peso libre mejoraron de forma parecida pruebas funcionales (escaleras, levantar una caja, sentarse y pararse) frente al control – doi:10.1016/j.exger.2026.113182"
+   ],
+   "hashtags": "#fuerza #bandaselasticas #entrenamientoencasa #gimnasio #cienciadelentrenamiento #fitness",
+   "created": "2026-12-14T02:20:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "¿*BANDAS*|O *PESAS*?|¿CUÁL DA MÁS FUERZA?",
+   "cover_png": "portadas/v068_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "series": "en casa vs. gimnasio: bandas o pesas (paleta noche verde azulado + magenta banda + cian pesas + ámbar)",
+   "evidenceNote": "2026-12-14: verificado al producir (PubMed: abstracts de Lopes et al. 2019 con su corrección, Calatayud et al. 2015, Wiedenmann et al. 2025, Iversen et al. 2017, Schott et al. 2026; búsqueda de metaanálisis 2021–2026 sobre bandas elásticas: ninguno contradice la conclusión). En pantalla: 8 estudios sin ganador (fuerza máxima), barras de flexiones con banda vs. press marcadas ESQUEMA con el rango real 14–22 %, SMD en mayores (1,34 / 1,15 / 0,93 / 0,71), curva de tensión marcada ESQUEMA y activación del cuádriceps marcada ESQUEMA. No se afirma nada sobre hipertrofia (hay pocos estudios directos en adultos jóvenes). Consejo 'acórtala' se deriva de Iversen 2017 (la diferencia casi desaparece con la banda estirada). Revisión de evidencia de v064–v067 (PubMed, entradas 12–14 dic 2026): nada nuevo que contradiga los guiones."
   }
  ],
  "tiktok_paused_until": "2026-11-21",

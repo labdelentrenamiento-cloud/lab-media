@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "¿Entrenar con bandas elásticas te hace tan fuerte como levantar pesas?", "show": "¿Entrenar con bandas elásticas te hace tan fuerte como levantar pesas?", "gap": 0.36},
+  {"shot": "meta", "say": "Un metaanálisis juntó ocho estudios que compararon bandas contra máquinas y mancuernas.", "show": "Un metaanálisis juntó 8 estudios que compararon bandas contra máquinas y mancuernas.", "gap": 0.36},
+  {"shot": "tie", "say": "En fuerza de piernas y de brazos, ninguna ganó: las mejoras fueron parecidas.", "show": "En fuerza de piernas y de brazos, ninguna ganó: las mejoras fueron parecidas.", "gap": 0.36},
+  {"shot": "pushup", "say": "En treinta estudiantes con experiencia, flexiones con banda y press de banca subieron la fuerza casi lo mismo en cinco semanas.", "show": "En 30 estudiantes con experiencia, flexiones con banda y press de banca subieron la fuerza casi lo mismo en 5 semanas.", "gap": 0.36},
+  {"shot": "older", "say": "En personas mayores, con ciento dos ensayos, las máquinas quedaron un poco arriba, pero las bandas también funcionaron muy bien.", "show": "En personas mayores, con 102 ensayos, las máquinas quedaron un poco arriba, pero las bandas también funcionaron muy bien.", "gap": 0.36},
+  {"shot": "trap", "say": "La trampa: la banda casi no pesa al inicio del movimiento y se pone dura al final.", "show": "La trampa: la banda casi no pesa al inicio del movimiento y se pone dura al final.", "gap": 0.36},
+  {"shot": "squat", "say": "Por eso, en la sentadilla con banda, los cuádriceps trabajaron bastante menos que con barra.", "show": "Por eso, en la sentadilla con banda, los cuádriceps trabajaron bastante menos que con barra.", "gap": 0.36},
+  {"shot": "tip", "say": "Si usas bandas, llega cerca del fallo, y cuando te sobren repeticiones, usa una más dura o acórtala.", "show": "Si usas bandas, llega cerca del fallo, y cuando te sobren repeticiones, usa una más dura o acórtala.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
