@@ -3145,7 +3145,15 @@
     "url": "https://www.youtube.com/watch?v=LO92wUL9oXQ"
    },
    "instagram": {
-    "status": "pending"
+    "status": "published",
+    "via": "vidIQ",
+    "url": "https://www.instagram.com/labdelentrenamiento/reel/Dg8sJlfs8sl/",
+    "mediaId": "17906625174378121",
+    "containerId": "18048465590688469",
+    "uploadId": "96377a4a-5be5-4539-992d-5fc70fe60302",
+    "ai_label": true,
+    "published_at": "2026-12-14T21:00:37-03:00",
+    "note": "Chequeo de duplicados con vidiq_instagram_my_post_analytics (owner_insights no disponible; el último reel era v063); sin duplicado. Fuentes abreviadas en el caption (autores, revista y DOI) para caber en 2200 caracteres."
    },
    "tiktok": {
     "status": "scheduled",
