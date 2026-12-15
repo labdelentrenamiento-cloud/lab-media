@@ -1,0 +1,13 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "¿Calentar antes de las pesas, o ir directo a tus series?", "show": "¿Calentar antes de las pesas, o ir directo a tus series?", "gap": 0.36},
+  {"shot": "study", "say": "Veintinueve personas entrenadas hicieron series de diez repeticiones hasta el fallo, con y sin series de calentamiento.", "show": "29 personas entrenadas hicieron series de 10 repeticiones hasta el fallo, con y sin series de calentamiento.", "gap": 0.36},
+  {"shot": "result", "say": "Sin calentar, hicieron prácticamente las mismas repeticiones.", "show": "Sin calentar, hicieron prácticamente las mismas repeticiones.", "gap": 0.36},
+  {"shot": "heavy", "say": "Pero si vas a levantar pesado, cambia: una revisión de treinta y un ensayos encontró que calentar con cargas altas mejora la fuerza y la potencia.", "show": "Pero si vas a levantar pesado, cambia: una revisión de 31 ensayos encontró que calentar con cargas altas mejora la fuerza y la potencia.", "gap": 0.36},
+  {"shot": "temp", "say": "Además, un músculo más caliente es más explosivo: cerca de un cuatro por ciento más de potencia por cada grado.", "show": "Además, un músculo más caliente es más explosivo: cerca de un 4 % más de potencia por cada grado.", "gap": 0.36},
+  {"shot": "light", "say": "Ojo: unas pocas repeticiones con muy poco peso no alcanzaron para rendir al máximo en sentadilla y press.", "show": "Ojo: unas pocas repeticiones con muy poco peso no alcanzaron para rendir al máximo en sentadilla y press.", "gap": 0.36},
+  {"shot": "tip", "say": "Si entrenas a unas diez repeticiones, te basta con una serie ligera; si vas pesado, sube el peso por escalones hasta tu carga.", "show": "Si entrenas a unas 10 repeticiones, te basta con una serie ligera; si vas pesado, sube el peso por escalones hasta tu carga.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
