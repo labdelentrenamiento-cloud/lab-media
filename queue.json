@@ -3136,7 +3136,7 @@
    "created": "2026-12-10T02:25:00-03:00",
    "slot": "2026-12-14T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "69bbb187-91ab-4ce1-8e62-2a5508bdfc7b",
     "publishAt": "2026-12-14T20:00:00-03:00",
     "via": "vidIQ",
@@ -3191,7 +3191,7 @@
    ],
    "hashtags": "#temblor #musculo #gimnasio #fatigamuscular #cienciadelentrenamiento #fitness",
    "created": "2026-12-11T02:27:00-03:00",
-   "slot": null,
+   "slot": "2026-12-16T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
