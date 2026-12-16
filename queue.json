@@ -3156,13 +3156,14 @@
     "note": "Chequeo de duplicados con vidiq_instagram_my_post_analytics (owner_insights no disponible; el último reel era v063); sin duplicado. Fuentes abreviadas en el caption (autores, revista y DOI) para caber en 2200 caracteres."
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "publicationId": "26107904-dde2-4eb2-8313-fac45251fe51",
     "publishAt": "2026-12-14T22:00:00-03:00",
     "ai_label": true,
     "via": "vidIQ",
     "vidiq_post": "2f46d8a3-a8f5-4e25-a506-df04e0ee38a7",
-    "uploadId": "b6724958-cce3-45fc-8e9a-f310d25e5241"
+    "uploadId": "b6724958-cce3-45fc-8e9a-f310d25e5241",
+    "url": "https://www.tiktok.com/@labdelentrenamiento/video/7719329767186631942"
    },
    "synced_to_pc": false,
    "file_ready": true,
@@ -3193,13 +3194,24 @@
    "created": "2026-12-11T02:27:00-03:00",
    "slot": "2026-12-16T20:00:00-03:00",
    "youtube": {
-    "status": "pending"
+    "status": "scheduled",
+    "via": "vidIQ",
+    "vidiq_post": "d814959e-0433-4516-ba01-fa18e75b29da",
+    "publicationId": "a1f94e5f-6cba-4188-a4f3-322509e94ed9",
+    "uploadId": "cdcbf10d-a037-4885-92ea-eacf723784b8",
+    "publishAt": "2026-12-16T20:00:00-03:00"
    },
    "instagram": {
     "status": "pending"
    },
    "tiktok": {
-    "status": "pending"
+    "status": "scheduled",
+    "via": "vidIQ",
+    "vidiq_post": "d814959e-0433-4516-ba01-fa18e75b29da",
+    "publicationId": "cc4a4ea3-dabe-4920-a7eb-9e7414a07126",
+    "uploadId": "cdcbf10d-a037-4885-92ea-eacf723784b8",
+    "publishAt": "2026-12-16T22:00:00-03:00",
+    "ai_label": true
    },
    "synced_to_pc": false,
    "file_ready": true,
