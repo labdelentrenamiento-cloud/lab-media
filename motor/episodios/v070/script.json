@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "¿El rodillo de espuma de verdad suelta tu fascia?", "show": "¿El rodillo de espuma de verdad «suelta» tu fascia?", "gap": 0.36},
+  {"shot": "fascia", "say": "Un modelo calculó que deformar apenas un uno por ciento la fascia del muslo exige fuerzas fuera de lo normal.", "show": "Un modelo calculó que deformar apenas un 1 % la fascia del muslo exige fuerzas fuera de lo normal.", "gap": 0.36},
+  {"shot": "nervio", "say": "Una revisión concluye que no hay pruebas de que la libere: el efecto pasaría más por tu sistema nervioso.", "show": "Una revisión concluye que no hay pruebas de que la «libere»: el efecto pasaría más por tu sistema nervioso.", "gap": 0.36},
+  {"shot": "antes", "say": "Lo que sí hace: antes de entrenar, un metaanálisis de veintiún estudios vio cerca de un cuatro por ciento más de movilidad.", "show": "Lo que sí hace: antes de entrenar, un metaanálisis de 21 estudios vio cerca de un 4 % más de movilidad.", "gap": 0.36},
+  {"shot": "fuerza", "say": "Y no te quitó fuerza ni salto: ahí el efecto fue casi nulo.", "show": "Y no te quitó fuerza ni salto: ahí el efecto fue casi nulo.", "gap": 0.36},
+  {"shot": "despues", "say": "Después de entrenar, bajó un poco el dolor muscular de los días siguientes.", "show": "Después de entrenar, bajó un poco el dolor muscular de los días siguientes.", "gap": 0.36},
+  {"shot": "semanas", "say": "Pero usarlo por semanas no te hizo más rápido ni más fuerte: así lo vieron ocho estudios.", "show": "Pero usarlo por semanas no te hizo más rápido ni más fuerte: así lo vieron 8 estudios.", "gap": 0.36},
+  {"shot": "tip", "say": "En la práctica: úsalo si te gusta, unos noventa segundos por músculo, pero no reemplaza tus series de calentamiento.", "show": "En la práctica: úsalo si te gusta, unos 90 segundos por músculo, pero no reemplaza tus series de calentamiento.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
