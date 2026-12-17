@@ -3194,7 +3194,7 @@
    "created": "2026-12-11T02:27:00-03:00",
    "slot": "2026-12-16T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "d814959e-0433-4516-ba01-fa18e75b29da",
     "publicationId": "a1f94e5f-6cba-4188-a4f3-322509e94ed9",
@@ -3249,7 +3249,7 @@
    ],
    "hashtags": "#dialogointerno #psicologiadeportiva #gimnasio #rendimiento #cienciadelentrenamiento #fitness",
    "created": "2026-12-12T02:23:00-03:00",
-   "slot": null,
+   "slot": "2026-12-17T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
