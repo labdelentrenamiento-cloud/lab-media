@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "¿Cuánta proteína al día necesitas de verdad para ganar músculo?", "show": "¿Cuánta proteína al día necesitas de verdad para ganar músculo?", "gap": 0.36},
+  {"shot": "base", "say": "La recomendación general para adultos ronda los cero coma ocho gramos por kilo de peso, y está pensada para cubrir lo básico.", "show": "La recomendación general para adultos ronda los 0,8 g por kilo de peso, y está pensada para cubrir lo básico.", "gap": 0.36},
+  {"shot": "meta", "say": "Un metaanálisis de cuarenta y nueve ensayos con pesas vio que sumar proteína dio unos trescientos gramos extra de masa magra.", "show": "Un metaanálisis de 49 ensayos con pesas vio que sumar proteína dio unos 300 g extra de masa magra.", "gap": 0.36},
+  {"shot": "meseta", "say": "Pero ese beneficio dejó de crecer alrededor de uno coma seis gramos por kilo al día.", "show": "Pero ese beneficio dejó de crecer alrededor de 1,6 g por kilo al día.", "gap": 0.36},
+  {"shot": "margen", "say": "Como cada cuerpo responde distinto, los autores sugieren hasta dos coma dos para cubrir a casi todos.", "show": "Como cada cuerpo responde distinto, los autores sugieren hasta 2,2 para cubrir a casi todos.", "gap": 0.36},
+  {"shot": "ejemplo", "say": "Si pesas setenta kilos, eso es entre ciento doce y ciento cincuenta y cuatro gramos al día.", "show": "Si pesas 70 kilos, eso es entre 112 y 154 g al día.", "gap": 0.36},
+  {"shot": "entrenar", "say": "Ojo: es un extra. En ese mismo análisis, entrenar sin sumar proteína ya dio cerca de un kilo de masa magra.", "show": "Ojo: es un extra. En ese mismo análisis, entrenar sin sumar proteína ya dio cerca de 1 kilo de masa magra.", "gap": 0.36},
+  {"shot": "tip", "say": "Calcula tu número: tu peso por uno coma seis, repartido en tres o cuatro comidas.", "show": "Calcula tu número: tu peso × 1,6, repartido en 3 o 4 comidas.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}

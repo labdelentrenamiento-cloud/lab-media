@@ -3438,6 +3438,43 @@
    "share_cta": true,
    "series": "rodillo (paleta verde azulado profundo + magenta + lima + ámbar)",
    "evidenceNote": "2026-12-17: verificado al producir (PubMed: abstracts de Chaudhry et al. 2008, Behm y Wilke 2019, Wiewelhove et al. 2019, Zhou et al. 2024, Konrad et al. 2022 ×2, Hughes y Ramer 2019, Warneke et al. 2024; búsqueda de metaanálisis 2022–2026 sobre foam rolling, incl. Biz et al. 2026 y Jemni et al. 2026: ninguno contradice). En pantalla: fascia y medidor marcados ESQUEMA (modelo de terapia manual), +4 % movilidad y +0,7 % sprint como efectos pequeños, fuerza/salto despreciables, curva de dolor ESQUEMA, 90 s aclarado como dosis mínima para el dolor en una revisión. Revisión de evidencia de v066–v069 (PubMed, entradas 15–17 dic 2026): nada nuevo que contradiga los guiones."
+  },
+  {
+   "id": "v071",
+   "file": "videos/v071_Proteina_LAB.mp4",
+   "title": "¿Cuánta proteína al día necesitas de verdad para ganar músculo? #shorts",
+   "caption": "¿Cuánta proteína al día necesitas de verdad si entrenas con pesas? 🥩🥚🫘\n\nLa referencia general para adultos ronda los 0,8 g por kilo (0,83 g/kg según OMS/FAO/UNU y EFSA), pensada para cubrir lo básico. En 49 ensayos con pesas (1.863 personas), sumar proteína dio unos 300 g extra de masa magra, pero la ganancia dejó de crecer alrededor de 1,6 g/kg al día (Morton et al., 2018). Como cada cuerpo responde distinto, los autores sugieren hasta ≈2,2 g/kg para cubrir a casi todos; la ISSN habla de 1,4–2,0 g/kg. Ejemplo: si pesas 70 kg, son entre 112 y 154 g al día en total (comida + suplementos). Ojo: en ese mismo análisis, entrenar sin sumar proteína ya dio cerca de 1 kg de masa magra: la proteína es un extra, no el motor. En la práctica: tu peso × 1,6, repartido en 3–4 comidas. Si tienes una enfermedad renal, consulta antes a tu médico.\n\n¿Cuánta comes tú? 🔻 menos de 1,6 g/kg · ✅ entre 1,6 y 2,2 · 🤷 ni idea 👇\n\n📤 Envíaselo a alguien que lo necesite y 🔖 guárdalo para tu próximo entrenamiento",
+   "sources": [
+    "Morton et al. (2018), British Journal of Sports Medicine 52(6):376-384 – Metaanálisis de 49 ensayos (1.863 personas, ≥6 semanas de pesas): la proteína aumentó la masa libre de grasa +0,30 kg (IC 95 %: 0,09–0,52); sin más ganancia sobre 1,62 g/kg/día (IC 95 %: 1,03–2,20); los autores sugieren ≈2,2 g/kg/día para maximizar; solo pesas: +1,1 ± 1,2 kg de masa libre de grasa – doi:10.1136/bjsports-2017-097608 (corrección 2020: solo declaración de conflicto de interés)",
+    "Nunes et al. (2022), Journal of Cachexia, Sarcopenia and Muscle 13(2):795-810 – Metaanálisis de 74 ensayos: más proteína diaria da pequeñas ganancias extra de masa magra con ejercicio de fuerza; efecto significativo en <65 años con ≥1,6 g/kg/día – doi:10.1002/jcsm.12922",
+    "Tagawa et al. (2021), Nutrition Reviews 79(1):66-75 – Metaanálisis dosis-respuesta de 105 artículos (5.402 personas): la masa magra sube con la proteína, con menor pendiente sobre 1,3 g/kg/día – doi:10.1093/nutrit/nuaa104",
+    "Tagawa et al. (2022), Sports Medicine – Open 8(1):110 – Metaanálisis dosis-respuesta: la fuerza aumenta con la proteína solo junto con entrenamiento de fuerza, sin más ganancia sobre ≈1,5 g/kg/día – doi:10.1186/s40798-022-00508-w",
+    "Jäger et al. (2017), Journal of the International Society of Sports Nutrition 14:20 – Postura de la ISSN: 1,4–2,0 g/kg/día bastan a la mayoría de quienes entrenan; repartir en tomas de 0,25 g/kg (20–40 g) cada 3–4 h – doi:10.1186/s12970-017-0177-8",
+    "WHO/FAO/UNU (2007), Protein and amino acid requirements in human nutrition, WHO Technical Report Series 935 – Nivel seguro de ingesta para adultos: 0,83 g/kg/día – PMID 18330140",
+    "EFSA (2012), EFSA Journal 10(2):2557 – Valores dietéticos de referencia para proteínas: ingesta de referencia poblacional para adultos 0,83 g/kg/día – doi:10.2903/j.efsa.2012.2557"
+   ],
+   "hashtags": "#proteina #ganarmusculo #nutriciondeportiva #gimnasio #cienciadelentrenamiento #fitness",
+   "created": "2026-12-18T02:27:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "¿CUÁNTA *PROTEÍNA*|AL DÍA PARA|GANAR *MÚSCULO*?",
+   "cover_png": "portadas/v071_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "series": "proteína al día: decisiones de gimnasio (paleta verde bosque noche + salmón proteína + menta músculo + celeste + ámbar)",
+   "evidenceNote": "2026-12-18: verificado al producir (PubMed: abstract y texto completo de Morton et al. 2018 —quiebre 1,62 g/kg/día, IC 1,03–2,20, recomendación ≈2,2, solo pesas +1,1 kg; la corrección de 2020 solo agrega un conflicto de interés—; Nunes et al. 2022; Tagawa et al. 2021 y 2022; ISSN 2017; OMS/FAO/UNU 2007 y EFSA 2012: 0,83 g/kg/día). Búsqueda de metaanálisis 2025–2026 sobre proteína y pesas (incl. Front Nutr 2026 y JISSN 2026): ninguno contradice. En pantalla: curva de meseta y barras marcadas ESQUEMA; ejemplo de 70 kg como cálculo; aviso renal como consejo general. Revisión de evidencia de v066–v070: nada nuevo que contradiga los guiones."
   }
  ],
  "tiktok_paused_until": "2026-11-21",
