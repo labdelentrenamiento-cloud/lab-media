@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "¿Si corres, levantar pesas te va a hacer más pesado y más lento?",
+   "show": "¿Si corres, levantar pesas te va a hacer más pesado y más lento?",
+   "gap": 0.36
+  },
+  {
+   "shot": "mito",
+   "say": "Es el miedo de muchos corredores: más músculo, más peso que cargar en cada zancada.",
+   "show": "Es el miedo de muchos corredores: más músculo, más peso que cargar en cada zancada.",
+   "gap": 0.36
+  },
+  {
+   "shot": "meta",
+   "say": "Pero un metaanálisis de dieciséis estudios vio que sumar pesas mejoró su economía de carrera cerca de un cuatro por ciento.",
+   "show": "Pero un metaanálisis de 16 estudios vio que sumar pesas mejoró su economía de carrera cerca de un 4 %.",
+   "gap": 0.36
+  },
+  {
+   "shot": "economia",
+   "say": "Economía es cuánto oxígeno gastas a una misma velocidad: más kilómetros con el mismo estanque.",
+   "show": "Economía es cuánto oxígeno gastas a una misma velocidad: más kilómetros con el mismo estanque.",
+   "gap": 0.36
+  },
+  {
+   "shot": "tiempos",
+   "say": "Y en otro metaanálisis de dos mil veinticuatro, las cargas altas mejoraron sus pruebas contrarreloj.",
+   "show": "Y en otro metaanálisis de 2024, las cargas altas mejoraron sus pruebas contrarreloj.",
+   "gap": 0.36
+  },
+  {
+   "shot": "peso",
+   "say": "¿Y el peso? Una revisión de veinticuatro estudios no vio cambios negativos en su composición corporal.",
+   "show": "¿Y el peso? Una revisión de 24 estudios no vio cambios negativos en su composición corporal.",
+   "gap": 0.36
+  },
+  {
+   "shot": "porque",
+   "say": "Se cree que músculos y tendones más fuertes aprovechan mejor la energía de cada paso.",
+   "show": "Se cree que músculos y tendones más fuertes aprovechan mejor la energía de cada paso.",
+   "gap": 0.36
+  },
+  {
+   "shot": "tip",
+   "say": "Lo que más funcionó: cargas pesadas, mejor junto con saltos, dos o tres veces por semana, por dos meses o más.",
+   "show": "Lo que más funcionó: cargas pesadas, mejor junto con saltos, 2 o 3 veces por semana, por 2 meses o más.",
+   "gap": 0.36
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.36
+  }
+ ]
+}
