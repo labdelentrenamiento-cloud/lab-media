@@ -3325,7 +3325,16 @@
     "postId": "6MQ6T4UiO58"
    },
    "instagram": {
-    "status": "pending"
+    "status": "published",
+    "via": "vidIQ",
+    "url": "https://www.instagram.com/labdelentrenamiento/reel/DhG_U4GOOlh/",
+    "mediaId": "18075437345504814",
+    "vidiq_post": "ad49b3d6-c712-448f-b14d-5a5713de918e",
+    "publicationId": "4577f92a-4999-49e5-8ba4-94d1febe77bf",
+    "uploadId": "82bc4d59-a92e-4851-917d-c2608bfa40dd",
+    "ai_label": true,
+    "published_at": "2026-12-18T21:03:00-03:00",
+    "note": "vidiq_instagram_publish_reel y owner_insights no disponibles: publicado con vidiq_social_post_draft_create (INSTAGRAM, isAiGenerated true) + vidiq_social_post_publish. Chequeo de duplicados con vidiq_instagram_my_post_analytics (último reel era v066); sin duplicado. Fuentes abreviadas en el caption."
    },
    "tiktok": {
     "status": "scheduled",
