@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "¿Elevaciones de talón de pie o sentado? En este estudio, una casi no hizo crecer los gemelos.",
+   "show": "¿Elevaciones de talón de pie o sentado? En este estudio, una casi no hizo crecer los gemelos.",
+   "gap": 0.36
+  },
+  {
+   "shot": "diseno",
+   "say": "Catorce personas entrenaron doce semanas: una pierna de pie, con la rodilla estirada, y la otra sentada, con la rodilla doblada.",
+   "show": "14 personas entrenaron 12 semanas: una pierna de pie, con la rodilla estirada, y la otra sentada, con la rodilla doblada.",
+   "gap": 0.36
+  },
+  {
+   "shot": "igual",
+   "say": "Mismo plan para las dos piernas, y al final midieron cada músculo con resonancia.",
+   "show": "Mismo plan para las dos piernas, y al final midieron cada músculo con resonancia.",
+   "gap": 0.36
+  },
+  {
+   "shot": "resultado",
+   "say": "De pie, los gemelos crecieron entre nueve y doce por ciento. Sentado, menos de dos por ciento.",
+   "show": "De pie, los gemelos crecieron entre 9 y 12 %. Sentado, menos de 2 %.",
+   "gap": 0.36
+  },
+  {
+   "shot": "porque",
+   "say": "¿Por qué? El gemelo cruza la rodilla: al doblarla queda acortado y trabaja mucho menos.",
+   "show": "¿Por qué? El gemelo cruza la rodilla: al doblarla queda acortado y trabaja mucho menos.",
+   "gap": 0.36
+  },
+  {
+   "shot": "soleo",
+   "say": "En cambio, el sóleo, el músculo de abajo, creció parecido en las dos posiciones.",
+   "show": "En cambio, el sóleo, el músculo de abajo, creció parecido en las dos posiciones.",
+   "gap": 0.36
+  },
+  {
+   "shot": "ojo",
+   "say": "Ojo: es un solo estudio, con personas que no entrenaban, así que falta confirmarlo.",
+   "show": "Ojo: es un solo estudio, con personas que no entrenaban, así que falta confirmarlo.",
+   "gap": 0.36
+  },
+  {
+   "shot": "tip",
+   "say": "En la práctica: prioriza las de pie con la rodilla estirada, y suma las sentadas para el sóleo.",
+   "show": "En la práctica: prioriza las de pie con la rodilla estirada, y suma las sentadas para el sóleo.",
+   "gap": 0.36
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.36
+  }
+ ]
+}

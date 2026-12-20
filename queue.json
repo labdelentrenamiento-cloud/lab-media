@@ -3562,6 +3562,39 @@
    "share_cta": true,
    "series": "correr + pesas: mito vs. realidad (paleta índigo noche + naranja pista + lima + lila)",
    "evidenceNote": "2026-12-19: verificado al producir (PubMed: abstracts de Denadai et al. 2017 —16 estudios, −3,93 %—, Llanos-Lagos et al. 2024 ×2, Blagrove et al. 2018 —24 estudios, composición corporal sin efecto negativo, 2–3 sesiones/semana—, Balsalobre-Fernández et al. 2016, Eihara et al. 2022 y revisión paraguas Ramos-Campo et al. 2025). Búsqueda de metaanálisis 2025–2026 sobre fuerza en corredores: ninguno contradice. En pantalla: estanques y resorte marcados ESQUEMA; mecanismo músculo-tendón como HIPÓTESIS. Revisión de evidencia de v067–v071: nada nuevo que contradiga los guiones."
+  },
+  {
+   "id": "v073",
+   "file": "videos/v073_Pantorrillas_LAB.mp4",
+   "title": "¿Gemelos de pie o sentado: cuál los hace crecer más? #shorts",
+   "caption": "Elevaciones de talón de pie o sentado: ¿da lo mismo para tus pantorrillas? 🦵\n\nEn un estudio japonés, 14 adultos sin experiencia entrenaron 12 semanas con una pierna de pie (rodilla estirada) y la otra sentada (rodilla a 90°), con el mismo plan: 70 % de su máximo, 5 series de 10, 2 veces por semana. Con resonancia magnética, los gemelos de la pierna de pie crecieron +12,4 % (cabeza lateral) y +9,2 % (medial); los de la pierna sentada, +1,7 % y +0,6 %, sin cambio significativo (Kinoshita et al., 2023). El sóleo creció parecido en las dos. La explicación: el gemelo cruza la rodilla; al doblarla queda acortado y se activa menos. Ojo: es un solo estudio con 14 personas, y en otros músculos entrenar más estirado o más acortado dio ganancias parecidas (metaanálisis 2025).\n\n¿Y tú? 🧍 las haces de pie · 🪑 las haces sentado · 🤷 no entreno pantorrilla 👇\n\n📤 Envíaselo a quien siempre se salta las pantorrillas y 🔖 guárdalo para tu próxima sesión de piernas",
+   "sources": [
+    "Kinoshita et al. (2023), Frontiers in Physiology 14:1272106 – 14 adultos sin entrenamiento; una pierna con elevación de talón de pie/rodilla estirada y la otra sentada/rodilla a 90°, 70 % 1RM, 5×10, 2 veces por semana, 12 semanas; volumen por resonancia: gastrocnemio lateral +12,4 % vs +1,7 %, medial +9,2 % vs +0,6 % (sentado sin cambio significativo), tríceps sural +5,6 % vs +2,1 %, sóleo +2,1 % vs +2,9 % (similar) – doi:10.3389/fphys.2023.1272106",
+    "Cresswell et al. (1995), Experimental Brain Research 105(2):283-290 – Al flexionar la rodilla baja el torque de flexión plantar y la actividad EMG del gastrocnemio para el mismo esfuerzo, mientras la del sóleo no cambia – doi:10.1007/BF00240964",
+    "Maeo et al. (2021), Medicine & Science in Sports & Exercise 53(4):825-837 – Patrón similar en un músculo biarticular: curl femoral sentado (isquiotibiales más estirados) dio más hipertrofia que tumbado (+14 % vs +9 %) – doi:10.1249/MSS.0000000000002523",
+    "Varovic et al. (2025), International Journal of Sports Medicine 46(14):1027-1036 – Metaanálisis bayesiano de 12 estudios: entrenar con longitudes musculares medias más largas o más cortas produjo efectos hipertróficos similares en general (diferencias triviales) – doi:10.1055/a-2615-4935",
+    "Kassiano et al. (2023), Journal of Strength and Conditioning Research 37(5):1135-1144 – Revisión sistemática de 11 estudios sobre rango de movimiento: algunos músculos tienden a crecer más cuando se entrenan en posiciones más largas – doi:10.1519/JSC.0000000000004415"
+   ],
+   "hashtags": "#pantorrillas #gemelos #hipertrofia #pesas #cienciadelentrenamiento #gym",
+   "created": "2026-12-20T02:24:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "¿GEMELOS:|DE *PIE* O *SENTADO*?|UNO GANA POR MUCHO",
+   "cover_png": "portadas/v073_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true
   }
  ],
  "tiktok_paused_until": "2026-11-21",
