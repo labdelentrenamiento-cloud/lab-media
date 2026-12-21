@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "¿Tríceps con la polea hacia abajo, o con el brazo por encima de la cabeza? Un estudio los enfrentó en el mismo cuerpo.", "show": "¿Tríceps con la polea hacia abajo, o con el brazo por encima de la cabeza? Un estudio los enfrentó en el mismo cuerpo.", "gap": 0.36},
+  {"shot": "diseno", "say": "Veintiún adultos entrenaron doce semanas en polea: un brazo con el codo pegado al cuerpo, y el otro con el brazo sobre la cabeza.", "show": "21 adultos entrenaron 12 semanas en polea: un brazo con el codo pegado al cuerpo, y el otro con el brazo sobre la cabeza.", "gap": 0.36},
+  {"shot": "resultado", "say": "Con resonancia, el tríceps completo creció casi veinte por ciento con el brazo arriba, y catorce con el brazo abajo.", "show": "Con resonancia, el tríceps completo creció casi 20 % con el brazo arriba, y 14 % con el brazo abajo.", "gap": 0.36},
+  {"shot": "larga", "say": "La cabeza larga, la que cruza el hombro, creció veintiocho contra veinte por ciento.", "show": "La cabeza larga, la que cruza el hombro, creció 28 % contra 20 %.", "gap": 0.36},
+  {"shot": "peso", "say": "Y eso que el brazo de arriba levantó más de un tercio menos de peso.", "show": "Y eso que el brazo de arriba levantó más de un tercio menos de peso.", "gap": 0.36},
+  {"shot": "porque", "say": "¿Por qué? Con el brazo arriba, la cabeza larga trabaja más estirada.", "show": "¿Por qué? Con el brazo arriba, la cabeza larga trabaja más estirada.", "gap": 0.36},
+  {"shot": "ojo", "say": "Ojo: eran principiantes, y un metaanálisis de doce estudios vio diferencias pequeñas al entrenar con el músculo más estirado.", "show": "Ojo: eran principiantes, y un metaanálisis de 12 estudios vio diferencias pequeñas al entrenar con el músculo más estirado.", "gap": 0.36},
+  {"shot": "tip", "say": "En tu rutina: no dejes la polea, pero suma una extensión por encima de la cabeza.", "show": "En tu rutina: no dejes la polea, pero suma una extensión por encima de la cabeza.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
