@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "¿Jip trast o sentadilla: cuál hace crecer más tu glúteo? Un estudio los midió con resonancia.", "show": "¿Hip thrust o sentadilla: cuál hace crecer más tu glúteo? Un estudio los midió con resonancia.", "gap": 0.36},
+  {"shot": "diseno", "say": "Treinta y cuatro jóvenes sin experiencia entrenaron nueve semanas: la mitad solo jip trast, y la otra mitad solo sentadilla.", "show": "34 jóvenes sin experiencia entrenaron 9 semanas: la mitad solo hip thrust, y la otra mitad solo sentadilla.", "gap": 0.36},
+  {"shot": "emg", "say": "En el jip trast, los sensores marcaron más actividad en el glúteo, y todos dijeron sentirlo más.", "show": "En el hip thrust, los sensores marcaron más actividad en el glúteo, y todos dijeron sentirlo más.", "gap": 0.36},
+  {"shot": "resultado", "say": "Pero en la resonancia, el glúteo creció parecido con los dos ejercicios.", "show": "Pero en la resonancia, el glúteo creció parecido con los dos ejercicios.", "gap": 0.36},
+  {"shot": "muslos", "say": "La diferencia estuvo en los muslos: la sentadilla hizo crecer más los cuádriceps y los aductores.", "show": "La diferencia estuvo en los muslos: la sentadilla hizo crecer más los cuádriceps y los aductores.", "gap": 0.36},
+  {"shot": "fuerza", "say": "Cada grupo mejoró más en su propio ejercicio, pero el peso muerto subió casi igual en ambos.", "show": "Cada grupo mejoró más en su propio ejercicio, pero el peso muerto subió casi igual en ambos.", "gap": 0.36},
+  {"shot": "ojo", "say": "Ojo: eran principiantes y fueron solo nueve semanas. Y sentirlo más no garantizó crecer más.", "show": "Ojo: eran principiantes y fueron solo 9 semanas. Y sentirlo más no garantizó crecer más.", "gap": 0.36},
+  {"shot": "tip", "say": "En tu rutina: para glúteo y piernas, sentadilla; para enfocarte en el glúteo, jip trast. O combina los dos.", "show": "En tu rutina: para glúteo y piernas, sentadilla; para enfocarte en el glúteo, hip thrust. O combina los dos.", "gap": 0.36},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.36}
+ ]
+}
