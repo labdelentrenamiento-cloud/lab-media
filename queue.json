@@ -3496,7 +3496,7 @@
    "created": "2026-12-17T02:23:00-03:00",
    "slot": "2026-12-21T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "740ccf68-195e-431b-ad33-fca86463df00",
     "uploadId": "dbad5d8c-b996-4e20-9d96-9b3da68d6995",
@@ -3518,13 +3518,15 @@
     "note": "vidiq_instagram_publish_reel y owner_insights no disponibles: publicado con vidiq_social_post_draft_create (INSTAGRAM, isAiGenerated true) + vidiq_social_post_publish. Chequeo de duplicados con vidiq_instagram_my_post_analytics (último reel era v069) y vidiq_social_post_list; sin duplicado. Fuentes abreviadas en el caption (autor, año, revista, doi) por el límite de 2200 caracteres."
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "740ccf68-195e-431b-ad33-fca86463df00",
     "uploadId": "dbad5d8c-b996-4e20-9d96-9b3da68d6995",
     "publicationId": "b8d0851e-01f0-4d36-90fd-32cc6a9dc966",
     "publishAt": "2026-12-21T22:00:00-03:00",
-    "ai_label": true
+    "ai_label": true,
+    "url": "https://www.tiktok.com/@labdelentrenamiento/video/7721927390863133960",
+    "postId": "7721927390863133960"
    },
    "synced_to_pc": false,
    "file_ready": true,
@@ -3555,13 +3557,24 @@
    "created": "2026-12-18T02:27:00-03:00",
    "slot": "2026-12-22T20:00:00-03:00",
    "youtube": {
-    "status": "pending"
+    "status": "scheduled",
+    "via": "vidIQ",
+    "vidiq_post": "d3bd92a9-4763-48bd-bc0e-e461fb8e5bd4",
+    "uploadId": "0b248a64-128e-4fa4-9531-43fcaa658d61",
+    "publicationId": "4e047e87-fd85-4a4c-af6b-f5ca22f1b74a",
+    "publishAt": "2026-12-22T20:00:00-03:00"
    },
    "instagram": {
     "status": "pending"
    },
    "tiktok": {
-    "status": "pending"
+    "status": "scheduled",
+    "via": "vidIQ",
+    "vidiq_post": "d3bd92a9-4763-48bd-bc0e-e461fb8e5bd4",
+    "uploadId": "0b248a64-128e-4fa4-9531-43fcaa658d61",
+    "publicationId": "4a2008d9-5ebe-4bf7-962d-1b864a47c0fb",
+    "publishAt": "2026-12-22T22:00:00-03:00",
+    "ai_label": true
    },
    "synced_to_pc": false,
    "file_ready": true,
