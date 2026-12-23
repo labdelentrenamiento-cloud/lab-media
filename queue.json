@@ -3731,6 +3731,40 @@
    "centered_4x5": true,
    "share_cta": true,
    "evidenceNote": "2026-12-22: verificado al producir (PubMed: abstract y texto completo de Plotkin et al. 2023 en PMC, su corrección de oct. 2026 —solo financiamiento, conflictos de interés y registro retrospectivo; la revista concluyó que no afecta la fiabilidad— y metaanálisis Krause Neto et al. 2025; búsqueda PubMed 2024–2026 y web: sin ensayos nuevos que lo contradigan). No se usó Barbalho et al. 2020 (mujeres entrenadas, sentadilla > hip thrust) por ser un estudio más pequeño medido con ecografía. En pantalla: figuras, cortes de resonancia y señales EMG marcados ESQUEMA; matiz de principiantes/9 semanas dicho en voz y pantalla. Revisión de v071–v074: sin evidencia nueva que contradiga (PubMed, entradas desde el 10 dic 2026)."
+  },
+  {
+   "id": "v076",
+   "file": "videos/v076_CintaCalle_LAB.mp4",
+   "title": "¿Correr en cinta o en la calle: cuál le cuesta más a tu cuerpo? #shorts",
+   "caption": "Mis 5 km en la cinta y mis 5 km en la calle… ¿valen lo mismo? 🏃\n\nEn la cinta no empujas el aire, y eso ahorra energía. Por eso, desde un estudio de 1996 con 9 corredores, se recomienda inclinarla un 1 % para igualar la calle (Jones y Doust). Pero en 2026, 12 corredores entrenados compararon cinta al 1 % con una pista de 400 m: afuera gastaron un 3,6 % más de oxígeno por kilómetro (204,2 vs 197,1 mL/kg/km; Shahidi et al.). Una revisión de 34 estudios encontró un gasto de oxígeno parecido a ritmo suave, pero peor rendimiento de resistencia en la cinta (Miller et al., 2019). Y la técnica es muy parecida (33 estudios): en la cinta el pie aterriza algo más plano (Van Hooren et al., 2020). Ojo: el 1 % es un promedio; la velocidad, el viento y cada persona lo cambian (Bottura y Fletcher, 2026).\n\nEn tu rutina: cinta al 1 % como base, guíate por el esfuerzo (sensación y pulso) y no solo por la velocidad, y si compites en la calle, entrena también afuera.\n\n¿Dónde corres más tú? 🏠 cinta · 🌳 calle · 🔁 las dos 👇\n\n📤 Envíaselo a quien corre contigo y 🔖 guárdalo para tu próxima carrera",
+   "sources": [
+    "Jones y Doust (1996), Journal of Sports Sciences 14(4):321-327 – 9 corredores entrenados; sin resistencia del aire la cinta cuesta menos energía; una inclinación del 1 % igualó el consumo de oxígeno de correr en carretera entre 10,5 y 18 km/h (esfuerzos de ~5 min) – doi:10.1080/02640419608727717",
+    "Shahidi et al. (2026), PLoS One 21(8):e0355988 – 12 corredores entrenados, 8–15 km/h, cinta al 1 % vs. pista de 400 m: costo de oxígeno por km 204,2 vs 197,1 mL/kg/km (≈3,6 % más afuera) y costo energético mayor en pista en todas las intensidades; el 1 % no replica del todo la carrera al aire libre – doi:10.1371/journal.pone.0355988",
+    "Miller et al. (2019), Sports Medicine 49(5):763-782 – Revisión sistemática y metaanálisis de 34 estudios cruzados: consumo de oxígeno submáximo similar en cinta (0 % y 1 %) y en suelo; rendimiento de resistencia peor en cinta motorizada (SMD −0,50); sprint sin diferencia significativa – doi:10.1007/s40279-019-01087-9",
+    "Van Hooren et al. (2020), Sports Medicine 50(4):785-813 – Revisión sistemática y metaanálisis de 33 estudios (494 personas): la biomecánica es mayormente comparable; en la cinta el ángulo pie-suelo al apoyar es ~9,8° menor (pie más plano; evidencia de calidad baja) – doi:10.1007/s40279-019-01237-z",
+    "Bottura y Fletcher (2026), Applied Physiology, Nutrition, and Metabolism 51:1-7 – Revisión de 30 años de evidencia: la equivalencia cinta-suelo depende de la velocidad, el ambiente, el método y la variabilidad individual; un 1 % fijo no siempre refleja la carrera al aire libre – doi:10.1139/apnm-2026-0109"
+   ],
+   "hashtags": "#correr #running #cinta #runningtips #cardio #cienciadelentrenamiento",
+   "created": "2026-12-23T02:26:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "¿CORRER EN *CINTA*|O EN LA *CALLE*?|¿CUÁL TE CUESTA MÁS?",
+   "cover_png": "portadas/v076_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "evidenceNote": "2026-12-23: verificado al producir en PubMed (resúmenes de Jones y Doust 1996, Shahidi et al. 2026, Miller et al. 2019, Van Hooren et al. 2020 y Bottura y Fletcher 2026) y web (Marathon Handbook, ago. 2026, sobre Shahidi et al.). Se eligió el estudio de 2026 porque actualiza la regla del 1 %; se dice 'casi un 4 %' en voz y '+3,6 %' en pantalla. Figuras, inclinación y ángulo del pie marcados ESQUEMA. Revisión de v071–v075: sin evidencia nueva que contradiga (PubMed, entradas desde el 19 dic 2026)."
   }
  ],
  "tiktok_paused_until": "2026-11-21",

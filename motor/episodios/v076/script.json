@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Cinco kilómetros en la cinta y cinco en la calle: ¿le cuestan lo mismo a tu cuerpo?",
+   "show": "5 km en la cinta y 5 en la calle: ¿le cuestan lo mismo a tu cuerpo?",
+   "gap": 0.36
+  },
+  {
+   "shot": "aire",
+   "say": "En la cinta no tienes que empujar el aire, y eso te ahorra energía.",
+   "show": "En la cinta no tienes que empujar el aire, y eso te ahorra energía.",
+   "gap": 0.36
+  },
+  {
+   "shot": "1996",
+   "say": "Por eso, en mil novecientos noventa y seis, un estudio propuso inclinar la cinta un uno por ciento para igualar la calle.",
+   "show": "Por eso, en 1996, un estudio propuso inclinar la cinta un 1 % para igualar la calle.",
+   "gap": 0.36
+  },
+  {
+   "shot": "2026",
+   "say": "Pero en dos mil veintiséis, doce corredores probaron cinta al uno por ciento contra pista: afuera gastaron casi un cuatro por ciento más de oxígeno.",
+   "show": "Pero en 2026, 12 corredores probaron cinta al 1 % contra pista: afuera gastaron casi un 4 % más de oxígeno.",
+   "gap": 0.36
+  },
+  {
+   "shot": "revision",
+   "say": "Una revisión de treinta y cuatro estudios: gasto parecido a ritmo suave, pero peor rendimiento de resistencia en la cinta.",
+   "show": "Una revisión de 34 estudios: gasto parecido a ritmo suave, pero peor rendimiento de resistencia en la cinta.",
+   "gap": 0.36
+  },
+  {
+   "shot": "tecnica",
+   "say": "¿Y la técnica? En treinta y tres estudios fue muy parecida; en la cinta el pie aterriza algo más plano.",
+   "show": "¿Y la técnica? En 33 estudios fue muy parecida; en la cinta el pie aterriza algo más plano.",
+   "gap": 0.36
+  },
+  {
+   "shot": "ojo",
+   "say": "Ojo: el uno por ciento es un promedio; la velocidad, el viento y cada persona lo cambian.",
+   "show": "Ojo: el 1 % es un promedio; la velocidad, el viento y cada persona lo cambian.",
+   "gap": 0.36
+  },
+  {
+   "shot": "tip",
+   "say": "En tu rutina: cinta al uno por ciento, guíate por el esfuerzo, y si compites en la calle, entrena también afuera.",
+   "show": "En tu rutina: cinta al 1 %, guíate por el esfuerzo, y si compites en la calle, entrena también afuera.",
+   "gap": 0.36
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.36
+  }
+ ]
+}
