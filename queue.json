@@ -3620,7 +3620,7 @@
    "created": "2026-12-19T02:25:00-03:00",
    "slot": "2026-12-23T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "fbd1b78d-5132-4c79-a829-cbe26fb1219e",
     "uploadId": "35d8574c-090f-4946-97a8-da9960d43976",
@@ -3675,7 +3675,7 @@
    ],
    "hashtags": "#pantorrillas #gemelos #hipertrofia #pesas #cienciadelentrenamiento #gym",
    "created": "2026-12-20T02:24:00-03:00",
-   "slot": null,
+   "slot": "2026-12-24T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
