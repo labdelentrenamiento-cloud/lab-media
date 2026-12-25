@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "¿Bici o correr? Tu corazón gana con los dos… pero, ¿y tus huesos?",
+   "show": "¿Bici o correr? Tu corazón gana con los dos… pero, ¿y tus huesos?",
+   "gap": 0.34
+  },
+  {
+   "shot": "corazon",
+   "say": "En más de un millón de personas, pedalear se asoció a menos enfermedad cardiovascular.",
+   "show": "En más de 1 millón de personas, pedalear se asoció a menos enfermedad cardiovascular.",
+   "gap": 0.34
+  },
+  {
+   "shot": "impacto",
+   "say": "Pero el hueso se fortalece con impacto y carga, y en la bici el sillín sostiene tu peso.",
+   "show": "Pero el hueso se fortalece con impacto y carga, y en la bici el sillín sostiene tu peso.",
+   "gap": 0.34
+  },
+  {
+   "shot": "rector",
+   "say": "El sesenta y tres por ciento de los ciclistas aficionados tenía osteopenia, contra el diecinueve por ciento de los corredores.",
+   "show": "El 63 % de los ciclistas aficionados tenía osteopenia, contra el 19 % de los corredores.",
+   "gap": 0.34
+  },
+  {
+   "shot": "revision",
+   "say": "Una revisión de treinta y un estudios concluyó que el ciclismo de ruta no parece fortalecer el hueso, sobre todo en la columna.",
+   "show": "Una revisión de 31 estudios concluyó que el ciclismo de ruta no parece fortalecer el hueso, sobre todo en la columna.",
+   "gap": 0.34
+  },
+  {
+   "shot": "saltos",
+   "say": "En ciclistas de élite, cinco minutos de saltos cinco días por semana, más colágeno, mantuvieron el cuello del fémur; sin eso, bajó.",
+   "show": "En ciclistas de élite, 5 minutos de saltos 5 días por semana, más colágeno, mantuvieron el cuello del fémur; sin eso, bajó.",
+   "gap": 0.34
+  },
+  {
+   "shot": "ojo",
+   "say": "Ojo: casi todo son estudios de observación; la bici no es mala, solo le da poca carga al hueso.",
+   "show": "Ojo: casi todo son estudios de observación; la bici no es mala, solo le da poca carga al hueso.",
+   "gap": 0.34
+  },
+  {
+   "shot": "tip",
+   "say": "En tu rutina: si tu cardio es la bici, súmale pesas al menos dos días por semana y algunos saltos.",
+   "show": "En tu rutina: si tu cardio es la bici, súmale pesas al menos 2 días por semana y algunos saltos.",
+   "gap": 0.34
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.34
+  }
+ ]
+}
