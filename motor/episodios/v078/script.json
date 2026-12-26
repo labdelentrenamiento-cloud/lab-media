@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Bajas el peso y sigues sin descanso. ¿Los drop sets dan más músculo que tus series normales?",
+   "show": "Bajas el peso y sigues sin descanso. ¿Los drop sets dan más músculo que tus series normales?",
+   "gap": 0.34
+  },
+  {
+   "shot": "def",
+   "say": "Un drop set es llegar al fallo, bajar el peso al instante y seguir de nuevo hasta el fallo.",
+   "show": "Un drop set es llegar al fallo, bajar el peso al instante y seguir de nuevo hasta el fallo.",
+   "gap": 0.34
+  },
+  {
+   "shot": "angleri",
+   "say": "En doce semanas, con el mismo volumen, el muslo creció siete coma ocho por ciento con drop sets y siete coma seis sin ellos.",
+   "show": "En 12 semanas, con el mismo volumen, el muslo creció 7,8 % con drop sets y 7,6 % sin ellos.",
+   "gap": 0.34
+  },
+  {
+   "shot": "havers",
+   "say": "Un metaanálisis de dos mil veintiséis, con doce estudios, no encontró diferencias en músculo ni en fuerza.",
+   "show": "Un metaanálisis de 2026, con 12 estudios, no encontró diferencias en músculo ni en fuerza.",
+   "gap": 0.34
+  },
+  {
+   "shot": "tiempo",
+   "say": "Su ventaja es el tiempo: algunas versiones tomaron entre la mitad y un tercio del tiempo.",
+   "show": "Su ventaja es el tiempo: algunas versiones tomaron entre la mitad y un tercio del tiempo.",
+   "gap": 0.34
+  },
+  {
+   "shot": "ozaki",
+   "say": "En un estudio, una sola serie de bíceps con descensos hizo crecer el brazo igual que tres series normales.",
+   "show": "En un estudio, una sola serie de bíceps con descensos hizo crecer el brazo igual que 3 series normales.",
+   "gap": 0.34
+  },
+  {
+   "shot": "ojo",
+   "say": "Ojo: se sienten mucho más duros y generan más lactato, así que cansan más.",
+   "show": "Ojo: se sienten mucho más duros y generan más lactato, así que cansan más.",
+   "gap": 0.34
+  },
+  {
+   "shot": "tip",
+   "say": "En tu rutina: si te falta tiempo, usa un drop set al final, en máquina o mancuernas; si no, tus series normales bastan.",
+   "show": "En tu rutina: si te falta tiempo, usa un drop set al final, en máquina o mancuernas; si no, tus series normales bastan.",
+   "gap": 0.34
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.34
+  }
+ ]
+}
