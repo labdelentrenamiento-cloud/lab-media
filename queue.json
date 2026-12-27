@@ -3791,7 +3791,7 @@
    "created": "2026-12-22T02:31:00-03:00",
    "slot": "2026-12-26T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "2f6705e4-f72d-4358-9d46-d6f9f55582df",
     "uploadId": "11bc2e4c-4bc8-465f-bb8f-e5802cd97a9f",
@@ -3813,13 +3813,15 @@
     "note": "Publicado con vidiq_social_post_draft_create (INSTAGRAM, isAiGenerated true) + vidiq_social_post_publish (publish_reel/owner_insights no disponibles). Sin duplicado (my_post_analytics: último reel era v074). vidIQ siguió mostrando 'submitted' aunque el reel ya estaba en Instagram; confirmado con my_post_analytics. Fuentes en forma corta (autor, revista, doi) por el límite de 2200 caracteres."
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "2f6705e4-f72d-4358-9d46-d6f9f55582df",
     "uploadId": "11bc2e4c-4bc8-465f-bb8f-e5802cd97a9f",
     "publicationId": "0c470955-d5f2-4867-b1af-85489f653384",
     "publishAt": "2026-12-26T22:00:00-03:00",
-    "ai_label": true
+    "ai_label": true,
+    "url": "https://www.tiktok.com/@labdelentrenamiento/video/7723783494488345877",
+    "postId": "7723783494488345877"
    },
    "synced_to_pc": false,
    "file_ready": true,
@@ -3845,7 +3847,7 @@
    ],
    "hashtags": "#correr #running #cinta #runningtips #cardio #cienciadelentrenamiento",
    "created": "2026-12-23T02:26:00-03:00",
-   "slot": null,
+   "slot": "2026-12-27T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
