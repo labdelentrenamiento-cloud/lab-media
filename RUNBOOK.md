@@ -42,6 +42,7 @@ Desde el 2026-11-11 TODO se publica con vidIQ, en la nube (Michelle decidió no 
 - YouTube: platformAccountId `UC-FvbgKGTDuGtCBt5SLRZgA` (@labdelentrenamiento)
 - Instagram: platformAccountId `29194008733571171` (labdelentrenamiento)
 - TikTok: platformAccountId `_000GSl62CkrNcegWeVPUh6LPcRlcItlafJk`
+Créditos de vidIQ: al empezar cada tarea llama `vidiq_daily_credits_claim` (gratis, +20 por día UTC; si ya se reclamó hoy, sigue). Subir, crear borradores y publicar en YouTube/Instagram/TikTok no cobra créditos; las estadísticas sí (5 por llamada).
 Si una cuenta aparece con canPublish false o la conexión expiró, NO publiques en esa red: deja `pending` y avisa a Michelle con el enlace de reconexión (`vidiq_social_account_connect` para Instagram/TikTok, `vidiq_connect_youtube_channel` para YouTube).
 
 ### YouTube (vidIQ)
