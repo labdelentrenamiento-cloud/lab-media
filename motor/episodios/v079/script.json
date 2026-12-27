@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "¿Flexiones en casa o press de banca en el gym: cuál te da más pecho?",
+   "show": "¿Flexiones en casa o press de banca en el gym: cuál te da más pecho?",
+   "gap": 0.34
+  },
+  {
+   "shot": "carga",
+   "say": "Una flexión normal mueve cerca del sesenta y cuatro por ciento de tu peso; de rodillas, cerca del cuarenta y nueve.",
+   "show": "Una flexión normal mueve cerca del 64 % de tu peso; de rodillas, cerca del 49 %.",
+   "gap": 0.34
+  },
+  {
+   "shot": "kikuchi",
+   "say": "En Japón, dieciocho hombres hicieron ocho semanas de flexiones o press, con carga parecida y tres series al fallo.",
+   "show": "En Japón, 18 hombres hicieron 8 semanas de flexiones o press, con carga parecida y 3 series al fallo.",
+   "gap": 0.34
+  },
+  {
+   "shot": "resultado",
+   "say": "El pecho y el tríceps crecieron de forma parecida en los dos grupos, y su press de banca subió en ambos.",
+   "show": "El pecho y el tríceps crecieron de forma parecida en los dos grupos, y su press de banca subió en ambos.",
+   "gap": 0.34
+  },
+  {
+   "shot": "banda",
+   "say": "En España, personas entrenadas hicieron flexiones con banda, tan duras como su press, y ganaron fuerza similar en cinco semanas.",
+   "show": "En España, personas entrenadas hicieron flexiones con banda, tan duras como su press, y ganaron fuerza similar en 5 semanas.",
+   "gap": 0.34
+  },
+  {
+   "shot": "clave",
+   "say": "La herramienta importa menos que el esfuerzo: cada serie debe terminar cerca del fallo.",
+   "show": "La herramienta importa menos que el esfuerzo: cada serie debe terminar cerca del fallo.",
+   "gap": 0.34
+  },
+  {
+   "shot": "progresion",
+   "say": "¿Ya haces muchas seguidas? Pon los pies en alto: empujas cerca del setenta y cuatro por ciento de tu peso.",
+   "show": "¿Ya haces muchas seguidas? Pon los pies en alto: empujas cerca del 74 % de tu peso.",
+   "gap": 0.34
+  },
+  {
+   "shot": "tip",
+   "say": "En tu rutina: en casa, las flexiones bastan; si quieres levantar más en el press, practica el press.",
+   "show": "En tu rutina: en casa, las flexiones bastan; si quieres levantar más en el press, practica el press.",
+   "gap": 0.34
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.34
+  }
+ ]
+}
