@@ -1,0 +1,13 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Una pierna hizo curl femoral sentado, la otra acostado… y no crecieron igual.", "show": "Una pierna hizo curl femoral sentado, la otra acostado… y no crecieron igual.", "gap": 0.34},
+  {"shot": "estudio", "say": "En Japón, veinte adultos sin experiencia entrenaron así doce semanas: cinco series de diez, dos veces por semana.", "show": "En Japón, 20 adultos sin experiencia entrenaron así 12 semanas: 5 series de 10, 2 veces por semana.", "gap": 0.34},
+  {"shot": "resultado", "say": "La resonancia mostró que el femoral de la pierna sentada creció un catorce por ciento; el de la acostada, un nueve.", "show": "La resonancia mostró que el femoral de la pierna sentada creció un 14 %; el de la acostada, un 9 %.", "gap": 0.34},
+  {"shot": "bfl", "say": "En la cabeza larga del bíceps femoral, la diferencia fue mayor: catorce contra seis y medio por ciento.", "show": "En la cabeza larga del bíceps femoral, la diferencia fue mayor: 14 % contra 6,5 %.", "gap": 0.34},
+  {"shot": "porque", "say": "¿Por qué? Sentado, con la cadera doblada, el femoral trabaja más estirado.", "show": "¿Por qué? Sentado, con la cadera doblada, el femoral trabaja más estirado.", "gap": 0.34},
+  {"shot": "matiz", "say": "Ojo: es un solo estudio, y un metaanálisis de doce estudios vio que, en general, el músculo más estirado o más corto crece parecido.", "show": "Ojo: es un solo estudio, y un metaanálisis de 12 estudios vio que, en general, el músculo más estirado o más corto crece parecido.", "gap": 0.34},
+  {"shot": "tip", "say": "En tu rutina: si tienes las dos máquinas, elige la sentada; si solo hay la acostada, úsala igual: también creció.", "show": "En tu rutina: si tienes las dos máquinas, elige la sentada; si solo hay la acostada, úsala igual: también creció.", "gap": 0.34},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.34}
+ ]
+}

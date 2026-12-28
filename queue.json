@@ -3991,6 +3991,38 @@
    "centered_4x5": true,
    "share_cta": true,
    "evidenceNote": "2026-12-27: verificado al producir (PubMed: Kikuchi y Nakazato 2017 —texto completo PMC5812864: la tabla da pectoral 17,8→22,5 mm en press y 17,0→20,8 mm en flexiones; el resumen repite por error las cifras de flexiones para ambos grupos, por eso no se citan milímetros—, Calatayud et al. 2015, Ebben et al. 2011 —porcentajes confirmados en dos fuentes secundarias: BreakingMuscle y Contreras, Strength Cond J 2012—, Kotarsky et al. 2018). En pantalla se dice 'crecieron parecido' y se marca 'estudios cortos y pequeños'; el medidor de esfuerzo está marcado como ESQUEMA. Portada con el cuadro del gancho (VS) para no adelantar el resultado. Revisión de v076–v078: sin evidencia nueva que lo contradiga (PubMed, entradas desde el 20 dic 2026)."
+  },
+  {
+   "id": "v080",
+   "file": "videos/v080_Curl_Femoral_LAB.mp4",
+   "title": "Curl femoral: una pierna sentada, la otra acostada… ¿cuál creció más? #shorts",
+   "caption": "Una pierna hizo curl femoral sentado y la otra acostado… y no crecieron igual 🦵\n\nEn Japón, 20 adultos sin experiencia entrenaron 12 semanas con una pierna en cada máquina (5 series de 10 al 70 % de su máximo, 2 veces por semana). Por resonancia, los isquiotibiales de la pierna sentada crecieron un 14 % y los de la acostada un 9 %; en la cabeza larga del bíceps femoral, 14,4 % contra 6,5 % (Maeo et al., 2021). La explicación: sentado, con la cadera doblada, el femoral trabaja más estirado.\n\nOjo: es un solo estudio con personas sin experiencia. Un metaanálisis de 12 estudios vio que, en general, entrenar con el músculo más estirado o más corto da un crecimiento parecido (Varovic et al., 2025), y una revisión sistemática concluye que la evidencia es mixta (Wolf et al., 2025). Si tienes las dos máquinas, elige la sentada; si solo hay la acostada, úsala igual: también creció.\n\n¿Cuál usas tú para el femoral? 🪑 sentado · 🛏️ acostado · 🤷 el que esté libre 👇\n\n📤 Envíaselo a alguien que entrena pierna contigo y 🔖 guárdalo para tu próximo día de pierna",
+   "sources": [
+    "Maeo et al. (2021), Medicine & Science in Sports & Exercise 53(4):825-837 – 20 adultos sin entrenamiento de fuerza sistemático en los 12 meses previos; una pierna curl femoral sentado (cadera ~90°) y la otra acostado (cadera ~30°), 70 % 1RM, 5×10, 2 veces por semana, 12 semanas; volumen por resonancia: isquiotibiales completos +14 % vs. +9 %, cabeza larga del bíceps femoral +14,4 % vs. +6,5 %, cabeza corta +10 % vs. +9 % – doi:10.1249/MSS.0000000000002523",
+    "Varovic et al. (2025), International Journal of Sports Medicine 46(14):1027-1036 – Metaanálisis bayesiano, 12 estudios: entrenar con longitud muscular media mayor o menor produce efectos hipertróficos similares (diferencias triviales) – doi:10.1055/a-2615-4935",
+    "Wolf et al. (2025), Sports Medicine and Health Science 8(1):34-42 – Revisión sistemática, 8 estudios (n=120): el tamaño muscular podría aumentar más entrenando con el músculo largo, pero la evidencia es mixta – doi:10.1016/j.smhs.2025.03.001"
+   ],
+   "hashtags": "#curlfemoral #isquiotibiales #femoral #hipertrofia #gym #cienciadelentrenamiento",
+   "created": "2026-12-28T02:26:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "CURL FEMORAL:|¿*SENTADO* O *ACOSTADO*?|UNA PIERNA CON CADA UNO",
+   "cover_png": "portadas/v080_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "evidenceNote": "2026-12-28: verificado al producir (PubMed: Maeo et al. 2021 —texto completo PMC7969179: participantes sin entrenamiento sistemático en 12 meses; +14 % vs +9 %, BFL +14,4 % vs +6,5 %, cabeza corta +10 % vs +9 %—, Varovic et al. 2025 y Wolf et al. 2025; web: BarBend confirma 14 % vs 9 %). Se marca en pantalla 'un solo estudio', 'personas sin experiencia' y el dibujo de la explicación como ESQUEMA. Portada con el cuadro del gancho (VS) para no adelantar el resultado. Revisión de v077–v079: sin evidencia nueva que lo contradiga (PubMed, entradas desde el 20 dic 2026)."
   }
  ],
  "tiktok_paused_until": "2026-11-21",
