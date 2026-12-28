@@ -3907,12 +3907,14 @@
    "created": "2026-12-25T02:26:00-03:00",
    "slot": "2026-12-28T20:00:00-03:00",
    "youtube": {
-    "status": "submitted",
+    "status": "scheduled",
     "via": "vidIQ",
     "vidiq_post": "be29e70d-3e27-45d6-8126-36b650f96d03",
     "uploadId": "95eac1ab-d3b6-4b09-8274-eddd99018bf8",
     "publicationId": "be400f63-e4f7-4baa-b1d0-81be52a4de78",
-    "publishAt": "2026-12-28T20:00:00-03:00"
+    "publishAt": "2026-12-28T20:00:00-03:00",
+    "url": "https://www.youtube.com/watch?v=fHnUnOnHJjY",
+    "postId": "fHnUnOnHJjY"
    },
    "instagram": {
     "status": "pending"
