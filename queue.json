@@ -3859,13 +3859,16 @@
     "postId": "BQlARzeoLUE"
    },
    "instagram": {
-    "status": "pending",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "a7421ec7-de62-4d6e-b535-b431b6874472",
     "publicationId": "503d6cb7-d0e5-48f0-aaae-a81c8fbae1f9",
     "uploadId": "5c7852cd-b50a-4bd6-bf23-3c0248a0b7e1",
     "ai_label": true,
-    "note": "2026-12-27 ~21:00: enviado a vidIQ (submitted). NO crear otro post: consultar vidiq_social_post_status con este vidiq_post."
+    "note": "Publicado con vidiq_social_post_draft_create (INSTAGRAM, isAiGenerated true) + vidiq_social_post_publish (publish_reel/owner_insights no disponibles). Sin duplicado (social_post_list y my_post_analytics: último reel era v075). vidiq_social_post_status siguió en 'submitted'; social_post_list lo mostró completed con postUrl. Fuentes en forma corta (autor, revista, doi); caption 1685 caracteres.",
+    "url": "https://www.instagram.com/labdelentrenamiento/reel/DheKgkFI9rZ/",
+    "mediaId": "18242141926322117",
+    "published_at": "2026-12-27T21:06:14-03:00"
    },
    "tiktok": {
     "status": "scheduled",
