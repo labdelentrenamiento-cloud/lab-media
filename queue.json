@@ -3984,7 +3984,13 @@
     "status": "pending"
    },
    "tiktok": {
-    "status": "pending"
+    "status": "scheduled",
+    "via": "vidIQ",
+    "vidiq_post": "bc5dec4e-0b89-4774-8d17-7fde975062cc",
+    "uploadId": "66a009fe-9af8-4585-b301-31d760d34d48",
+    "publicationId": "01d215fb-962e-4f08-b06d-8f6577b95dd6",
+    "publishAt": "2026-12-29T22:00:00-03:00",
+    "ai_label": true
    },
    "synced_to_pc": false,
    "file_ready": true,
