@@ -1,0 +1,13 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Lo probaron con un brazo de cada lado: curl inclinado contra curl predicador… y cada uno ganó en algo distinto.", "show": "Lo probaron con un brazo de cada lado: curl inclinado contra curl predicador… y cada uno ganó en algo distinto.", "gap": 0.34},
+  {"shot": "estudio", "say": "En Japón, veintiún adultos sin experiencia entrenaron doce semanas: un brazo en cada curl, cinco series de diez.", "show": "En Japón, 21 adultos sin experiencia entrenaron 12 semanas: un brazo en cada curl, 5 series de 10.", "gap": 0.34},
+  {"shot": "biceps", "say": "La resonancia mostró que el bíceps creció más con el inclinado: veintidós por ciento contra diecinueve.", "show": "La resonancia mostró que el bíceps creció más con el inclinado: 22 % contra 19 %.", "gap": 0.34},
+  {"shot": "braquial", "say": "Pero el braquial, el músculo que está debajo del bíceps, creció más con el predicador: veintiuno contra diecisiete.", "show": "Pero el braquial, el músculo que está debajo del bíceps, creció más con el predicador: 21 % contra 17 %.", "gap": 0.34},
+  {"shot": "total", "say": "¿Y sumando todos los músculos que doblan el codo? Casi empate: dieciocho contra diecinueve por ciento.", "show": "¿Y sumando todos los músculos que doblan el codo? Casi empate: 18 % contra 19 %.", "gap": 0.34},
+  {"shot": "brasil", "say": "En Brasil, con sesenta y tres mujeres, el inclinado hizo crecer más la parte alta del brazo, y el predicador, la parte baja.", "show": "En Brasil, con 63 mujeres, el inclinado hizo crecer más la parte alta del brazo, y el predicador, la parte baja.", "gap": 0.34},
+  {"shot": "tip", "say": "En tu rutina: ninguno gana en todo, así que alternar los dos es buena idea.", "show": "En tu rutina: ninguno gana en todo, así que alternar los dos es buena idea.", "gap": 0.34},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.34}
+ ]
+}
