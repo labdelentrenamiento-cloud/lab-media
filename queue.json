@@ -3907,7 +3907,7 @@
    "created": "2026-12-25T02:26:00-03:00",
    "slot": "2026-12-28T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "be29e70d-3e27-45d6-8126-36b650f96d03",
     "uploadId": "95eac1ab-d3b6-4b09-8274-eddd99018bf8",
@@ -3929,13 +3929,14 @@
     "published_at": "2026-12-28T21:01:29-03:00"
    },
    "tiktok": {
-    "status": "scheduled",
+    "status": "pending",
     "via": "vidIQ",
     "vidiq_post": "be29e70d-3e27-45d6-8126-36b650f96d03",
     "uploadId": "95eac1ab-d3b6-4b09-8274-eddd99018bf8",
     "publicationId": "3985e9f8-ca4f-4886-8b0f-31a05fa90e90",
     "publishAt": "2026-12-28T22:00:00-03:00",
-    "ai_label": true
+    "ai_label": true,
+    "note": "2026-12-28 22:00: falló (limitReached: límite del plan Free de vidIQ para publicar en TikTok). 2026-12-29 19:55: pendiente de reintento (misma publicación, sin duplicar)."
    },
    "synced_to_pc": false,
    "file_ready": true,
@@ -3962,7 +3963,7 @@
    ],
    "hashtags": "#dropsets #hipertrofia #gimnasio #musculo #pesas #cienciadelentrenamiento",
    "created": "2026-12-26T02:22:00-03:00",
-   "slot": null,
+   "slot": "2026-12-29T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
