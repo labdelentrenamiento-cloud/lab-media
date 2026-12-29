@@ -3965,7 +3965,14 @@
    "created": "2026-12-26T02:22:00-03:00",
    "slot": "2026-12-29T20:00:00-03:00",
    "youtube": {
-    "status": "pending"
+    "status": "scheduled",
+    "via": "vidIQ",
+    "vidiq_post": "bc5dec4e-0b89-4774-8d17-7fde975062cc",
+    "uploadId": "66a009fe-9af8-4585-b301-31d760d34d48",
+    "publicationId": "fd5946cd-216f-4694-832e-9a234eb250f6",
+    "publishAt": "2026-12-29T20:00:00-03:00",
+    "url": "https://www.youtube.com/watch?v=equeHd459D8",
+    "postId": "equeHd459D8"
    },
    "instagram": {
     "status": "pending"
