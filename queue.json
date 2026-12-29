@@ -3932,14 +3932,17 @@
     "published_at": "2026-12-28T21:01:29-03:00"
    },
    "tiktok": {
-    "status": "pending",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "be29e70d-3e27-45d6-8126-36b650f96d03",
     "uploadId": "95eac1ab-d3b6-4b09-8274-eddd99018bf8",
     "publicationId": "3985e9f8-ca4f-4886-8b0f-31a05fa90e90",
     "publishAt": "2026-12-28T22:00:00-03:00",
     "ai_label": true,
-    "note": "2026-12-28 22:00: falló (limitReached: límite del plan Free de vidIQ para publicar en TikTok). 2026-12-29 19:55: pendiente de reintento (misma publicación, sin duplicar)."
+    "note": "2026-12-28 22:00: falló (limitReached: límite del plan Free de vidIQ para TikTok). 2026-12-29 20:00: reintento OK (misma publicación).",
+    "url": "https://www.tiktok.com/@labdelentrenamiento/video/7724863338437561621",
+    "postId": "7724863338437561621",
+    "published_at": "2026-12-29T20:00:00-03:00"
    },
    "synced_to_pc": false,
    "file_ready": true,
