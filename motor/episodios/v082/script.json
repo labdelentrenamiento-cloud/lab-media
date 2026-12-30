@@ -1,0 +1,53 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Si solo pudieras hacer uno: ¿sentadilla o extensión de cuádriceps? Hay un músculo que creció mucho más con la máquina.",
+   "show": "Si solo pudieras hacer uno: ¿sentadilla o extensión de cuádriceps? Hay un músculo que creció mucho más con la máquina.",
+   "gap": 0.34
+  },
+  {
+   "shot": "anatomia",
+   "say": "Tu cuádriceps son cuatro músculos, y solo uno, el recto femoral, cruza la rodilla y también la cadera.",
+   "show": "Tu cuádriceps son cuatro músculos, y solo uno, el recto femoral, cruza la rodilla y también la cadera.",
+   "gap": 0.34
+  },
+  {
+   "shot": "estudio",
+   "say": "En Brasil, sesenta y tres mujeres entrenaron ocho semanas: la mitad con sentadilla en máquina Smith y la otra mitad con extensión.",
+   "show": "En Brasil, 63 mujeres entrenaron 8 semanas: la mitad con sentadilla en máquina Smith y la otra mitad con extensión.",
+   "gap": 0.34
+  },
+  {
+   "shot": "recto",
+   "say": "Con la extensión, el recto femoral creció entre once y casi dieciocho por ciento; con la sentadilla, solo entre dos y ocho.",
+   "show": "Con la extensión, el recto femoral creció entre 11 y casi 18 %; con la sentadilla, solo entre 2 y 8.",
+   "gap": 0.34
+  },
+  {
+   "shot": "vasto",
+   "say": "Pero la sentadilla ganó en el vasto lateral, afuera del muslo y cerca de la rodilla: dieciocho contra once por ciento.",
+   "show": "Pero la sentadilla ganó en el vasto lateral, afuera del muslo y cerca de la rodilla: 18 % contra 11 %.",
+   "gap": 0.34
+  },
+  {
+   "shot": "monte",
+   "say": "Y en un estudio de este año, con igual volumen, la sentadilla hizo crecer más el cuádriceps en conjunto: quince contra cuatro por ciento.",
+   "show": "Y en un estudio de este año, con igual volumen, la sentadilla hizo crecer más el cuádriceps en conjunto: 15 % contra 4 %.",
+   "gap": 0.34
+  },
+  {
+   "shot": "tip",
+   "say": "En tu rutina: si solo eliges uno, la sentadilla cubre más; suma la extensión si quieres más recto femoral.",
+   "show": "En tu rutina: si solo eliges uno, la sentadilla cubre más; suma la extensión si quieres más recto femoral.",
+   "gap": 0.34
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.34
+  }
+ ]
+}

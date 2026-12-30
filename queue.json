@@ -4107,6 +4107,38 @@
    "centered_4x5": true,
    "share_cta": true,
    "evidenceNote": "2026-12-29: verificado al producir (PubMed: Kobayashi, Maeo et al. 2026 —resumen: bíceps +22,1 % vs +18,9 %, braquial +17,1 % vs +21,1 %, braquiorradial +13,5 % vs +17,6 %, total +17,6 % vs +19,2 %, P = 0,134—; Kassiano et al. 2025 y Attarieh et al. 2025). En pantalla: corte del brazo y zonas como ESQUEMA, total 'no significativo', nota de Attarieh (carga igualada en polea, sin diferencias). Portada con el cuadro del gancho (VS) para no adelantar el resultado. Revisión de v076 (cinta/calle), v078 (drop sets), v079 (flexiones/press) y v080 (curl femoral): sin evidencia nueva que los contradiga (PubMed, entradas desde el 15 dic 2026)."
+  },
+  {
+   "id": "v082",
+   "file": "videos/v082_Sentadilla_Extension_LAB.mp4",
+   "title": "Si solo pudieras hacer uno: ¿sentadilla o extensión de cuádriceps? #shorts",
+   "caption": "La sentadilla no ganó en todo: hay un músculo del muslo que creció mucho más con la máquina de extensión 🦵\n\nTu cuádriceps son 4 músculos y solo uno, el recto femoral, cruza la rodilla y también la cadera. En Brasil, 63 mujeres sin experiencia entrenaron 8 semanas con sentadilla en máquina Smith o con extensión de cuádriceps (3 series de 8–12, 2 días por semana). Con la extensión, el recto femoral creció entre +11 % y +17,5 % según la zona; con la sentadilla, entre +2 % y +8 %. Pero la sentadilla hizo crecer más el vasto lateral cerca de la rodilla (+18 % contra +11 %) y subió más la fuerza en sentadilla (Kassiano et al., 2026).\n\nEn otro estudio de 2026, con el mismo volumen durante 10 semanas, la sentadilla hizo crecer más el cuádriceps en conjunto (≈15 % contra ≈4 %) (Monte et al., 2026). Conclusión: si solo eliges uno, la sentadilla cubre más; suma la extensión si quieres más recto femoral.\n\n¿Cuál haces tú en tu día de pierna? 🏋️ sentadilla · 🪑 extensión · 🔁 las dos 👇\n\n📤 Envíaselo a alguien que entrena pierna contigo y 🔖 guárdalo para tu próximo día de pierna",
+   "sources": [
+    "Kassiano et al. (2026), Journal of Strength and Conditioning Research 40(4):367-376 – Ensayo aleatorizado, 63 mujeres jóvenes sin entrenamiento: sentadilla en máquina Smith (n = 30) vs. extensión de rodilla (n = 33), 3 × 8–12 RM, 2 días/semana, 8 semanas; grosor por ecografía: recto femoral +11,4/+12,3/+17,5 % (extensión) vs. +2,0/+5,7/+7,9 % (sentadilla) en zonas proximal/media/distal; vasto lateral distal +18,2 % (sentadilla) vs. +11,2 %; 3RM sentadilla +46,7 % vs. +21,3 % – doi:10.1519/JSC.0000000000005338",
+    "Monte et al. (2026), European Journal of Applied Physiology 126(11):6065-6077 – 24 participantes sin entrenamiento, 10 semanas, sentadilla vs. extensión con volumen igualado: mayor aumento del grosor del cuádriceps con sentadilla (≈15 % vs. ≈4 %, P = 0,031) y del torque máximo (+14 % vs. +10 %) – doi:10.1007/s00421-026-06391-7",
+    "Zabaleta-Korta et al. (2021), Journal of Sports Sciences 39(20):2298-2304 – Sentadilla Smith vs. extensión con igual volumen e intensidad: el recto femoral creció en sus 3 zonas solo con la extensión; el vasto lateral (zona central) solo con la sentadilla – doi:10.1080/02640414.2021.1929736"
+   ],
+   "hashtags": "#sentadilla #cuadriceps #piernas #hipertrofia #gym #cienciadelentrenamiento",
+   "created": "2026-12-30T02:26:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "SI SOLO PUDIERAS UNO|¿*SENTADILLA*|O *EXTENSIÓN*?",
+   "cover_png": "portadas/v082_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "evidenceNote": "2026-12-30: verificado al producir (PubMed: Kassiano et al. 2026 —resumen con % por zona—, Monte et al. 2026 —resumen y tabla: grosor ≈15 % vs ≈4 %, P = 0,031—, Zabaleta-Korta et al. 2021). En pantalla: corte del muslo y pierna como ESQUEMA; el 15 % vs 4 % se aclara como promedio de vasto lateral, recto femoral y vasto medial. Portada con el cuadro del gancho (VS), sin resultados. Revisión de v079 (flexiones/press), v080 (curl femoral) y v081 (curl inclinado/predicador): sin evidencia nueva que los contradiga."
   }
  ],
  "tiktok_paused_until": "2026-11-21",
