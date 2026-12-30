@@ -3971,7 +3971,7 @@
    "created": "2026-12-26T02:22:00-03:00",
    "slot": "2026-12-29T20:00:00-03:00",
    "youtube": {
-    "status": "scheduled",
+    "status": "published",
     "via": "vidIQ",
     "vidiq_post": "bc5dec4e-0b89-4774-8d17-7fde975062cc",
     "uploadId": "66a009fe-9af8-4585-b301-31d760d34d48",
@@ -4024,7 +4024,7 @@
    ],
    "hashtags": "#flexiones #pressdebanca #pecho #entrenarencasa #hipertrofia #cienciadelentrenamiento",
    "created": "2026-12-27T02:25:00-03:00",
-   "slot": null,
+   "slot": "2026-12-30T20:00:00-03:00",
    "youtube": {
     "status": "pending"
    },
