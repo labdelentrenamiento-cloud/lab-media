@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Press plano o press inclinado: con el mismo trabajo, solo uno hizo crecer más la parte alta del pecho.", "show": "Press plano o press inclinado: con el mismo trabajo, solo uno hizo crecer más la parte alta del pecho.", "gap": 0.34},
+  {"shot": "anatomia", "say": "Tu pectoral tiene una porción alta, que nace en la clavícula, y otra más grande, que nace en el esternón.", "show": "Tu pectoral tiene una porción alta, que nace en la clavícula, y otra más grande, que nace en el esternón.", "gap": 0.34},
+  {"shot": "estudio", "say": "En Brasil, cuarenta y siete hombres sin experiencia entrenaron ocho semanas: unos con press plano y otros con inclinado a cuarenta y cuatro grados.", "show": "En Brasil, 47 hombres sin experiencia entrenaron 8 semanas: unos con press plano y otros con inclinado a 44°.", "gap": 0.34},
+  {"shot": "alto", "say": "Con el inclinado, el pecho alto ganó unos seis milímetros más de grosor que con el plano.", "show": "Con el inclinado, el pecho alto ganó unos 6 milímetros más de grosor que con el plano.", "gap": 0.34},
+  {"shot": "bajo", "say": "Pero en la parte media y baja del pecho no hubo diferencias claras.", "show": "Pero en la parte media y baja del pecho no hubo diferencias claras.", "gap": 0.34},
+  {"shot": "fuerza", "say": "Y la fuerza subió parecido con los dos: unos diez kilos más de empuje.", "show": "Y la fuerza subió parecido con los dos: unos 10 kilos más de empuje.", "gap": 0.34},
+  {"shot": "ojo", "say": "Ojo: fue un estudio pequeño, pero otros trabajos ven lo mismo: el inclinado activa más el pecho alto.", "show": "Ojo: fue un estudio pequeño, pero otros trabajos ven lo mismo: el inclinado activa más el pecho alto.", "gap": 0.34},
+  {"shot": "tip", "say": "En tu rutina: si buscas pecho alto, suma el inclinado; para fuerza, cualquiera de los dos sirve.", "show": "En tu rutina: si buscas pecho alto, suma el inclinado; para fuerza, cualquiera de los dos sirve.", "gap": 0.34},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.34}
+ ]
+}

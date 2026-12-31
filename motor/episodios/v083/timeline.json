@@ -1,0 +1,854 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Press plano o press inclinado: con el mismo trabajo, solo uno hizo crecer más la parte alta del pecho.",
+   "show": "Press plano o press inclinado: con el mismo trabajo, solo uno hizo crecer más la parte alta del pecho.",
+   "gap": 0.34,
+   "file": "vo/0.wav",
+   "start": 0.15,
+   "dur": 5.91,
+   "words": [
+    {
+     "w": "Press",
+     "s": 0.19,
+     "e": 0.356
+    },
+    {
+     "w": "plano",
+     "s": 0.356,
+     "e": 0.689
+    },
+    {
+     "w": "o",
+     "s": 0.689,
+     "e": 0.856
+    },
+    {
+     "w": "press",
+     "s": 0.856,
+     "e": 1.022
+    },
+    {
+     "w": "inclinado:",
+     "s": 1.022,
+     "e": 1.787
+    },
+    {
+     "w": "con",
+     "s": 1.787,
+     "e": 1.954
+    },
+    {
+     "w": "el",
+     "s": 1.954,
+     "e": 2.12
+    },
+    {
+     "w": "mismo",
+     "s": 2.12,
+     "e": 2.453
+    },
+    {
+     "w": "trabajo,",
+     "s": 2.453,
+     "e": 3.052
+    },
+    {
+     "w": "solo",
+     "s": 3.052,
+     "e": 3.384
+    },
+    {
+     "w": "uno",
+     "s": 3.384,
+     "e": 3.717
+    },
+    {
+     "w": "hizo",
+     "s": 3.717,
+     "e": 4.05
+    },
+    {
+     "w": "crecer",
+     "s": 4.05,
+     "e": 4.383
+    },
+    {
+     "w": "más",
+     "s": 4.383,
+     "e": 4.549
+    },
+    {
+     "w": "la",
+     "s": 4.549,
+     "e": 4.716
+    },
+    {
+     "w": "parte",
+     "s": 4.716,
+     "e": 5.048
+    },
+    {
+     "w": "alta",
+     "s": 5.048,
+     "e": 5.381
+    },
+    {
+     "w": "del",
+     "s": 5.381,
+     "e": 5.547
+    },
+    {
+     "w": "pecho.",
+     "s": 5.547,
+     "e": 5.98
+    }
+   ]
+  },
+  {
+   "shot": "anatomia",
+   "say": "Tu pectoral tiene una porción alta, que nace en la clavícula, y otra más grande, que nace en el esternón.",
+   "show": "Tu pectoral tiene una porción alta, que nace en la clavícula, y otra más grande, que nace en el esternón.",
+   "gap": 0.34,
+   "file": "vo/1.wav",
+   "start": 6.4,
+   "dur": 5.555,
+   "words": [
+    {
+     "w": "Tu",
+     "s": 6.44,
+     "e": 6.585
+    },
+    {
+     "w": "pectoral",
+     "s": 6.585,
+     "e": 7.021
+    },
+    {
+     "w": "tiene",
+     "s": 7.021,
+     "e": 7.312
+    },
+    {
+     "w": "una",
+     "s": 7.312,
+     "e": 7.603
+    },
+    {
+     "w": "porción",
+     "s": 7.603,
+     "e": 7.893
+    },
+    {
+     "w": "alta,",
+     "s": 7.893,
+     "e": 8.271
+    },
+    {
+     "w": "que",
+     "s": 8.271,
+     "e": 8.416
+    },
+    {
+     "w": "nace",
+     "s": 8.416,
+     "e": 8.707
+    },
+    {
+     "w": "en",
+     "s": 8.707,
+     "e": 8.852
+    },
+    {
+     "w": "la",
+     "s": 8.852,
+     "e": 8.998
+    },
+    {
+     "w": "clavícula,",
+     "s": 8.998,
+     "e": 9.666
+    },
+    {
+     "w": "y",
+     "s": 9.666,
+     "e": 9.811
+    },
+    {
+     "w": "otra",
+     "s": 9.811,
+     "e": 10.102
+    },
+    {
+     "w": "más",
+     "s": 10.102,
+     "e": 10.247
+    },
+    {
+     "w": "grande,",
+     "s": 10.247,
+     "e": 10.625
+    },
+    {
+     "w": "que",
+     "s": 10.625,
+     "e": 10.77
+    },
+    {
+     "w": "nace",
+     "s": 10.77,
+     "e": 11.061
+    },
+    {
+     "w": "en",
+     "s": 11.061,
+     "e": 11.206
+    },
+    {
+     "w": "el",
+     "s": 11.206,
+     "e": 11.352
+    },
+    {
+     "w": "esternón.",
+     "s": 11.352,
+     "e": 11.875
+    }
+   ]
+  },
+  {
+   "shot": "estudio",
+   "say": "En Brasil, cuarenta y siete hombres sin experiencia entrenaron ocho semanas: unos con press plano y otros con inclinado a cuarenta y cuatro grados.",
+   "show": "En Brasil, 47 hombres sin experiencia entrenaron 8 semanas: unos con press plano y otros con inclinado a 44°.",
+   "gap": 0.34,
+   "file": "vo/2.wav",
+   "start": 12.295,
+   "dur": 8.442,
+   "words": [
+    {
+     "w": "En",
+     "s": 12.335,
+     "e": 12.561
+    },
+    {
+     "w": "Brasil,",
+     "s": 12.561,
+     "e": 13.149
+    },
+    {
+     "w": "47",
+     "s": 13.149,
+     "e": 13.375
+    },
+    {
+     "w": "hombres",
+     "s": 13.375,
+     "e": 13.827
+    },
+    {
+     "w": "sin",
+     "s": 13.827,
+     "e": 14.053
+    },
+    {
+     "w": "experiencia",
+     "s": 14.053,
+     "e": 14.958
+    },
+    {
+     "w": "entrenaron",
+     "s": 14.958,
+     "e": 15.863
+    },
+    {
+     "w": "8",
+     "s": 15.863,
+     "e": 16.089
+    },
+    {
+     "w": "semanas:",
+     "s": 16.089,
+     "e": 16.903
+    },
+    {
+     "w": "unos",
+     "s": 16.903,
+     "e": 17.355
+    },
+    {
+     "w": "con",
+     "s": 17.355,
+     "e": 17.581
+    },
+    {
+     "w": "press",
+     "s": 17.581,
+     "e": 17.807
+    },
+    {
+     "w": "plano",
+     "s": 17.807,
+     "e": 18.26
+    },
+    {
+     "w": "y",
+     "s": 18.26,
+     "e": 18.486
+    },
+    {
+     "w": "otros",
+     "s": 18.486,
+     "e": 18.938
+    },
+    {
+     "w": "con",
+     "s": 18.938,
+     "e": 19.164
+    },
+    {
+     "w": "inclinado",
+     "s": 19.164,
+     "e": 20.069
+    },
+    {
+     "w": "a",
+     "s": 20.069,
+     "e": 20.295
+    },
+    {
+     "w": "44°.",
+     "s": 20.295,
+     "e": 20.657
+    }
+   ]
+  },
+  {
+   "shot": "alto",
+   "say": "Con el inclinado, el pecho alto ganó unos seis milímetros más de grosor que con el plano.",
+   "show": "Con el inclinado, el pecho alto ganó unos 6 milímetros más de grosor que con el plano.",
+   "gap": 0.34,
+   "file": "vo/3.wav",
+   "start": 21.077,
+   "dur": 4.921,
+   "words": [
+    {
+     "w": "Con",
+     "s": 21.117,
+     "e": 21.275
+    },
+    {
+     "w": "el",
+     "s": 21.275,
+     "e": 21.434
+    },
+    {
+     "w": "inclinado,",
+     "s": 21.434,
+     "e": 22.166
+    },
+    {
+     "w": "el",
+     "s": 22.166,
+     "e": 22.325
+    },
+    {
+     "w": "pecho",
+     "s": 22.325,
+     "e": 22.643
+    },
+    {
+     "w": "alto",
+     "s": 22.643,
+     "e": 22.961
+    },
+    {
+     "w": "ganó",
+     "s": 22.961,
+     "e": 23.279
+    },
+    {
+     "w": "unos",
+     "s": 23.279,
+     "e": 23.596
+    },
+    {
+     "w": "6",
+     "s": 23.596,
+     "e": 23.755
+    },
+    {
+     "w": "milímetros",
+     "s": 23.755,
+     "e": 24.391
+    },
+    {
+     "w": "más",
+     "s": 24.391,
+     "e": 24.55
+    },
+    {
+     "w": "de",
+     "s": 24.55,
+     "e": 24.709
+    },
+    {
+     "w": "grosor",
+     "s": 24.709,
+     "e": 25.027
+    },
+    {
+     "w": "que",
+     "s": 25.027,
+     "e": 25.186
+    },
+    {
+     "w": "con",
+     "s": 25.186,
+     "e": 25.345
+    },
+    {
+     "w": "el",
+     "s": 25.345,
+     "e": 25.504
+    },
+    {
+     "w": "plano.",
+     "s": 25.504,
+     "e": 25.918
+    }
+   ]
+  },
+  {
+   "shot": "bajo",
+   "say": "Pero en la parte media y baja del pecho no hubo diferencias claras.",
+   "show": "Pero en la parte media y baja del pecho no hubo diferencias claras.",
+   "gap": 0.34,
+   "file": "vo/4.wav",
+   "start": 26.338,
+   "dur": 3.656,
+   "words": [
+    {
+     "w": "Pero",
+     "s": 26.378,
+     "e": 26.677
+    },
+    {
+     "w": "en",
+     "s": 26.677,
+     "e": 26.827
+    },
+    {
+     "w": "la",
+     "s": 26.827,
+     "e": 26.977
+    },
+    {
+     "w": "parte",
+     "s": 26.977,
+     "e": 27.276
+    },
+    {
+     "w": "media",
+     "s": 27.276,
+     "e": 27.576
+    },
+    {
+     "w": "y",
+     "s": 27.576,
+     "e": 27.726
+    },
+    {
+     "w": "baja",
+     "s": 27.726,
+     "e": 28.025
+    },
+    {
+     "w": "del",
+     "s": 28.025,
+     "e": 28.175
+    },
+    {
+     "w": "pecho",
+     "s": 28.175,
+     "e": 28.475
+    },
+    {
+     "w": "no",
+     "s": 28.475,
+     "e": 28.625
+    },
+    {
+     "w": "hubo",
+     "s": 28.625,
+     "e": 28.924
+    },
+    {
+     "w": "diferencias",
+     "s": 28.924,
+     "e": 29.524
+    },
+    {
+     "w": "claras.",
+     "s": 29.524,
+     "e": 29.913
+    }
+   ]
+  },
+  {
+   "shot": "fuerza",
+   "say": "Y la fuerza subió parecido con los dos: unos diez kilos más de empuje.",
+   "show": "Y la fuerza subió parecido con los dos: unos 10 kilos más de empuje.",
+   "gap": 0.34,
+   "file": "vo/5.wav",
+   "start": 30.333,
+   "dur": 4.047,
+   "words": [
+    {
+     "w": "Y",
+     "s": 30.373,
+     "e": 30.535
+    },
+    {
+     "w": "la",
+     "s": 30.535,
+     "e": 30.698
+    },
+    {
+     "w": "fuerza",
+     "s": 30.698,
+     "e": 31.022
+    },
+    {
+     "w": "subió",
+     "s": 31.022,
+     "e": 31.347
+    },
+    {
+     "w": "parecido",
+     "s": 31.347,
+     "e": 31.996
+    },
+    {
+     "w": "con",
+     "s": 31.996,
+     "e": 32.158
+    },
+    {
+     "w": "los",
+     "s": 32.158,
+     "e": 32.32
+    },
+    {
+     "w": "dos:",
+     "s": 32.32,
+     "e": 32.58
+    },
+    {
+     "w": "unos",
+     "s": 32.58,
+     "e": 32.905
+    },
+    {
+     "w": "10",
+     "s": 32.905,
+     "e": 33.067
+    },
+    {
+     "w": "kilos",
+     "s": 33.067,
+     "e": 33.391
+    },
+    {
+     "w": "más",
+     "s": 33.391,
+     "e": 33.554
+    },
+    {
+     "w": "de",
+     "s": 33.554,
+     "e": 33.716
+    },
+    {
+     "w": "empuje.",
+     "s": 33.716,
+     "e": 34.3
+    }
+   ]
+  },
+  {
+   "shot": "ojo",
+   "say": "Ojo: fue un estudio pequeño, pero otros trabajos ven lo mismo: el inclinado activa más el pecho alto.",
+   "show": "Ojo: fue un estudio pequeño, pero otros trabajos ven lo mismo: el inclinado activa más el pecho alto.",
+   "gap": 0.34,
+   "file": "vo/6.wav",
+   "start": 34.72,
+   "dur": 5.925,
+   "words": [
+    {
+     "w": "Ojo:",
+     "s": 34.76,
+     "e": 35.164
+    },
+    {
+     "w": "fue",
+     "s": 35.164,
+     "e": 35.319
+    },
+    {
+     "w": "un",
+     "s": 35.319,
+     "e": 35.474
+    },
+    {
+     "w": "estudio",
+     "s": 35.474,
+     "e": 35.94
+    },
+    {
+     "w": "pequeño,",
+     "s": 35.94,
+     "e": 36.498
+    },
+    {
+     "w": "pero",
+     "s": 36.498,
+     "e": 36.809
+    },
+    {
+     "w": "otros",
+     "s": 36.809,
+     "e": 37.119
+    },
+    {
+     "w": "trabajos",
+     "s": 37.119,
+     "e": 37.585
+    },
+    {
+     "w": "ven",
+     "s": 37.585,
+     "e": 37.74
+    },
+    {
+     "w": "lo",
+     "s": 37.74,
+     "e": 37.895
+    },
+    {
+     "w": "mismo:",
+     "s": 37.895,
+     "e": 38.299
+    },
+    {
+     "w": "el",
+     "s": 38.299,
+     "e": 38.454
+    },
+    {
+     "w": "inclinado",
+     "s": 38.454,
+     "e": 39.075
+    },
+    {
+     "w": "activa",
+     "s": 39.075,
+     "e": 39.54
+    },
+    {
+     "w": "más",
+     "s": 39.54,
+     "e": 39.696
+    },
+    {
+     "w": "el",
+     "s": 39.696,
+     "e": 39.851
+    },
+    {
+     "w": "pecho",
+     "s": 39.851,
+     "e": 40.161
+    },
+    {
+     "w": "alto.",
+     "s": 40.161,
+     "e": 40.565
+    }
+   ]
+  },
+  {
+   "shot": "tip",
+   "say": "En tu rutina: si buscas pecho alto, suma el inclinado; para fuerza, cualquiera de los dos sirve.",
+   "show": "En tu rutina: si buscas pecho alto, suma el inclinado; para fuerza, cualquiera de los dos sirve.",
+   "gap": 0.34,
+   "file": "vo/7.wav",
+   "start": 40.985,
+   "dur": 5.327,
+   "words": [
+    {
+     "w": "En",
+     "s": 41.025,
+     "e": 41.181
+    },
+    {
+     "w": "tu",
+     "s": 41.181,
+     "e": 41.337
+    },
+    {
+     "w": "rutina:",
+     "s": 41.337,
+     "e": 41.898
+    },
+    {
+     "w": "si",
+     "s": 41.898,
+     "e": 42.054
+    },
+    {
+     "w": "buscas",
+     "s": 42.054,
+     "e": 42.366
+    },
+    {
+     "w": "pecho",
+     "s": 42.366,
+     "e": 42.677
+    },
+    {
+     "w": "alto,",
+     "s": 42.677,
+     "e": 43.083
+    },
+    {
+     "w": "suma",
+     "s": 43.083,
+     "e": 43.394
+    },
+    {
+     "w": "el",
+     "s": 43.394,
+     "e": 43.55
+    },
+    {
+     "w": "inclinado;",
+     "s": 43.55,
+     "e": 44.174
+    },
+    {
+     "w": "para",
+     "s": 44.174,
+     "e": 44.486
+    },
+    {
+     "w": "fuerza,",
+     "s": 44.486,
+     "e": 44.891
+    },
+    {
+     "w": "cualquiera",
+     "s": 44.891,
+     "e": 45.359
+    },
+    {
+     "w": "de",
+     "s": 45.359,
+     "e": 45.515
+    },
+    {
+     "w": "los",
+     "s": 45.515,
+     "e": 45.671
+    },
+    {
+     "w": "dos",
+     "s": 45.671,
+     "e": 45.827
+    },
+    {
+     "w": "sirve.",
+     "s": 45.827,
+     "e": 46.232
+    }
+   ]
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.34,
+   "file": "vo/8.wav",
+   "start": 46.652,
+   "dur": 4.452,
+   "words": [
+    {
+     "w": "Compártelo",
+     "s": 46.692,
+     "e": 47.298
+    },
+    {
+     "w": "con",
+     "s": 47.298,
+     "e": 47.449
+    },
+    {
+     "w": "alguien",
+     "s": 47.449,
+     "e": 47.752
+    },
+    {
+     "w": "que",
+     "s": 47.752,
+     "e": 47.904
+    },
+    {
+     "w": "lo",
+     "s": 47.904,
+     "e": 48.055
+    },
+    {
+     "w": "necesite",
+     "s": 48.055,
+     "e": 48.661
+    },
+    {
+     "w": "y",
+     "s": 48.661,
+     "e": 48.812
+    },
+    {
+     "w": "sígueme",
+     "s": 48.812,
+     "e": 49.267
+    },
+    {
+     "w": "para",
+     "s": 49.267,
+     "e": 49.57
+    },
+    {
+     "w": "más",
+     "s": 49.57,
+     "e": 49.721
+    },
+    {
+     "w": "ciencia",
+     "s": 49.721,
+     "e": 50.024
+    },
+    {
+     "w": "del",
+     "s": 50.024,
+     "e": 50.175
+    },
+    {
+     "w": "entrenamiento.",
+     "s": 50.175,
+     "e": 51.024
+    }
+   ]
+  }
+ ],
+ "total": 52.843
+}
