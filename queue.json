@@ -4038,7 +4038,13 @@
     "postId": "D1O0ijdrLvw"
    },
    "instagram": {
-    "status": "pending"
+    "status": "pending",
+    "via": "vidIQ",
+    "vidiq_post": "9ca085e9-3b77-4742-a2f3-54625cbdbfe6",
+    "publicationId": "7b3a02c4-413a-4ad1-91e3-30ee12479ab0",
+    "uploadId": "496ceabf-ea56-4db7-b7d2-76df171e4b9d",
+    "ai_label": true,
+    "note": "2026-12-30 21:00: enviado a Instagram con vidiq_social_post_draft_create + vidiq_social_post_publish (publish_reel/owner_insights no disponibles); Instagram procesando. NO crear otro: consultar vidiq_social_post_status con vidiq_post."
    },
    "tiktok": {
     "status": "scheduled",
