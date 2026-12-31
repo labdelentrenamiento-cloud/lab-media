@@ -4084,13 +4084,26 @@
    "created": "2026-12-28T02:26:00-03:00",
    "slot": "2026-12-31T20:00:00-03:00",
    "youtube": {
-    "status": "pending"
+    "status": "scheduled",
+    "via": "vidIQ",
+    "vidiq_post": "251a0da8-8eac-427f-a2d5-a361bab3a300",
+    "uploadId": "53a8295d-526b-46d7-8772-43afa58a671b",
+    "publicationId": "b973d1b0-66e7-4fd3-946d-298cfb3c918a",
+    "publishAt": "2026-12-31T20:00:00-03:00",
+    "url": "https://www.youtube.com/watch?v=_Qot2ZJcAtk",
+    "postId": "_Qot2ZJcAtk"
    },
    "instagram": {
     "status": "pending"
    },
    "tiktok": {
-    "status": "pending"
+    "status": "scheduled",
+    "via": "vidIQ",
+    "vidiq_post": "251a0da8-8eac-427f-a2d5-a361bab3a300",
+    "uploadId": "53a8295d-526b-46d7-8772-43afa58a671b",
+    "publicationId": "d673d158-283f-439f-ac2a-ccb9c35fb694",
+    "publishAt": "2026-12-31T22:00:00-03:00",
+    "ai_label": true
    },
    "synced_to_pc": false,
    "file_ready": true,
