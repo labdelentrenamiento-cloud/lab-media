@@ -4094,7 +4094,16 @@
     "postId": "_Qot2ZJcAtk"
    },
    "instagram": {
-    "status": "pending"
+    "status": "published",
+    "via": "vidIQ",
+    "vidiq_post": "0659098b-6a39-4706-a088-77eecad4aeb2",
+    "publicationId": "140028cd-8b31-4fa3-b446-6c2fa879af12",
+    "uploadId": "53a8295d-526b-46d7-8772-43afa58a671b",
+    "ai_label": true,
+    "note": "Publicado con vidiq_social_post_draft_create (INSTAGRAM, isAiGenerated true) + vidiq_social_post_publish (publish_reel/owner_insights no disponibles). Sin duplicado (social_post_list y my_post_analytics: último reel era v079). Mismo uploadId que YouTube. Fuentes en forma corta; caption 1517 caracteres. Un solo contenedor, ~3 min de proceso.",
+    "url": "https://www.instagram.com/labdelentrenamiento/reel/Dhodp-mt01z/",
+    "mediaId": "17931625200202601",
+    "published_at": "2026-12-31T21:03:00-03:00"
    },
    "tiktok": {
     "status": "scheduled",
