@@ -1,0 +1,849 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Media repetición de pantorrilla hizo crecer el gemelo más del doble que la completa… pero solo una de las dos mitades.",
+   "show": "Media repetición de pantorrilla hizo crecer el gemelo más del doble que la completa… pero solo una de las dos mitades.",
+   "gap": 0.34,
+   "file": "vo/0.wav",
+   "start": 0.15,
+   "dur": 6.649,
+   "words": [
+    {
+     "w": "Media",
+     "s": 0.19,
+     "e": 0.507
+    },
+    {
+     "w": "repetición",
+     "s": 0.507,
+     "e": 1.141
+    },
+    {
+     "w": "de",
+     "s": 1.141,
+     "e": 1.299
+    },
+    {
+     "w": "pantorrilla",
+     "s": 1.299,
+     "e": 1.933
+    },
+    {
+     "w": "hizo",
+     "s": 1.933,
+     "e": 2.25
+    },
+    {
+     "w": "crecer",
+     "s": 2.25,
+     "e": 2.567
+    },
+    {
+     "w": "el",
+     "s": 2.567,
+     "e": 2.726
+    },
+    {
+     "w": "gemelo",
+     "s": 2.726,
+     "e": 3.201
+    },
+    {
+     "w": "más",
+     "s": 3.201,
+     "e": 3.36
+    },
+    {
+     "w": "del",
+     "s": 3.36,
+     "e": 3.518
+    },
+    {
+     "w": "doble",
+     "s": 3.518,
+     "e": 3.835
+    },
+    {
+     "w": "que",
+     "s": 3.835,
+     "e": 3.994
+    },
+    {
+     "w": "la",
+     "s": 3.994,
+     "e": 4.152
+    },
+    {
+     "w": "completa…",
+     "s": 4.152,
+     "e": 4.723
+    },
+    {
+     "w": "pero",
+     "s": 4.723,
+     "e": 5.04
+    },
+    {
+     "w": "solo",
+     "s": 5.04,
+     "e": 5.357
+    },
+    {
+     "w": "una",
+     "s": 5.357,
+     "e": 5.673
+    },
+    {
+     "w": "de",
+     "s": 5.673,
+     "e": 5.832
+    },
+    {
+     "w": "las",
+     "s": 5.832,
+     "e": 5.99
+    },
+    {
+     "w": "dos",
+     "s": 5.99,
+     "e": 6.149
+    },
+    {
+     "w": "mitades.",
+     "s": 6.149,
+     "e": 6.719
+    }
+   ]
+  },
+  {
+   "shot": "estudio",
+   "say": "En Brasil, cuarenta y dos mujeres entrenaron pantorrilla ocho semanas, tres veces por semana.",
+   "show": "En Brasil, 42 mujeres entrenaron pantorrilla 8 semanas, 3 veces por semana.",
+   "gap": 0.34,
+   "file": "vo/1.wav",
+   "start": 7.139,
+   "dur": 5.455,
+   "words": [
+    {
+     "w": "En",
+     "s": 7.179,
+     "e": 7.371
+    },
+    {
+     "w": "Brasil,",
+     "s": 7.371,
+     "e": 7.87
+    },
+    {
+     "w": "42",
+     "s": 7.87,
+     "e": 8.062
+    },
+    {
+     "w": "mujeres",
+     "s": 8.062,
+     "e": 8.638
+    },
+    {
+     "w": "entrenaron",
+     "s": 8.638,
+     "e": 9.406
+    },
+    {
+     "w": "pantorrilla",
+     "s": 9.406,
+     "e": 10.173
+    },
+    {
+     "w": "8",
+     "s": 10.173,
+     "e": 10.365
+    },
+    {
+     "w": "semanas,",
+     "s": 10.365,
+     "e": 11.056
+    },
+    {
+     "w": "3",
+     "s": 11.056,
+     "e": 11.248
+    },
+    {
+     "w": "veces",
+     "s": 11.248,
+     "e": 11.632
+    },
+    {
+     "w": "por",
+     "s": 11.632,
+     "e": 11.824
+    },
+    {
+     "w": "semana.",
+     "s": 11.824,
+     "e": 12.515
+    }
+   ]
+  },
+  {
+   "shot": "grupos",
+   "say": "Unas hicieron el recorrido completo; otras, solo la mitad de abajo, con el gemelo estirado; y otras, solo la de arriba, en puntas.",
+   "show": "Unas hicieron el recorrido completo; otras, solo la mitad de abajo, con el gemelo estirado; y otras, solo la de arriba, en puntas.",
+   "gap": 0.34,
+   "file": "vo/2.wav",
+   "start": 12.935,
+   "dur": 7.268,
+   "words": [
+    {
+     "w": "Unas",
+     "s": 12.975,
+     "e": 13.266
+    },
+    {
+     "w": "hicieron",
+     "s": 13.266,
+     "e": 13.704
+    },
+    {
+     "w": "el",
+     "s": 13.704,
+     "e": 13.85
+    },
+    {
+     "w": "recorrido",
+     "s": 13.85,
+     "e": 14.433
+    },
+    {
+     "w": "completo;",
+     "s": 14.433,
+     "e": 14.871
+    },
+    {
+     "w": "otras,",
+     "s": 14.871,
+     "e": 15.25
+    },
+    {
+     "w": "solo",
+     "s": 15.25,
+     "e": 15.542
+    },
+    {
+     "w": "la",
+     "s": 15.542,
+     "e": 15.688
+    },
+    {
+     "w": "mitad",
+     "s": 15.688,
+     "e": 15.98
+    },
+    {
+     "w": "de",
+     "s": 15.98,
+     "e": 16.126
+    },
+    {
+     "w": "abajo,",
+     "s": 16.126,
+     "e": 16.651
+    },
+    {
+     "w": "con",
+     "s": 16.651,
+     "e": 16.797
+    },
+    {
+     "w": "el",
+     "s": 16.797,
+     "e": 16.942
+    },
+    {
+     "w": "gemelo",
+     "s": 16.942,
+     "e": 17.38
+    },
+    {
+     "w": "estirado;",
+     "s": 17.38,
+     "e": 17.964
+    },
+    {
+     "w": "y",
+     "s": 17.964,
+     "e": 18.11
+    },
+    {
+     "w": "otras,",
+     "s": 18.11,
+     "e": 18.489
+    },
+    {
+     "w": "solo",
+     "s": 18.489,
+     "e": 18.781
+    },
+    {
+     "w": "la",
+     "s": 18.781,
+     "e": 18.926
+    },
+    {
+     "w": "de",
+     "s": 18.926,
+     "e": 19.072
+    },
+    {
+     "w": "arriba,",
+     "s": 19.072,
+     "e": 19.597
+    },
+    {
+     "w": "en",
+     "s": 19.597,
+     "e": 19.743
+    },
+    {
+     "w": "puntas.",
+     "s": 19.743,
+     "e": 20.123
+    }
+   ]
+  },
+  {
+   "shot": "medial",
+   "say": "La mitad estirada hizo crecer el gemelo interno un quince por ciento; la completa, casi siete; la de arriba, apenas tres.",
+   "show": "La mitad estirada hizo crecer el gemelo interno un 15 %; la completa, casi 7; la de arriba, apenas 3.",
+   "gap": 0.34,
+   "file": "vo/3.wav",
+   "start": 20.543,
+   "dur": 7.012,
+   "words": [
+    {
+     "w": "La",
+     "s": 20.583,
+     "e": 20.76
+    },
+    {
+     "w": "mitad",
+     "s": 20.76,
+     "e": 21.116
+    },
+    {
+     "w": "estirada",
+     "s": 21.116,
+     "e": 21.826
+    },
+    {
+     "w": "hizo",
+     "s": 21.826,
+     "e": 22.181
+    },
+    {
+     "w": "crecer",
+     "s": 22.181,
+     "e": 22.537
+    },
+    {
+     "w": "el",
+     "s": 22.537,
+     "e": 22.714
+    },
+    {
+     "w": "gemelo",
+     "s": 22.714,
+     "e": 23.247
+    },
+    {
+     "w": "interno",
+     "s": 23.247,
+     "e": 23.78
+    },
+    {
+     "w": "un",
+     "s": 23.78,
+     "e": 23.958
+    },
+    {
+     "w": "15",
+     "s": 23.958,
+     "e": 24.135
+    },
+    {
+     "w": "%;",
+     "s": 24.135,
+     "e": 24.313
+    },
+    {
+     "w": "la",
+     "s": 24.313,
+     "e": 24.491
+    },
+    {
+     "w": "completa,",
+     "s": 24.491,
+     "e": 25.13
+    },
+    {
+     "w": "casi",
+     "s": 25.13,
+     "e": 25.485
+    },
+    {
+     "w": "7;",
+     "s": 25.485,
+     "e": 25.663
+    },
+    {
+     "w": "la",
+     "s": 25.663,
+     "e": 25.841
+    },
+    {
+     "w": "de",
+     "s": 25.841,
+     "e": 26.018
+    },
+    {
+     "w": "arriba,",
+     "s": 26.018,
+     "e": 26.658
+    },
+    {
+     "w": "apenas",
+     "s": 26.658,
+     "e": 27.191
+    },
+    {
+     "w": "3.",
+     "s": 27.191,
+     "e": 27.475
+    }
+   ]
+  },
+  {
+   "shot": "lateral",
+   "say": "En el gemelo externo, la estirada también le ganó a la de arriba: quince contra seis.",
+   "show": "En el gemelo externo, la estirada también le ganó a la de arriba: 15 contra 6.",
+   "gap": 0.34,
+   "file": "vo/4.wav",
+   "start": 27.895,
+   "dur": 4.623,
+   "words": [
+    {
+     "w": "En",
+     "s": 27.935,
+     "e": 28.086
+    },
+    {
+     "w": "el",
+     "s": 28.086,
+     "e": 28.237
+    },
+    {
+     "w": "gemelo",
+     "s": 28.237,
+     "e": 28.691
+    },
+    {
+     "w": "externo,",
+     "s": 28.691,
+     "e": 29.235
+    },
+    {
+     "w": "la",
+     "s": 29.235,
+     "e": 29.386
+    },
+    {
+     "w": "estirada",
+     "s": 29.386,
+     "e": 29.99
+    },
+    {
+     "w": "también",
+     "s": 29.99,
+     "e": 30.292
+    },
+    {
+     "w": "le",
+     "s": 30.292,
+     "e": 30.443
+    },
+    {
+     "w": "ganó",
+     "s": 30.443,
+     "e": 30.746
+    },
+    {
+     "w": "a",
+     "s": 30.746,
+     "e": 30.897
+    },
+    {
+     "w": "la",
+     "s": 30.897,
+     "e": 31.048
+    },
+    {
+     "w": "de",
+     "s": 31.048,
+     "e": 31.199
+    },
+    {
+     "w": "arriba:",
+     "s": 31.199,
+     "e": 31.743
+    },
+    {
+     "w": "15",
+     "s": 31.743,
+     "e": 31.894
+    },
+    {
+     "w": "contra",
+     "s": 31.894,
+     "e": 32.196
+    },
+    {
+     "w": "6.",
+     "s": 32.196,
+     "e": 32.438
+    }
+   ]
+  },
+  {
+   "shot": "otros",
+   "say": "En cuádriceps y bíceps se vio algo parecido, al menos en algunas zonas del músculo.",
+   "show": "En cuádriceps y bíceps se vio algo parecido, al menos en algunas zonas del músculo.",
+   "gap": 0.34,
+   "file": "vo/5.wav",
+   "start": 32.858,
+   "dur": 4.794,
+   "words": [
+    {
+     "w": "En",
+     "s": 32.898,
+     "e": 33.058
+    },
+    {
+     "w": "cuádriceps",
+     "s": 33.058,
+     "e": 33.538
+    },
+    {
+     "w": "y",
+     "s": 33.538,
+     "e": 33.698
+    },
+    {
+     "w": "bíceps",
+     "s": 33.698,
+     "e": 34.019
+    },
+    {
+     "w": "se",
+     "s": 34.019,
+     "e": 34.179
+    },
+    {
+     "w": "vio",
+     "s": 34.179,
+     "e": 34.339
+    },
+    {
+     "w": "algo",
+     "s": 34.339,
+     "e": 34.659
+    },
+    {
+     "w": "parecido,",
+     "s": 34.659,
+     "e": 35.395
+    },
+    {
+     "w": "al",
+     "s": 35.395,
+     "e": 35.555
+    },
+    {
+     "w": "menos",
+     "s": 35.555,
+     "e": 35.875
+    },
+    {
+     "w": "en",
+     "s": 35.875,
+     "e": 36.035
+    },
+    {
+     "w": "algunas",
+     "s": 36.035,
+     "e": 36.515
+    },
+    {
+     "w": "zonas",
+     "s": 36.515,
+     "e": 36.836
+    },
+    {
+     "w": "del",
+     "s": 36.836,
+     "e": 36.996
+    },
+    {
+     "w": "músculo.",
+     "s": 36.996,
+     "e": 37.572
+    }
+   ]
+  },
+  {
+   "shot": "ojo",
+   "say": "Ojo: son estudios pequeños, y al juntar muchos estudios, la ventaja se achica bastante.",
+   "show": "Ojo: son estudios pequeños, y al juntar muchos estudios, la ventaja se achica bastante.",
+   "gap": 0.34,
+   "file": "vo/6.wav",
+   "start": 37.992,
+   "dur": 5.093,
+   "words": [
+    {
+     "w": "Ojo:",
+     "s": 38.032,
+     "e": 38.444
+    },
+    {
+     "w": "son",
+     "s": 38.444,
+     "e": 38.602
+    },
+    {
+     "w": "estudios",
+     "s": 38.602,
+     "e": 39.077
+    },
+    {
+     "w": "pequeños,",
+     "s": 39.077,
+     "e": 39.647
+    },
+    {
+     "w": "y",
+     "s": 39.647,
+     "e": 39.805
+    },
+    {
+     "w": "al",
+     "s": 39.805,
+     "e": 39.964
+    },
+    {
+     "w": "juntar",
+     "s": 39.964,
+     "e": 40.281
+    },
+    {
+     "w": "muchos",
+     "s": 40.281,
+     "e": 40.597
+    },
+    {
+     "w": "estudios,",
+     "s": 40.597,
+     "e": 41.167
+    },
+    {
+     "w": "la",
+     "s": 41.167,
+     "e": 41.326
+    },
+    {
+     "w": "ventaja",
+     "s": 41.326,
+     "e": 41.801
+    },
+    {
+     "w": "se",
+     "s": 41.801,
+     "e": 41.959
+    },
+    {
+     "w": "achica",
+     "s": 41.959,
+     "e": 42.434
+    },
+    {
+     "w": "bastante.",
+     "s": 42.434,
+     "e": 43.004
+    }
+   ]
+  },
+  {
+   "shot": "tip",
+   "say": "En tu rutina: baja bien el talón y, si sumas medias repeticiones, que sean abajo.",
+   "show": "En tu rutina: baja bien el talón y, si sumas medias repeticiones, que sean abajo.",
+   "gap": 0.34,
+   "file": "vo/7.wav",
+   "start": 43.424,
+   "dur": 4.772,
+   "words": [
+    {
+     "w": "En",
+     "s": 43.464,
+     "e": 43.623
+    },
+    {
+     "w": "tu",
+     "s": 43.623,
+     "e": 43.781
+    },
+    {
+     "w": "rutina:",
+     "s": 43.781,
+     "e": 44.351
+    },
+    {
+     "w": "baja",
+     "s": 44.351,
+     "e": 44.667
+    },
+    {
+     "w": "bien",
+     "s": 44.667,
+     "e": 44.825
+    },
+    {
+     "w": "el",
+     "s": 44.825,
+     "e": 44.984
+    },
+    {
+     "w": "talón",
+     "s": 44.984,
+     "e": 45.3
+    },
+    {
+     "w": "y,",
+     "s": 45.3,
+     "e": 45.553
+    },
+    {
+     "w": "si",
+     "s": 45.553,
+     "e": 45.712
+    },
+    {
+     "w": "sumas",
+     "s": 45.712,
+     "e": 46.028
+    },
+    {
+     "w": "medias",
+     "s": 46.028,
+     "e": 46.344
+    },
+    {
+     "w": "repeticiones,",
+     "s": 46.344,
+     "e": 47.231
+    },
+    {
+     "w": "que",
+     "s": 47.231,
+     "e": 47.389
+    },
+    {
+     "w": "sean",
+     "s": 47.389,
+     "e": 47.547
+    },
+    {
+     "w": "abajo.",
+     "s": 47.547,
+     "e": 48.117
+    }
+   ]
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.34,
+   "file": "vo/8.wav",
+   "start": 48.537,
+   "dur": 4.452,
+   "words": [
+    {
+     "w": "Compártelo",
+     "s": 48.577,
+     "e": 49.183
+    },
+    {
+     "w": "con",
+     "s": 49.183,
+     "e": 49.334
+    },
+    {
+     "w": "alguien",
+     "s": 49.334,
+     "e": 49.637
+    },
+    {
+     "w": "que",
+     "s": 49.637,
+     "e": 49.788
+    },
+    {
+     "w": "lo",
+     "s": 49.788,
+     "e": 49.94
+    },
+    {
+     "w": "necesite",
+     "s": 49.94,
+     "e": 50.546
+    },
+    {
+     "w": "y",
+     "s": 50.546,
+     "e": 50.697
+    },
+    {
+     "w": "sígueme",
+     "s": 50.697,
+     "e": 51.152
+    },
+    {
+     "w": "para",
+     "s": 51.152,
+     "e": 51.454
+    },
+    {
+     "w": "más",
+     "s": 51.454,
+     "e": 51.606
+    },
+    {
+     "w": "ciencia",
+     "s": 51.606,
+     "e": 51.909
+    },
+    {
+     "w": "del",
+     "s": 51.909,
+     "e": 52.06
+    },
+    {
+     "w": "entrenamiento.",
+     "s": 52.06,
+     "e": 52.908
+    }
+   ]
+  }
+ ],
+ "total": 54.728
+}

@@ -1,0 +1,59 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Media repetición de pantorrilla hizo crecer el gemelo más del doble que la completa… pero solo una de las dos mitades.",
+   "show": "Media repetición de pantorrilla hizo crecer el gemelo más del doble que la completa… pero solo una de las dos mitades.",
+   "gap": 0.34
+  },
+  {
+   "shot": "estudio",
+   "say": "En Brasil, cuarenta y dos mujeres entrenaron pantorrilla ocho semanas, tres veces por semana.",
+   "show": "En Brasil, 42 mujeres entrenaron pantorrilla 8 semanas, 3 veces por semana.",
+   "gap": 0.34
+  },
+  {
+   "shot": "grupos",
+   "say": "Unas hicieron el recorrido completo; otras, solo la mitad de abajo, con el gemelo estirado; y otras, solo la de arriba, en puntas.",
+   "show": "Unas hicieron el recorrido completo; otras, solo la mitad de abajo, con el gemelo estirado; y otras, solo la de arriba, en puntas.",
+   "gap": 0.34
+  },
+  {
+   "shot": "medial",
+   "say": "La mitad estirada hizo crecer el gemelo interno un quince por ciento; la completa, casi siete; la de arriba, apenas tres.",
+   "show": "La mitad estirada hizo crecer el gemelo interno un 15 %; la completa, casi 7; la de arriba, apenas 3.",
+   "gap": 0.34
+  },
+  {
+   "shot": "lateral",
+   "say": "En el gemelo externo, la estirada también le ganó a la de arriba: quince contra seis.",
+   "show": "En el gemelo externo, la estirada también le ganó a la de arriba: 15 contra 6.",
+   "gap": 0.34
+  },
+  {
+   "shot": "otros",
+   "say": "En cuádriceps y bíceps se vio algo parecido, al menos en algunas zonas del músculo.",
+   "show": "En cuádriceps y bíceps se vio algo parecido, al menos en algunas zonas del músculo.",
+   "gap": 0.34
+  },
+  {
+   "shot": "ojo",
+   "say": "Ojo: son estudios pequeños, y al juntar muchos estudios, la ventaja se achica bastante.",
+   "show": "Ojo: son estudios pequeños, y al juntar muchos estudios, la ventaja se achica bastante.",
+   "gap": 0.34
+  },
+  {
+   "shot": "tip",
+   "say": "En tu rutina: baja bien el talón y, si sumas medias repeticiones, que sean abajo.",
+   "show": "En tu rutina: baja bien el talón y, si sumas medias repeticiones, que sean abajo.",
+   "gap": 0.34
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.34
+  }
+ ]
+}
