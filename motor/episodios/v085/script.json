@@ -1,0 +1,14 @@
+{
+ "tail": 1.4,
+ "lines": [
+  {"shot": "hook", "say": "Un brazo hizo solo remo y el otro, solo curl. Ocho semanas después, un bíceps había crecido el doble que el otro.", "show": "Un brazo hizo solo remo y el otro, solo curl. 8 semanas después, un bíceps había crecido el doble que el otro.", "gap": 0.34},
+  {"shot": "estudio", "say": "En Brasil, diez hombres sin experiencia entrenaron así dos veces por semana, hasta el fallo.", "show": "En Brasil, 10 hombres sin experiencia entrenaron así 2 veces por semana, hasta el fallo.", "gap": 0.34},
+  {"shot": "resultado", "say": "En la ecografía, el brazo del curl aumentó el grosor del bíceps un once por ciento; el del remo, apenas un cinco.", "show": "En la ecografía, el brazo del curl aumentó el grosor del bíceps un 11 %; el del remo, apenas un 5.", "gap": 0.34},
+  {"shot": "fuerza", "say": "Eso sí: cada brazo se hizo más fuerte justo en el ejercicio que había practicado.", "show": "Eso sí: cada brazo se hizo más fuerte justo en el ejercicio que había practicado.", "gap": 0.34},
+  {"shot": "jalon", "say": "Pero en otro estudio, con veintinueve hombres, el jalón al pecho y el curl casi empataron: seis por ciento cada uno.", "show": "Pero en otro estudio, con 29 hombres, el jalón al pecho y el curl casi empataron: 6 % cada uno.", "gap": 0.34},
+  {"shot": "sumar", "say": "Y sumar curl a los ejercicios compuestos no dio más músculo, ni en principiantes ni en hombres entrenados.", "show": "Y sumar curl a los ejercicios compuestos no dio más músculo, ni en principiantes ni en hombres entrenados.", "gap": 0.34},
+  {"shot": "ojo", "say": "Ojo: son estudios pequeños y cortos, y sus resultados no coinciden del todo.", "show": "Ojo: son estudios pequeños y cortos, y sus resultados no coinciden del todo.", "gap": 0.34},
+  {"shot": "tip", "say": "En tu rutina: el remo y el jalón ya trabajan tu bíceps; si es tu prioridad, un curl directo le puede dar un extra.", "show": "En tu rutina: el remo y el jalón ya trabajan tu bíceps; si es tu prioridad, un curl directo le puede dar un extra.", "gap": 0.34},
+  {"shot": "cta", "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.", "gap": 0.34}
+ ]
+}

@@ -4277,6 +4277,40 @@
    "centered_4x5": true,
    "share_cta": true,
    "evidenceNote": "2027-01-01: verificado al producir (PubMed: Kassiano et al. 2023 —resumen con todos los porcentajes y valores p—; Pedrosa et al. 2022 y 2023 —resúmenes—; Varovic et al. 2025 —resumen—; Wolf et al. 2023 —registro DOAJ—). En pantalla se aclara que la figura es ESQUEMA (en el estudio se usó prensa horizontal), que en el gemelo externo la mitad de abajo vs. completa no fue significativa (p = 0,06), que en cuádriceps y bíceps la ventaja fue solo en algunas zonas y que los metaanálisis ven diferencias triviales a pequeñas. Portada con el cuadro del gancho (VS), sin resultados. Revisión de v081–v083: sin evidencia nueva que los contradiga."
+  },
+  {
+   "id": "v085",
+   "file": "videos/v085_Remo_Curl_Biceps_LAB.mp4",
+   "title": "Un brazo de cada lado, parte 2: ¿remo o curl para tu bíceps? #shorts",
+   "caption": "El brazo que hizo curl engrosó su bíceps más del doble que el que hizo remo… pero otro estudio vio un empate 👀\n\nEn Brasil, 10 hombres sin experiencia entrenaron 8 semanas (2 veces por semana, hasta el fallo): un brazo solo con remo unilateral con mancuerna y el otro solo con curl de bíceps. En la ecografía, los flexores del codo crecieron +11,06 % con curl vs. +5,16 % con remo, y cada brazo ganó más fuerza en su propio ejercicio (Mannarino et al., 2021). En cambio, con 29 principiantes, el jalón al pecho y el curl casi empataron: +6,1 % vs. +5,8 % (Gentil et al., 2015), y sumar curl a jalón y press no dio más músculo, ni en principiantes (Gentil et al., 2013) ni en entrenados (de França et al., 2015). Son estudios pequeños y la evidencia es «algo contradictoria» (Schoenfeld et al., 2019).\n\nConclusión: el remo y el jalón ya trabajan tu bíceps; si es tu prioridad, un curl directo le puede dar un extra.\n\n¿Tú haces curl o confías en el remo? 💪 curl siempre · 🚣 solo remo/jalón · 🔀 los dos 👇\n\n📤 Envíaselo a alguien que entrena brazos contigo y 🔖 guárdalo para tu próximo día de espalda y bíceps",
+   "sources": [
+    "Mannarino et al. (2021), Journal of Strength and Conditioning Research 35(10):2677-2681 – 10 hombres sin entrenamiento, diseño intrasujeto: un brazo remo unilateral con mancuerna y el otro curl de bíceps; 8 semanas, 2 días por semana, 4–6 series de 8–12 al fallo concéntrico; grosor de flexores del codo por ecografía: curl +11,06 % vs. remo +5,16 % (p = 0,009); 10RM mayor en el ejercicio entrenado por cada brazo – doi:10.1519/JSC.0000000000003234",
+    "Gentil et al. (2015), Asian Journal of Sports Medicine 6(2):e24057 – 29 hombres sin entrenamiento, solo jalón al pecho (n = 14) vs. solo curl (n = 15), 10 semanas, 2 días por semana: grosor +6,10 % vs. +5,83 %, sin diferencia entre grupos – doi:10.5812/asjsm.24057",
+    "Gentil et al. (2013), Applied Physiology, Nutrition, and Metabolism 38(3):341-344 – 29 hombres sin entrenamiento, 10 semanas: jalón + press vs. jalón + press + curl + extensión de codo: grosor de flexores +6,5 % vs. +7,04 %, sin diferencia – doi:10.1139/apnm-2012-0176",
+    "de França et al. (2015), Applied Physiology, Nutrition, and Metabolism 40(8):822-826 – 20 hombres entrenados, 8 semanas, solo multiarticulares vs. multiarticulares + monoarticulares: sin diferencias en fuerza ni circunferencia del brazo – doi:10.1139/apnm-2015-0109",
+    "Schoenfeld et al. (2019), Sports 7(7):177 – Revisión: la investigación longitudinal multiarticular vs. monoarticular se limita a los flexores del codo y la evidencia es 'algo contradictoria' – doi:10.3390/sports7070177"
+   ],
+   "hashtags": "#biceps #remo #hipertrofia #gym #brazos #cienciadelentrenamiento",
+   "created": "2027-01-02T02:22:00-03:00",
+   "slot": null,
+   "youtube": {
+    "status": "pending"
+   },
+   "instagram": {
+    "status": "pending"
+   },
+   "tiktok": {
+    "status": "pending"
+   },
+   "synced_to_pc": false,
+   "file_ready": true,
+   "cover": "UN BRAZO: *REMO*|EL OTRO: *CURL*|¿CUÁL BÍCEPS CRECIÓ?",
+   "cover_png": "portadas/v085_portada.png",
+   "cover_in_video": true,
+   "cover_style": "video",
+   "centered_4x5": true,
+   "share_cta": true,
+   "evidenceNote": "2027-01-02: verificado al producir (PubMed: resúmenes de Mannarino 2021, Gentil 2013 y 2015, de França 2015 y Schoenfeld 2019; PDF de Mannarino 2021 con diseño, series y porcentajes). En pantalla se aclara que las figuras son ESQUEMA, que en Gentil 2015 fueron grupos distintos sin diferencia y que la evidencia es mixta (estudios pequeños y cortos). Revisión de v082–v084: sin evidencia nueva que los contradiga."
   }
  ],
  "tiktok_paused_until": "2026-11-21",

@@ -1,0 +1,909 @@
+{
+ "lines": [
+  {
+   "shot": "hook",
+   "say": "Un brazo hizo solo remo y el otro, solo curl. Ocho semanas después, un bíceps había crecido el doble que el otro.",
+   "show": "Un brazo hizo solo remo y el otro, solo curl. 8 semanas después, un bíceps había crecido el doble que el otro.",
+   "gap": 0.34,
+   "file": "vo/0.wav",
+   "start": 0.15,
+   "dur": 6.735,
+   "words": [
+    {
+     "w": "Un",
+     "s": 0.19,
+     "e": 0.358
+    },
+    {
+     "w": "brazo",
+     "s": 0.358,
+     "e": 0.694
+    },
+    {
+     "w": "hizo",
+     "s": 0.694,
+     "e": 1.029
+    },
+    {
+     "w": "solo",
+     "s": 1.029,
+     "e": 1.365
+    },
+    {
+     "w": "remo",
+     "s": 1.365,
+     "e": 1.701
+    },
+    {
+     "w": "y",
+     "s": 1.701,
+     "e": 1.869
+    },
+    {
+     "w": "el",
+     "s": 1.869,
+     "e": 2.037
+    },
+    {
+     "w": "otro,",
+     "s": 2.037,
+     "e": 2.473
+    },
+    {
+     "w": "solo",
+     "s": 2.473,
+     "e": 2.809
+    },
+    {
+     "w": "curl.",
+     "s": 2.809,
+     "e": 3.078
+    },
+    {
+     "w": "8",
+     "s": 3.078,
+     "e": 3.246
+    },
+    {
+     "w": "semanas",
+     "s": 3.246,
+     "e": 3.749
+    },
+    {
+     "w": "después,",
+     "s": 3.749,
+     "e": 4.186
+    },
+    {
+     "w": "un",
+     "s": 4.186,
+     "e": 4.354
+    },
+    {
+     "w": "bíceps",
+     "s": 4.354,
+     "e": 4.69
+    },
+    {
+     "w": "había",
+     "s": 4.69,
+     "e": 5.025
+    },
+    {
+     "w": "crecido",
+     "s": 5.025,
+     "e": 5.529
+    },
+    {
+     "w": "el",
+     "s": 5.529,
+     "e": 5.697
+    },
+    {
+     "w": "doble",
+     "s": 5.697,
+     "e": 6.033
+    },
+    {
+     "w": "que",
+     "s": 6.033,
+     "e": 6.201
+    },
+    {
+     "w": "el",
+     "s": 6.201,
+     "e": 6.369
+    },
+    {
+     "w": "otro.",
+     "s": 6.369,
+     "e": 6.805
+    }
+   ]
+  },
+  {
+   "shot": "estudio",
+   "say": "En Brasil, diez hombres sin experiencia entrenaron así dos veces por semana, hasta el fallo.",
+   "show": "En Brasil, 10 hombres sin experiencia entrenaron así 2 veces por semana, hasta el fallo.",
+   "gap": 0.34,
+   "file": "vo/1.wav",
+   "start": 7.225,
+   "dur": 5.156,
+   "words": [
+    {
+     "w": "En",
+     "s": 7.265,
+     "e": 7.429
+    },
+    {
+     "w": "Brasil,",
+     "s": 7.429,
+     "e": 7.854
+    },
+    {
+     "w": "10",
+     "s": 7.854,
+     "e": 8.017
+    },
+    {
+     "w": "hombres",
+     "s": 8.017,
+     "e": 8.344
+    },
+    {
+     "w": "sin",
+     "s": 8.344,
+     "e": 8.508
+    },
+    {
+     "w": "experiencia",
+     "s": 8.508,
+     "e": 9.162
+    },
+    {
+     "w": "entrenaron",
+     "s": 9.162,
+     "e": 9.816
+    },
+    {
+     "w": "así",
+     "s": 9.816,
+     "e": 10.143
+    },
+    {
+     "w": "2",
+     "s": 10.143,
+     "e": 10.307
+    },
+    {
+     "w": "veces",
+     "s": 10.307,
+     "e": 10.634
+    },
+    {
+     "w": "por",
+     "s": 10.634,
+     "e": 10.797
+    },
+    {
+     "w": "semana,",
+     "s": 10.797,
+     "e": 11.386
+    },
+    {
+     "w": "hasta",
+     "s": 11.386,
+     "e": 11.713
+    },
+    {
+     "w": "el",
+     "s": 11.713,
+     "e": 11.876
+    },
+    {
+     "w": "fallo.",
+     "s": 11.876,
+     "e": 12.301
+    }
+   ]
+  },
+  {
+   "shot": "resultado",
+   "say": "En la ecografía, el brazo del curl aumentó el grosor del bíceps un once por ciento; el del remo, apenas un cinco.",
+   "show": "En la ecografía, el brazo del curl aumentó el grosor del bíceps un 11 %; el del remo, apenas un 5.",
+   "gap": 0.34,
+   "file": "vo/2.wav",
+   "start": 12.721,
+   "dur": 6.479,
+   "words": [
+    {
+     "w": "En",
+     "s": 12.761,
+     "e": 12.95
+    },
+    {
+     "w": "la",
+     "s": 12.95,
+     "e": 13.138
+    },
+    {
+     "w": "ecografía,",
+     "s": 13.138,
+     "e": 14.003
+    },
+    {
+     "w": "el",
+     "s": 14.003,
+     "e": 14.191
+    },
+    {
+     "w": "brazo",
+     "s": 14.191,
+     "e": 14.568
+    },
+    {
+     "w": "del",
+     "s": 14.568,
+     "e": 14.756
+    },
+    {
+     "w": "curl",
+     "s": 14.756,
+     "e": 14.944
+    },
+    {
+     "w": "aumentó",
+     "s": 14.944,
+     "e": 15.508
+    },
+    {
+     "w": "el",
+     "s": 15.508,
+     "e": 15.696
+    },
+    {
+     "w": "grosor",
+     "s": 15.696,
+     "e": 16.073
+    },
+    {
+     "w": "del",
+     "s": 16.073,
+     "e": 16.261
+    },
+    {
+     "w": "bíceps",
+     "s": 16.261,
+     "e": 16.637
+    },
+    {
+     "w": "un",
+     "s": 16.637,
+     "e": 16.825
+    },
+    {
+     "w": "11",
+     "s": 16.825,
+     "e": 17.013
+    },
+    {
+     "w": "%;",
+     "s": 17.013,
+     "e": 17.201
+    },
+    {
+     "w": "el",
+     "s": 17.201,
+     "e": 17.39
+    },
+    {
+     "w": "del",
+     "s": 17.39,
+     "e": 17.578
+    },
+    {
+     "w": "remo,",
+     "s": 17.578,
+     "e": 18.067
+    },
+    {
+     "w": "apenas",
+     "s": 18.067,
+     "e": 18.631
+    },
+    {
+     "w": "un",
+     "s": 18.631,
+     "e": 18.819
+    },
+    {
+     "w": "5.",
+     "s": 18.819,
+     "e": 19.12
+    }
+   ]
+  },
+  {
+   "shot": "fuerza",
+   "say": "Eso sí: cada brazo se hizo más fuerte justo en el ejercicio que había practicado.",
+   "show": "Eso sí: cada brazo se hizo más fuerte justo en el ejercicio que había practicado.",
+   "gap": 0.34,
+   "file": "vo/3.wav",
+   "start": 19.54,
+   "dur": 4.367,
+   "words": [
+    {
+     "w": "Eso",
+     "s": 19.58,
+     "e": 19.871
+    },
+    {
+     "w": "sí:",
+     "s": 19.871,
+     "e": 20.104
+    },
+    {
+     "w": "cada",
+     "s": 20.104,
+     "e": 20.395
+    },
+    {
+     "w": "brazo",
+     "s": 20.395,
+     "e": 20.686
+    },
+    {
+     "w": "se",
+     "s": 20.686,
+     "e": 20.831
+    },
+    {
+     "w": "hizo",
+     "s": 20.831,
+     "e": 21.122
+    },
+    {
+     "w": "más",
+     "s": 21.122,
+     "e": 21.268
+    },
+    {
+     "w": "fuerte",
+     "s": 21.268,
+     "e": 21.559
+    },
+    {
+     "w": "justo",
+     "s": 21.559,
+     "e": 21.849
+    },
+    {
+     "w": "en",
+     "s": 21.849,
+     "e": 21.995
+    },
+    {
+     "w": "el",
+     "s": 21.995,
+     "e": 22.14
+    },
+    {
+     "w": "ejercicio",
+     "s": 22.14,
+     "e": 22.722
+    },
+    {
+     "w": "que",
+     "s": 22.722,
+     "e": 22.868
+    },
+    {
+     "w": "había",
+     "s": 22.868,
+     "e": 23.158
+    },
+    {
+     "w": "practicado.",
+     "s": 23.158,
+     "e": 23.827
+    }
+   ]
+  },
+  {
+   "shot": "jalon",
+   "say": "Pero en otro estudio, con veintinueve hombres, el jalón al pecho y el curl casi empataron: seis por ciento cada uno.",
+   "show": "Pero en otro estudio, con 29 hombres, el jalón al pecho y el curl casi empataron: 6 % cada uno.",
+   "gap": 0.34,
+   "file": "vo/4.wav",
+   "start": 24.247,
+   "dur": 6.489,
+   "words": [
+    {
+     "w": "Pero",
+     "s": 24.287,
+     "e": 24.647
+    },
+    {
+     "w": "en",
+     "s": 24.647,
+     "e": 24.827
+    },
+    {
+     "w": "otro",
+     "s": 24.827,
+     "e": 25.187
+    },
+    {
+     "w": "estudio,",
+     "s": 25.187,
+     "e": 25.835
+    },
+    {
+     "w": "con",
+     "s": 25.835,
+     "e": 26.015
+    },
+    {
+     "w": "29",
+     "s": 26.015,
+     "e": 26.195
+    },
+    {
+     "w": "hombres,",
+     "s": 26.195,
+     "e": 26.662
+    },
+    {
+     "w": "el",
+     "s": 26.662,
+     "e": 26.842
+    },
+    {
+     "w": "jalón",
+     "s": 26.842,
+     "e": 27.202
+    },
+    {
+     "w": "al",
+     "s": 27.202,
+     "e": 27.382
+    },
+    {
+     "w": "pecho",
+     "s": 27.382,
+     "e": 27.742
+    },
+    {
+     "w": "y",
+     "s": 27.742,
+     "e": 27.922
+    },
+    {
+     "w": "el",
+     "s": 27.922,
+     "e": 28.102
+    },
+    {
+     "w": "curl",
+     "s": 28.102,
+     "e": 28.282
+    },
+    {
+     "w": "casi",
+     "s": 28.282,
+     "e": 28.641
+    },
+    {
+     "w": "empataron:",
+     "s": 28.641,
+     "e": 29.469
+    },
+    {
+     "w": "6",
+     "s": 29.469,
+     "e": 29.649
+    },
+    {
+     "w": "%",
+     "s": 29.649,
+     "e": 29.829
+    },
+    {
+     "w": "cada",
+     "s": 29.829,
+     "e": 30.189
+    },
+    {
+     "w": "uno.",
+     "s": 30.189,
+     "e": 30.656
+    }
+   ]
+  },
+  {
+   "shot": "sumar",
+   "say": "Y sumar curl a los ejercicios compuestos no dio más músculo, ni en principiantes ni en hombres entrenados.",
+   "show": "Y sumar curl a los ejercicios compuestos no dio más músculo, ni en principiantes ni en hombres entrenados.",
+   "gap": 0.34,
+   "file": "vo/5.wav",
+   "start": 31.076,
+   "dur": 6.159,
+   "words": [
+    {
+     "w": "Y",
+     "s": 31.116,
+     "e": 31.293
+    },
+    {
+     "w": "sumar",
+     "s": 31.293,
+     "e": 31.646
+    },
+    {
+     "w": "curl",
+     "s": 31.646,
+     "e": 31.823
+    },
+    {
+     "w": "a",
+     "s": 31.823,
+     "e": 31.999
+    },
+    {
+     "w": "los",
+     "s": 31.999,
+     "e": 32.176
+    },
+    {
+     "w": "ejercicios",
+     "s": 32.176,
+     "e": 32.882
+    },
+    {
+     "w": "compuestos",
+     "s": 32.882,
+     "e": 33.412
+    },
+    {
+     "w": "no",
+     "s": 33.412,
+     "e": 33.589
+    },
+    {
+     "w": "dio",
+     "s": 33.589,
+     "e": 33.765
+    },
+    {
+     "w": "más",
+     "s": 33.765,
+     "e": 33.942
+    },
+    {
+     "w": "músculo,",
+     "s": 33.942,
+     "e": 34.577
+    },
+    {
+     "w": "ni",
+     "s": 34.577,
+     "e": 34.754
+    },
+    {
+     "w": "en",
+     "s": 34.754,
+     "e": 34.931
+    },
+    {
+     "w": "principiantes",
+     "s": 34.931,
+     "e": 35.637
+    },
+    {
+     "w": "ni",
+     "s": 35.637,
+     "e": 35.813
+    },
+    {
+     "w": "en",
+     "s": 35.813,
+     "e": 35.99
+    },
+    {
+     "w": "hombres",
+     "s": 35.99,
+     "e": 36.343
+    },
+    {
+     "w": "entrenados.",
+     "s": 36.343,
+     "e": 37.155
+    }
+   ]
+  },
+  {
+   "shot": "ojo",
+   "say": "Ojo: son estudios pequeños y cortos, y sus resultados no coinciden del todo.",
+   "show": "Ojo: son estudios pequeños y cortos, y sus resultados no coinciden del todo.",
+   "gap": 0.34,
+   "file": "vo/6.wav",
+   "start": 37.575,
+   "dur": 4.453,
+   "words": [
+    {
+     "w": "Ojo:",
+     "s": 37.615,
+     "e": 38.036
+    },
+    {
+     "w": "son",
+     "s": 38.036,
+     "e": 38.197
+    },
+    {
+     "w": "estudios",
+     "s": 38.197,
+     "e": 38.682
+    },
+    {
+     "w": "pequeños",
+     "s": 38.682,
+     "e": 39.167
+    },
+    {
+     "w": "y",
+     "s": 39.167,
+     "e": 39.329
+    },
+    {
+     "w": "cortos,",
+     "s": 39.329,
+     "e": 39.749
+    },
+    {
+     "w": "y",
+     "s": 39.749,
+     "e": 39.911
+    },
+    {
+     "w": "sus",
+     "s": 39.911,
+     "e": 40.073
+    },
+    {
+     "w": "resultados",
+     "s": 40.073,
+     "e": 40.719
+    },
+    {
+     "w": "no",
+     "s": 40.719,
+     "e": 40.881
+    },
+    {
+     "w": "coinciden",
+     "s": 40.881,
+     "e": 41.366
+    },
+    {
+     "w": "del",
+     "s": 41.366,
+     "e": 41.528
+    },
+    {
+     "w": "todo.",
+     "s": 41.528,
+     "e": 41.948
+    }
+   ]
+  },
+  {
+   "shot": "tip",
+   "say": "En tu rutina: el remo y el jalón ya trabajan tu bíceps; si es tu prioridad, un curl directo le puede dar un extra.",
+   "show": "En tu rutina: el remo y el jalón ya trabajan tu bíceps; si es tu prioridad, un curl directo le puede dar un extra.",
+   "gap": 0.34,
+   "file": "vo/7.wav",
+   "start": 42.368,
+   "dur": 6.586,
+   "words": [
+    {
+     "w": "En",
+     "s": 42.408,
+     "e": 42.575
+    },
+    {
+     "w": "tu",
+     "s": 42.575,
+     "e": 42.741
+    },
+    {
+     "w": "rutina:",
+     "s": 42.741,
+     "e": 43.341
+    },
+    {
+     "w": "el",
+     "s": 43.341,
+     "e": 43.508
+    },
+    {
+     "w": "remo",
+     "s": 43.508,
+     "e": 43.841
+    },
+    {
+     "w": "y",
+     "s": 43.841,
+     "e": 44.008
+    },
+    {
+     "w": "el",
+     "s": 44.008,
+     "e": 44.174
+    },
+    {
+     "w": "jalón",
+     "s": 44.174,
+     "e": 44.508
+    },
+    {
+     "w": "ya",
+     "s": 44.508,
+     "e": 44.674
+    },
+    {
+     "w": "trabajan",
+     "s": 44.674,
+     "e": 45.174
+    },
+    {
+     "w": "tu",
+     "s": 45.174,
+     "e": 45.341
+    },
+    {
+     "w": "bíceps;",
+     "s": 45.341,
+     "e": 45.674
+    },
+    {
+     "w": "si",
+     "s": 45.674,
+     "e": 45.841
+    },
+    {
+     "w": "es",
+     "s": 45.841,
+     "e": 46.008
+    },
+    {
+     "w": "tu",
+     "s": 46.008,
+     "e": 46.174
+    },
+    {
+     "w": "prioridad,",
+     "s": 46.174,
+     "e": 46.774
+    },
+    {
+     "w": "un",
+     "s": 46.774,
+     "e": 46.941
+    },
+    {
+     "w": "curl",
+     "s": 46.941,
+     "e": 47.107
+    },
+    {
+     "w": "directo",
+     "s": 47.107,
+     "e": 47.607
+    },
+    {
+     "w": "le",
+     "s": 47.607,
+     "e": 47.774
+    },
+    {
+     "w": "puede",
+     "s": 47.774,
+     "e": 48.107
+    },
+    {
+     "w": "dar",
+     "s": 48.107,
+     "e": 48.274
+    },
+    {
+     "w": "un",
+     "s": 48.274,
+     "e": 48.441
+    },
+    {
+     "w": "extra.",
+     "s": 48.441,
+     "e": 48.874
+    }
+   ]
+  },
+  {
+   "shot": "cta",
+   "say": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "show": "Compártelo con alguien que lo necesite y sígueme para más ciencia del entrenamiento.",
+   "gap": 0.34,
+   "file": "vo/8.wav",
+   "start": 49.294,
+   "dur": 4.452,
+   "words": [
+    {
+     "w": "Compártelo",
+     "s": 49.334,
+     "e": 49.94
+    },
+    {
+     "w": "con",
+     "s": 49.94,
+     "e": 50.091
+    },
+    {
+     "w": "alguien",
+     "s": 50.091,
+     "e": 50.394
+    },
+    {
+     "w": "que",
+     "s": 50.394,
+     "e": 50.545
+    },
+    {
+     "w": "lo",
+     "s": 50.545,
+     "e": 50.697
+    },
+    {
+     "w": "necesite",
+     "s": 50.697,
+     "e": 51.303
+    },
+    {
+     "w": "y",
+     "s": 51.303,
+     "e": 51.454
+    },
+    {
+     "w": "sígueme",
+     "s": 51.454,
+     "e": 51.909
+    },
+    {
+     "w": "para",
+     "s": 51.909,
+     "e": 52.211
+    },
+    {
+     "w": "más",
+     "s": 52.211,
+     "e": 52.363
+    },
+    {
+     "w": "ciencia",
+     "s": 52.363,
+     "e": 52.666
+    },
+    {
+     "w": "del",
+     "s": 52.666,
+     "e": 52.817
+    },
+    {
+     "w": "entrenamiento.",
+     "s": 52.817,
+     "e": 53.665
+    }
+   ]
+  }
+ ],
+ "total": 55.485
+}
